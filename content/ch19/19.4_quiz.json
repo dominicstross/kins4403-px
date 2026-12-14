@@ -137,7 +137,7 @@
         "q": "Which factors explain why relative (%) strength gains are equivalent between men and women following resistance training? (Select all that apply)",
         "opts": [
           "Identical cellular mechanisms of neural adaptation in early training phases",
-          "Biologically identical muscle tissue force production capacity per unit area (~30 N/cm\\text{^2})",
+          "Biologically identical muscle tissue force production capacity per unit area (~30 N/cm^2)",
           "Shared intramuscular hypertrophic pathways involving local growth factors (IGF-1)",
           "Complete absence of motor units in female skeletal muscle tissue"
         ],
@@ -146,7 +146,7 @@
           1,
           2
         ],
-        "rationale": "Shared neural adaptation mechanics, identical specific tension (~30 N/cm\\text{^2}), and local growth factor pathways (IGF-1) ensure equal relative strength gains between sexes."
+        "rationale": "Shared neural adaptation mechanics, identical specific tension (~30 N/cm^2), and local growth factor pathways (IGF-1) ensure equal relative strength gains between sexes."
       },
       {
         "id": 4,

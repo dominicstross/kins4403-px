@@ -8,7 +8,7 @@
   "glossary": [
     {
       "term": "Net Protein Balance",
-      "def": "The mathematical relationship between muscle protein synthesis (MPS) and breakdown (MPB). Hypertrophy requires a net positive balance ($\\text{MPS} > \\text{MPB}$)."
+      "def": "The mathematical relationship between muscle protein synthesis (MPS) and breakdown (MPB). Hypertrophy requires a net positive balance (MPS > MPB)."
     },
     {
       "term": "mTOR (Mechanistic Target of Rapamycin)",

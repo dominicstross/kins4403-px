@@ -1,5 +1,14 @@
 {
-  "files": [],
+  "files": [
+    {
+      "title": "Document 4",
+      "filename": "Document 4.docx",
+      "path": "downloads/Document 4.docx",
+      "ext": "DOCX",
+      "size": "9 KB",
+      "scope": "general"
+    }
+  ],
   "links": [
     {
       "title": "PubMed Exercise Science & Kinesiology Literature",

@@ -27,7 +27,7 @@
       },
       {
         "id": 3,
-        "q": "What happens to sex differences in maximal force production when strength is normalized per unit of skeletal muscle cross-sectional area (N/cm\\text{^2})?",
+        "q": "What happens to sex differences in maximal force production when strength is normalized per unit of skeletal muscle cross-sectional area (N/cm^2)?",
         "opts": [
           "Sex differences in force production disappear completely",
           "Women demonstrate 50% higher force production per unit area than men",
@@ -35,7 +35,7 @@
           "The comparison becomes statistically invalid"
         ],
         "correct": 0,
-        "rationale": "When strength is normalized per unit of skeletal muscle cross-sectional area (N/cm\\text{^2}), all sex differences in force production disappear completely, proving that innate muscle tissue quality is identical between sexes."
+        "rationale": "When strength is normalized per unit of skeletal muscle cross-sectional area (N/cm^2), all sex differences in force production disappear completely, proving that innate muscle tissue quality is identical between sexes."
       },
       {
         "id": 4,
@@ -89,13 +89,13 @@
         "id": 8,
         "q": "Which cellular contractile characteristic is biologically identical between male and female skeletal muscle fibers?",
         "opts": [
-          "Specific tension generation per unit cross-sectional area (~30 N/cm\\text{^2})",
+          "Specific tension generation per unit cross-sectional area (~30 N/cm^2)",
           "Total quantity of myonuclei per whole muscle belly",
           "Absolute anatomical cross-sectional area of the quadriceps",
           "Total mass of shoulder girdle muscle tissue"
         ],
         "correct": 0,
-        "rationale": "Specific tension generation (~30 N/cm\\text{^2}), cross-bridge force mechanics, and myofibrillar density are biologically identical between male and female muscle fibers."
+        "rationale": "Specific tension generation (~30 N/cm^2), cross-bridge force mechanics, and myofibrillar density are biologically identical between male and female muscle fibers."
       }
     ],
     "ms": [
@@ -121,7 +121,7 @@
         "opts": [
           "Females distribute a higher proportion of total muscle mass in the lower extremities",
           "Females utilize lower body musculature more frequently in daily occupational activities",
-          "Female lower body muscle tissue produces 5 times more force per cm\\text{^2} than upper body muscle",
+          "Female lower body muscle tissue produces 5 times more force per cm^2 than upper body muscle",
           "Expressing lower body strength per unit of FFM virtually eliminates sex differences"
         ],
         "correctArray": [
@@ -135,7 +135,7 @@
         "id": 3,
         "q": "Which parameters demonstrate that skeletal muscle tissue quality is biologically identical between sexes? (Select all that apply)",
         "opts": [
-          "Force output normalized per unit of muscle cross-sectional area (N/cm\\text{^2})",
+          "Force output normalized per unit of muscle cross-sectional area (N/cm^2)",
           "Regression line alignment when maximal torque is plotted against muscle CSA",
           "Actin-myosin cross-bridge force mechanics and specific tension generation",
           "Total anatomical cross-sectional area of the biceps brachii"
@@ -145,14 +145,14 @@
           1,
           2
         ],
-        "rationale": "Normalized force (N/cm\\text{^2}), shared torque-CSA regression slopes, and identical cross-bridge mechanics prove muscle tissue quality is equal. Total cross-sectional area is a quantity metric."
+        "rationale": "Normalized force (N/cm^2), shared torque-CSA regression slopes, and identical cross-bridge mechanics prove muscle tissue quality is equal. Total cross-sectional area is a quantity metric."
       },
       {
         "id": 4,
         "q": "Which strength expressions significantly narrow or eliminate sex differences in lower body force production? (Select all that apply)",
         "opts": [
           "Strength expressed relative to fat-free mass (FFM)",
-          "Strength normalized per unit of quadriceps muscle cross-sectional area (N/cm\\text{^2})",
+          "Strength normalized per unit of quadriceps muscle cross-sectional area (N/cm^2)",
           "Absolute force output without body mass adjustments",
           "Torque relative to specific muscle cross-sectional area"
         ],
@@ -161,15 +161,15 @@
           1,
           3
         ],
-        "rationale": "Expressing strength relative to FFM, N/cm\\text{^2}, or specific muscle cross-sectional area eliminates lower body strength differences between sexes."
+        "rationale": "Expressing strength relative to FFM, N/cm^2, or specific muscle cross-sectional area eliminates lower body strength differences between sexes."
       }
     ],
     "tf": [
       {
         "id": 1,
-        "q": "When knee extension force is normalized per unit of muscle cross-sectional area (N/cm\\text{^2}), strength differences between men and women disappear completely.",
+        "q": "When knee extension force is normalized per unit of muscle cross-sectional area (N/cm^2), strength differences between men and women disappear completely.",
         "ans": true,
-        "feedback": "True. Specific tension and muscle tissue force-generating capacity (N/cm\\text{^2}) are biologically identical between sexes."
+        "feedback": "True. Specific tension and muscle tissue force-generating capacity (N/cm^2) are biologically identical between sexes."
       },
       {
         "id": 2,
@@ -237,12 +237,12 @@
       },
       {
         "id": 2,
-        "prompt": "Explain what occurs when muscle force output is normalized per unit of skeletal muscle cross-sectional area (N/cm\\text{^2}), detailing what this reveals about male versus female muscle tissue quality.",
-        "model": "When muscle force output is normalized per unit of skeletal muscle cross-sectional area (N/cm\\text{^2}) or specific torque (N\\cdot m/cm\\text{^2}), all sex differences in strength disappear completely. As demonstrated by Schantz et al., plotting maximal torque against muscle cross-sectional area places male and female data points along the exact same regression line. This proves that innate skeletal muscle tissue quality, specific tension generation (~30 N/cm\\text{^2}), actin-myosin cross-bridge mechanics, and myofibrillar density are biologically identical between sexes. Absolute male strength advantages stem entirely from muscle quantity (greater cross-sectional area driven by testosterone) rather than superior tissue quality.",
+        "prompt": "Explain what occurs when muscle force output is normalized per unit of skeletal muscle cross-sectional area (N/cm^2), detailing what this reveals about male versus female muscle tissue quality.",
+        "model": "When muscle force output is normalized per unit of skeletal muscle cross-sectional area (N/cm^2) or specific torque (N· m/cm^2), all sex differences in strength disappear completely. As demonstrated by Schantz et al., plotting maximal torque against muscle cross-sectional area places male and female data points along the exact same regression line. This proves that innate skeletal muscle tissue quality, specific tension generation (~30 N/cm^2), actin-myosin cross-bridge mechanics, and myofibrillar density are biologically identical between sexes. Absolute male strength advantages stem entirely from muscle quantity (greater cross-sectional area driven by testosterone) rather than superior tissue quality.",
         "criteria": [
-          "State that normalizing strength to muscle cross-sectional area (N/cm\\text{^2}) eliminates all sex differences.",
+          "State that normalizing strength to muscle cross-sectional area (N/cm^2) eliminates all sex differences.",
           "Reference research showing male and female data fall on the exact same torque-CSA regression line.",
-          "Conclude that muscle tissue quality (~30 N/cm\\text{^2}) is identical between sexes and differences reflect muscle quantity."
+          "Conclude that muscle tissue quality (~30 N/cm^2) is identical between sexes and differences reflect muscle quantity."
         ]
       }
     ]

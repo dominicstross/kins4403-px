@@ -9,74 +9,249 @@
       "unitTag": "Foundations",
       "chapters": [
         {
-          "num": "02",
-          "title": "Fuel for Exercise: Bioenergetics and Muscle Metabolism",
+          "id": "ch02",
+          "number": 2,
+          "title": "Chapter 2",
           "modules": [
             {
-              "id": "2.1",
-              "title": "Energy Substrates",
-              "available": false
+              "mod": "2.1",
+              "title": "2.1 Energy Substrates"
             },
             {
-              "id": "2.2",
-              "title": "Controlling the Rate of Energy Production",
-              "available": false
+              "mod": "2.2",
+              "title": "2.2 Controlling the Rate of Energy Production"
             },
             {
-              "id": "2.3",
-              "title": "Storing Energy: High-Energy Phosphates",
-              "available": false
+              "mod": "2.3",
+              "title": "2.3 Storing Energy: High-Energy Phosphates"
             },
             {
-              "id": "2.4",
-              "title": "The Basic Energy Systems",
-              "available": false
+              "mod": "2.4",
+              "title": "2.4 The Basic Energy Systems"
             },
             {
-              "id": "2.5",
-              "title": "Interaction of the Energy Systems",
-              "available": false
+              "mod": "2.5",
+              "title": "2.5 Interaction of the Energy Systems"
             },
             {
-              "id": "2.6",
-              "title": "The Crossover Concept",
-              "available": false
+              "mod": "2.6",
+              "title": "2.6 The Crossover Concept"
             },
             {
-              "id": "2.7",
-              "title": "The Oxidative Capacity of Muscle",
-              "available": false
+              "mod": "2.7",
+              "title": "2.7 The Oxidative Capacity of Muscle"
             }
           ]
         },
         {
-          "num": "05",
-          "title": "Energy Expenditure and Fatigue",
+          "id": "ch05",
+          "number": 5,
+          "title": "Chapter 5",
           "modules": [
             {
-              "id": "5.1",
-              "title": "Measuring Energy Expenditure",
-              "available": false
+              "mod": "5.2",
+              "title": "5.2 Energy Expenditure at Rest and During Exercise"
             },
             {
-              "id": "5.2",
-              "title": "Energy Expenditure at Rest and During Exercise",
-              "available": false
+              "mod": "5.3",
+              "title": "5.3 Fatigue and Its Causes"
             },
             {
-              "id": "5.3",
-              "title": "Fatigue and Its Causes",
-              "available": false
+              "mod": "5.4",
+              "title": "5.4 Critical Power: The Link Between Energy Systems and Fatigue"
+            }
+          ]
+        },
+        {
+          "id": "ch09",
+          "number": 9,
+          "title": "Chapter 9",
+          "modules": [
+            {
+              "mod": "09.1",
+              "title": "09.1 Terminology"
             },
             {
-              "id": "5.4",
-              "title": "Critical Power: The Link Between Energy Expenditure and Fatigue",
-              "available": false
+              "mod": "09.2",
+              "title": "09.2 General Principles of Training"
             },
             {
-              "id": "5.5",
-              "title": "Muscle Soreness and Muscle Cramps",
-              "available": false
+              "mod": "09.3",
+              "title": "09.3 Resistance Training Programs"
+            },
+            {
+              "mod": "09.4",
+              "title": "09.4 KINS 4403: Anaerobic and Aerobic Power Training Programs"
+            }
+          ]
+        },
+        {
+          "id": "ch10",
+          "number": 10,
+          "title": "Chapter 10",
+          "modules": [
+            {
+              "mod": "10.1",
+              "title": "10.1 Resistance Training and Gains in Muscular Fitness"
+            },
+            {
+              "mod": "10.2",
+              "title": "10.2 Mechanisms of Gains in Muscle Strength"
+            },
+            {
+              "mod": "10.3",
+              "title": "10.3 Interaction Between Resistance Training and Diet"
+            },
+            {
+              "mod": "10.4",
+              "title": "10.4 Resistance Training for Special Populations"
+            }
+          ]
+        },
+        {
+          "id": "ch11",
+          "number": 11,
+          "title": "Chapter 11",
+          "modules": [
+            {
+              "mod": "11.1",
+              "title": "11.1 Adaptations to Aerobic Training"
+            },
+            {
+              "mod": "11.2",
+              "title": "11.2 Adaptations to Anaerobic Training"
+            },
+            {
+              "mod": "11.3",
+              "title": "11.3 Adaptations to High-Intensity Interval Training"
+            },
+            {
+              "mod": "11.4",
+              "title": "11.4 Specificity of Training and Cross-Training"
+            }
+          ]
+        },
+        {
+          "id": "ch14",
+          "number": 14,
+          "title": "Chapter 14",
+          "modules": [
+            {
+              "mod": "14.1",
+              "title": "14.1 Optimizing Training"
+            },
+            {
+              "mod": "14.2",
+              "title": "14.2 Periodization of Training"
+            },
+            {
+              "mod": "14.3",
+              "title": "14.3 Overtraining Syndrome"
+            },
+            {
+              "mod": "14.4",
+              "title": "14.4 Tapering for Peak Performance"
+            },
+            {
+              "mod": "14.5",
+              "title": "14.5 Detraining"
+            }
+          ]
+        },
+        {
+          "id": "ch17",
+          "number": 17,
+          "title": "Chapter 17",
+          "modules": [
+            {
+              "mod": "17.1",
+              "title": "17.1 KINS 4403: Growth, Development, and Maturation"
+            },
+            {
+              "mod": "17.2",
+              "title": "17.2 KINS 4403: Physiological Responses to Acute Exercise"
+            },
+            {
+              "mod": "17.3",
+              "title": "17.3 KINS 4403: Physiological Adaptations to Exercise Training"
+            },
+            {
+              "mod": "17.4",
+              "title": "17.4 KINS 4403: Physical Activity Patterns Among Youth"
+            },
+            {
+              "mod": "17.5",
+              "title": "17.5 KINS 4403: Sport Performance and Specialization"
+            },
+            {
+              "mod": "17.6",
+              "title": "17.6 KINS 4403: Special Issues"
+            }
+          ]
+        },
+        {
+          "id": "ch19",
+          "number": 19,
+          "title": "Chapter 19",
+          "modules": [
+            {
+              "mod": "19.1",
+              "title": "19.1 KINS 4403: Sex Versus Gender in Exercise Physiology"
+            },
+            {
+              "mod": "19.2",
+              "title": "19.2 KINS 4403: Body Size and Composition"
+            },
+            {
+              "mod": "19.3",
+              "title": "19.3 KINS 4403: Physiological Responses to Acute Exercise"
+            },
+            {
+              "mod": "19.4",
+              "title": "19.4 KINS 4403: Physiological Adaptations to Exercise Training"
+            },
+            {
+              "mod": "19.5",
+              "title": "19.5 KINS 4403: Sport Performance"
+            },
+            {
+              "mod": "19.6",
+              "title": "19.6 KINS 4403: Special Issues in Female Physiology and Athletics"
+            }
+          ]
+        },
+        {
+          "id": "ch20",
+          "number": 20,
+          "title": "Chapter 20",
+          "modules": [
+            {
+              "mod": "20.1",
+              "title": "20.1 Health Benefits of Regular Physical Activity and Exercise"
+            },
+            {
+              "mod": "20.2",
+              "title": "20.2 Physical Activity Recommendations"
+            },
+            {
+              "mod": "20.3",
+              "title": "20.3 Health Screening"
+            },
+            {
+              "mod": "20.4",
+              "title": "20.4 Exercise Prescription"
+            },
+            {
+              "mod": "20.5",
+              "title": "20.5 Monitoring Exercise Intensity"
+            },
+            {
+              "mod": "20.6",
+              "title": "20.6 Exercise Programming"
+            },
+            {
+              "mod": "20.7",
+              "title": "20.7 Exercise and Rehabilitation of People with Diseases"
             }
           ]
         }
@@ -85,242 +260,17 @@
     {
       "unitTitle": "Unit 2: Neuromuscular & Cardiorespiratory Adaptations",
       "unitTag": "Training Adaptations",
-      "chapters": [
-        {
-          "num": "10",
-          "title": "Adaptations to Resistance Training",
-          "modules": [
-            {
-              "id": "10.1",
-              "title": "Resistance Training and Gains in Muscular Fitness",
-              "available": true
-            },
-            {
-              "id": "10.2",
-              "title": "Mechanisms of Gains in Muscle Strength",
-              "available": true
-            },
-            {
-              "id": "10.3",
-              "title": "Interaction Between Resistance Training and Diet",
-              "available": true
-            },
-            {
-              "id": "10.4",
-              "title": "Resistance Training for Special Populations",
-              "available": true
-            }
-          ]
-        },
-        {
-          "num": "11",
-          "title": "Adaptations to Aerobic and Anaerobic Training",
-          "modules": [
-            {
-              "id": "11.1",
-              "title": "Adaptations to Aerobic Training",
-              "available": true
-            },
-            {
-              "id": "11.2",
-              "title": "Adaptations to Anaerobic Training",
-              "available": true
-            },
-            {
-              "id": "11.3",
-              "title": "Adaptations to High-Intensity Interval Training",
-              "available": true
-            },
-            {
-              "id": "11.4",
-              "title": "Specificity of Training and Cross-Training",
-              "available": true
-            }
-          ]
-        }
-      ]
+      "chapters": []
     },
     {
       "unitTitle": "Unit 3: Special Populations & Considerations",
       "unitTag": "Populations",
-      "chapters": [
-        {
-          "num": "17",
-          "title": "Children and Adolescents in Sport and Exercise",
-          "modules": [
-            {
-              "id": "17.1",
-              "title": "Growth, Development, and Maturation",
-              "available": true
-            },
-            {
-              "id": "17.2",
-              "title": "Physiological Responses to Acute Exercise",
-              "available": true
-            },
-            {
-              "id": "17.3",
-              "title": "Physiological Adaptations to Exercise Training",
-              "available": true
-            },
-            {
-              "id": "17.4",
-              "title": "Physical Activity Patterns Among Youth",
-              "available": true
-            },
-            {
-              "id": "17.5",
-              "title": "Sport Performance and Specialization",
-              "available": true
-            },
-            {
-              "id": "17.6",
-              "title": "Special Issues",
-              "available": true
-            }
-          ]
-        },
-        {
-          "num": "19",
-          "title": "Sex Differences in Sport and Exercise",
-          "modules": [
-            {
-              "id": "19.1",
-              "title": "Sex Versus Gender in Exercise Physiology",
-              "available": true
-            },
-            {
-              "id": "19.2",
-              "title": "Body Size and Composition",
-              "available": true
-            },
-            {
-              "id": "19.3",
-              "title": "Physiological Responses to Acute Exercise",
-              "available": true
-            },
-            {
-              "id": "19.4",
-              "title": "Physiological Adaptations to Exercise Training",
-              "available": true
-            },
-            {
-              "id": "19.5",
-              "title": "Sport Performance",
-              "available": true
-            },
-            {
-              "id": "19.6",
-              "title": "Special Issues",
-              "available": true
-            }
-          ]
-        }
-      ]
+      "chapters": []
     },
     {
       "unitTitle": "Unit 4: Training Prescription & Programming",
       "unitTag": "Prescription & Performance",
-      "chapters": [
-        {
-          "num": "09",
-          "title": "Principles of Exercise Training",
-          "modules": [
-            {
-              "id": "9.1",
-              "title": "Terminology",
-              "available": true
-            },
-            {
-              "id": "9.2",
-              "title": "General Principles of Training",
-              "available": true
-            },
-            {
-              "id": "9.3",
-              "title": "Resistance Training Programs",
-              "available": true
-            },
-            {
-              "id": "9.4",
-              "title": "Anaerobic and Aerobic Power Training Programs",
-              "available": true
-            }
-          ]
-        },
-        {
-          "num": "14",
-          "title": "Training for Sport",
-          "modules": [
-            {
-              "id": "14.1",
-              "title": "Optimizing Training: A Model",
-              "available": true
-            },
-            {
-              "id": "14.2",
-              "title": "Periodization of Training",
-              "available": true
-            },
-            {
-              "id": "14.3",
-              "title": "Overtraining",
-              "available": true
-            },
-            {
-              "id": "14.4",
-              "title": "Tapering for Peak Performance",
-              "available": true
-            },
-            {
-              "id": "14.5",
-              "title": "Detraining",
-              "available": true
-            }
-          ]
-        },
-        {
-          "num": "20",
-          "title": "Prescription of Exercise for Health and Fitness",
-          "modules": [
-            {
-              "id": "20.1",
-              "title": "Health Benefits of Regular Physical Activity and Exercise",
-              "available": false
-            },
-            {
-              "id": "20.2",
-              "title": "Physical Activity Recommendations",
-              "available": false
-            },
-            {
-              "id": "20.3",
-              "title": "Health Screening",
-              "available": false
-            },
-            {
-              "id": "20.4",
-              "title": "Exercise Prescription",
-              "available": false
-            },
-            {
-              "id": "20.5",
-              "title": "Monitoring Exercise Intensity",
-              "available": false
-            },
-            {
-              "id": "20.6",
-              "title": "Exercise Programming",
-              "available": false
-            },
-            {
-              "id": "20.7",
-              "title": "Exercise and Rehabilitation of People with Diseases",
-              "available": false
-            }
-          ]
-        }
-      ]
+      "chapters": []
     }
   ]
 }

@@ -44,7 +44,7 @@
     },
     {
       "term": "Body Mass Index (BMI)",
-      "def": "A crude anthropometric ratio of weight to height squared ($kg/m^2$); fails to distinguish changes in adipose tissue from skeletal muscle mass accretion."
+      "def": "A crude anthropometric ratio of weight to height squared (kg/m<sup>2</sup>); fails to distinguish changes in adipose tissue from skeletal muscle mass accretion."
     }
   ],
   "pages": [
