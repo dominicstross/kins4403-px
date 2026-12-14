@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -532,18 +532,18 @@
             const details = document.createElement("details");
             details.className = "chapter-accordion";
 
-            const chNumDisplay = String(ch.num || (chIdx + 1)).replace(/^0+/, '');
+            const chNumDisplay = String(ch.num ?? ch.number ?? (chIdx + 1)).replace(/^0+/, '');
 
             let modCardsHtml = "";
             (ch.modules || []).forEach(m => {
-              const href = m.href || `viewer.html?ch=${ch.num}&mod=${m.id}`;
+              const href = m.href || `viewer.html?ch=${ch.num ?? ch.number}&mod=${m.id ?? m.mod}`;
               const isLocked = m.disabled === true || m.available === false || m.status === "locked";
 
               if (isLocked) {
                 modCardsHtml += `
                   <div class="mod-list-row disabled">
                     <div class="mod-row-left">
-                      <span class="mod-num">Mod ${m.id || ""}</span>
+                      <span class="mod-num">Mod ${m.id ?? m.mod ?? ""}</span>
                       <span class="mod-title">${m.title || "Interactive Lesson"}</span>
                     </div>
                     <div class="mod-row-right">
@@ -555,7 +555,7 @@
                 modCardsHtml += `
                   <a href="${href}" class="mod-list-row active">
                     <div class="mod-row-left">
-                      <span class="mod-num">Mod ${m.id || ""}</span>
+                      <span class="mod-num">Mod ${m.id ?? m.mod ?? ""}</span>
                       <span class="mod-title">${m.title || "Interactive Lesson"}</span>
                     </div>
                     <div class="mod-row-right">
