@@ -1,0 +1,491 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to the fundamental principles of exercise bioenergetics, which of the following statements regarding energy system interaction is TRUE?",
+        "opts": [
+          "Intense exercise lasting under 10 seconds is powered 100% by the ATP-PCr system without any glycolytic contribution.",
+          "The three energy systems do not operate independently, and no physical activity is supported 100% by a single energy system.",
+          "Endurance exercise lasting longer than 30 minutes deactivates the anaerobic energy systems completely.",
+          "Energy systems function sequentially, where glycolysis begins only after total cellular phosphocreatine is exhausted."
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.5 explicitly emphasizes that the three energy systems do not work independently of one another, and no human physical activity is 100% supported by a single energy system. All three pathways contribute simultaneously across all exercise intensities."
+      },
+      {
+        "id": 2,
+        "q": "What primary physiological variables dictate which energy system dominates cellular ATP production during physical exertion?",
+        "opts": [
+          "Barometric pressure and ambient humidity exclusively.",
+          "Blood type and resting hematocrit levels.",
+          "Exercise intensity and exercise duration.",
+          "Dietary protein intake during the preceding 24 hours."
+        ],
+        "correct": 2,
+        "rationale": "Exercise intensity (which sets the required rate of ATP hydrolysis) and exercise duration (which dictates how long that energetic throughput must be maintained) are the primary determinants of energy system predominance."
+      },
+      {
+        "id": 3,
+        "q": "During an all-out 10-second, 100-meter track sprint, what is the precise bioenergetic role of the ATP-PCr, glycolytic, and oxidative systems?",
+        "opts": [
+          "The ATP-PCr system is predominant, while anaerobic glycolysis and oxidative phosphorylation provide secondary contributions.",
+          "The oxidative system is predominant, while the ATP-PCr system is inhibited by elevated ADP.",
+          "Anaerobic glycolysis is the sole contributor, because the ATP-PCr system operates only in resting muscle.",
+          "The ATP-PCr system contributes 100% of the energy, with zero participation from other pathways."
+        ],
+        "correct": 0,
+        "rationale": "In a 10 s, 100 m sprint, the ATP-PCr system is the predominant energy pathway, but both the anaerobic glycolytic system and the oxidative system provide a small portion of the total energy needed."
+      },
+      {
+        "id": 4,
+        "q": "In a 30-minute, 10,000-meter (10,936 yd) endurance run, which energy system serves as the primary pathway for ATP resynthesis?",
+        "opts": [
+          "The ATP-PCr system, because it maintains high power for multi-mile racing.",
+          "The anaerobic glycolytic system, which resynthesizes 90% of ATP during distance running.",
+          "The oxidative system, while the ATP-PCr and glycolytic systems provide vital secondary contributions.",
+          "The phosphagen shuttle, operating independently of mitochondrial respiration."
+        ],
+        "correct": 2,
+        "rationale": "In a 30 min, 10,000 m run, the oxidative system is overwhelmingly predominant (>95%), but both the ATP-PCr and anaerobic glycolytic systems contribute energy as well (covering the start, surges, and final kick)."
+      },
+      {
+        "id": 5,
+        "q": "Why are the ATP-PCr and anaerobic glycolytic systems essential during the opening 1 to 2 minutes of a prolonged distance event like a 10,000 m run?",
+        "opts": [
+          "They prevent the heart from contracting until arterial oxygen saturation reaches 100%.",
+          "They bridge the initial oxygen deficit before mitochondrial oxidative phosphorylation achieves steady state.",
+          "They convert excess circulating carbon dioxide back into molecular oxygen.",
+          "They break down extracellular myoglobin to fuel cross-bridge cycling."
+        ],
+        "correct": 1,
+        "rationale": "At the onset of exercise, cellular ATP demand increases immediately, while cardiorespiratory oxygen delivery and mitochondrial respiration take several minutes to reach steady state. The ATP-PCr and glycolytic systems cover this initial oxygen deficit."
+      },
+      {
+        "id": 6,
+        "q": "What occurs bioenergetically during a sudden tactical acceleration (surge) by a runner at the 5,000-meter mark of a 10,000-meter race?",
+        "opts": [
+          "Mitochondrial oxidative phosphorylation shuts down completely and is replaced by protein catabolism.",
+          "Cytosolic ADP and Pi surge, instantly stimulating creatine kinase and PFK to recruit anaerobic pathways on top of aerobic output.",
+          "The muscle cell utilizes only lipid beta-oxidation to generate immediate explosive power.",
+          "The rate of ATP consumption declines below baseline resting levels."
+        ],
+        "correct": 1,
+        "rationale": "When a runner accelerates suddenly, instantaneous ATP demand exceeds the current aerobic steady state. Cellular ADP and Pi rise, allosterically activating creatine kinase and PFK to recruit anaerobic ATP resynthesis."
+      },
+      {
+        "id": 7,
+        "q": "How does building an aerobic oxidative base benefit a track sprinter whose primary competitive event lasts less than 10 seconds?",
+        "opts": [
+          "It converts all fast-twitch Type IIx muscle fibers into slow-twitch Type I fibers.",
+          "It accelerates phosphocreatine (PCr) resynthesis during recovery intervals between heats and repetitions.",
+          "It eliminates the need for dietary carbohydrate intake prior to competition.",
+          "It allows the sprinter to run without hydrolyzing cellular ATP."
+        ],
+        "correct": 1,
+        "rationale": "While the sprint itself is powered predominantly by anaerobic pathways, the resynthesis of depleted phosphocreatine during recovery intervals relies entirely on mitochondrial oxidative phosphorylation."
+      },
+      {
+        "id": 8,
+        "q": "In an intermittent team sport such as soccer or basketball, what characterizes the bioenergetic transitions between running and standing?",
+        "opts": [
+          "The body relies on a single energy pathway that never shifts across the entire match.",
+          "Explosive bursts shift predominance to substrate-level phosphorylation, while recovery intervals rely on aerobic metabolism to restore homeostasis.",
+          "The oxidative system powers all sprints, while the ATP-PCr system operates only during half-time rest.",
+          "Fat oxidation is completely blocked during all phases of team sports."
+        ],
+        "correct": 1,
+        "rationale": "Intermittent sports involve continuous transitions: explosive multi-second bursts rely on the high power of ATP-PCr and glycolysis, while recovery intervals rely on mitochondrial respiration to resynthesize PCr, clear lactate, and restore pH."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately characterize energy system cooperation across physical exercise? (Select all that apply.)",
+        "opts": [
+          "All three energy systems contribute to total ATP resynthesis across all exercise durations.",
+          "Generally one energy system dominates energy production based on intensity and duration.",
+          "A 100 m sprint relies entirely on the ATP-PCr system with zero contribution from glycolysis.",
+          "Metabolic transitions occur when primary energetic responsibility shifts from one pathway to another."
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Statements 1, 2, and 4 are fundamental concepts from Section 2.5. Statement 3 is false because glycolysis accelerates immediately during a 100 m sprint and provides ~40-45% of the total energy."
+      },
+      {
+        "id": 2,
+        "q": "During a 10-second maximal sprint, which metabolic pathways contribute to muscular ATP resynthesis? (Select all that apply.)",
+        "opts": [
+          "The ATP-PCr system via creatine kinase",
+          "Anaerobic glycolysis via substrate-level phosphorylation",
+          "Mitochondrial oxidative phosphorylation",
+          "Direct nuclear fusion of amino acid nitrogen"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "All three physiological energy systems contribute during a 10-second sprint: ATP-PCr predominates, glycolysis contributes heavily (~40-45%), and oxidative phosphorylation contributes a measurable 2-5%. Direct nuclear fusion is biologically impossible."
+      },
+      {
+        "id": 3,
+        "q": "In a 30-minute, 10,000-meter race, what vital functions do the ATP-PCr and anaerobic glycolytic systems serve? (Select all that apply.)",
+        "opts": [
+          "Bridging the initial oxygen deficit during the opening 1 to 2 minutes of the race.",
+          "Supplying instantaneous power for mid-race tactical breakaways and hill surges.",
+          "Powering the final maximal-effort sprint kick over the last 200 meters.",
+          "Completely replacing oxidative phosphorylation during the entire middle 20 minutes."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The anaerobic systems provide essential high-power support at the start (oxygen deficit), during tactical accelerations, and during the final kick. They do not replace oxidative phosphorylation, which provides >95% of total ATP during the race."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following athletic events require substantial concurrent contributions from both anaerobic and aerobic pathways? (Select all that apply.)",
+        "opts": [
+          "A 400-meter track sprint (~45 to 60 seconds)",
+          "An 800-meter track run (~100 to 115 seconds)",
+          "A 1,500-meter track run (~3.5 to 4.5 minutes)",
+          "A 100-meter freestyle swim (~47 to 55 seconds)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four events last between 45 seconds and 4.5 minutes, placing them squarely in the mixed bioenergetic domain where anaerobic glycolysis and aerobic mitochondrial respiration contribute substantial, comparable shares of ATP."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An elite track sprinter performing an all-out 100-meter dash derives 100% of their energy from the ATP-PCr system.",
+        "ans": false,
+        "feedback": "False. While the ATP-PCr system is predominant, both anaerobic glycolysis (~40-45%) and mitochondrial oxidative phosphorylation (2-5%) provide measurable portions of total ATP during a 100 m sprint."
+      },
+      {
+        "id": 2,
+        "q": "Under steady-state conditions during exercise, one specific energy system generally dominates cellular energy production.",
+        "ans": true,
+        "feedback": "True. As established in Section 2.5, generally one energy system dominates energy production, except during transitions from the predominance of one system to another."
+      },
+      {
+        "id": 3,
+        "q": "In a 30-minute endurance run, anaerobic glycolysis is completely deactivated and produces zero ATP.",
+        "ans": false,
+        "feedback": "False. Anaerobic glycolysis contributes energy during the initial oxygen deficit, tactical surges, hill climbs, and the final finishing kick."
+      },
+      {
+        "id": 4,
+        "q": "The resynthesis of phosphocreatine during passive recovery intervals between repeated sprints depends upon mitochondrial oxidative phosphorylation.",
+        "ans": true,
+        "feedback": "True. Creatine kinase re-phosphorylates creatine back into PCr using ATP generated exclusively by mitochondrial aerobic respiration during rest."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In exercise physiology, the concept that no human activity is supported 100% by a single pathway is known as energy system **interaction**.",
+        "targets": [
+          "interaction"
+        ],
+        "optionsBank": [
+          "interaction",
+          "isolation",
+          "saturation",
+          "inhibition"
+        ],
+        "hint": "Refers to the continuous, concurrent cooperation among the three metabolic systems."
+      },
+      {
+        "id": 2,
+        "statement": "During an all-out 10-second sprint, the **ATP-PCr** system is the predominant pathway, but glycolysis and oxidative phosphorylation also contribute.",
+        "targets": [
+          "ATP-PCr"
+        ],
+        "optionsBank": [
+          "ATP-PCr",
+          "oxidative",
+          "lipolytic",
+          "gluconeogenic"
+        ],
+        "hint": "The immediate phosphagen pathway catalyzed by creatine kinase."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate strength and conditioning coach claims that during a 10-second maximal sprint, the oxidative system is completely dormant because oxygen delivery cannot occur in 10 seconds. Using the physiological principles of Section 2.5, explain why this claim is incorrect, detailing the contribution of the oxidative system and how it supports sprint performance.",
+        "model": "The coach's claim is incorrect because human bioenergetic systems do not operate as on/off switches; rather, they function as a continuous, concurrent continuum. Even during an all-out 10-second sprint, the oxidative system provides a small but measurable portion (approximately 2% to 5%) of the total energy expenditure. Pre-existing dissolved oxygen bound to myoglobin in skeletal muscle and hemoglobin in capillary blood immediately participates in mitochondrial electron transport. Furthermore, mitochondrial oxidative phosphorylation is the exclusive mechanism responsible for resynthesizing depleted phosphocreatine stores during the recovery intervals between successive sprint repetitions. Without adequate aerobic capacity, repeat sprint power rapidly deteriorates.",
+        "criteria": [
+          "Identifies that the oxidative system is not dormant and contributes 2% to 5% of ATP during a 10-second sprint.",
+          "Explains that myoglobin and capillary oxygen stores allow immediate mitochondrial flux at sprint onset.",
+          "Articulates that oxidative phosphorylation is required to resynthesize phosphocreatine during between-sprint recovery intervals."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A 10,000-meter runner enters the final 400 meters of a 30-minute race locked in a tie with a competitor and unleashes a furious 55-second sprint kick to win the race. Describe the bioenergetic shift that occurs across the runner's active muscle fibers during this final 55-second kick, identifying which energy systems provide the required power.",
+        "model": "During the steady-state portion of the 30-minute race, the oxidative system predominated, generating >95% of total ATP resynthesis at a workload near the athlete's lactate threshold. When the runner unleashes a 55-second sprint kick, mechanical power demand surges by 100% or more, instantly exceeding their maximal aerobic ceiling (VO2max). Because mitochondrial respiration cannot accelerate further, active muscle fibers rapidly derepress cytoplasmic substrate-level phosphorylation. Cellular ADP and Pi concentrations spike, allosterically activating creatine kinase and phosphofructokinase (PFK). The anaerobic glycolytic system and remaining phosphocreatine reserves provide the massive burst of high-velocity ATP resynthesis required to power cross-bridge cycling during the kick, causing rapid lactic acid accumulation and intracellular acidification that reaches peak levels just as the finish line is crossed.",
+        "criteria": [
+          "Contrasts the preceding aerobic steady state (>95% oxidative) with the sudden spike in power demand exceeding VO2max.",
+          "Identifies the rapid allosteric stimulation of creatine kinase and PFK by accumulating ADP and Pi.",
+          "Explains that anaerobic glycolysis and PCr supply the required burst of ATP resynthesis, leading to acute acidosis at race completion."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What fundamental bioenergetic principle is illustrated by Figure 2.13 in the textbook?",
+        "opts": [
+          "Energy systems with the highest rates of ATP production possess the lowest total capacity, and vice versa.",
+          "All energy systems produce ATP at identical velocities regardless of fuel substrate.",
+          "Fat oxidation delivers higher instantaneous power than the ATP-PCr system.",
+          "Total energy capacity is strictly equal across carbohydrates, fats, and phosphocreatine."
+        ],
+        "correct": 0,
+        "rationale": "Figure 2.13 illustrates the reciprocal relation among the energy systems with respect to power and capacity: the ATP-PCr system provides energy at a fast rate but has very low capacity, whereas fat oxidation produces energy at a slower rate but has virtually unlimited capacity."
+      },
+      {
+        "id": 2,
+        "q": "According to Table 2.3, which energy system possesses the highest speed (rate) of ATP production?",
+        "opts": [
+          "The Oxidative System (Fat)",
+          "The Oxidative System (Carbohydrate)",
+          "The Glycolytic System (Anaerobic)",
+          "The ATP-PCr System"
+        ],
+        "correct": 3,
+        "rationale": "Table 2.3 identifies the ATP-PCr system as having the highest (very fast) speed of ATP production, resynthesizing ATP virtually instantaneously via creatine kinase."
+      },
+      {
+        "id": 3,
+        "q": "Why does the ATP-PCr system have a very low capacity for energy production, limiting its support to short-duration efforts?",
+        "opts": [
+          "Creatine kinase is denatured immediately by body temperature at exercise onset.",
+          "Intramuscular resting phosphocreatine (PCr) stores are small (~15 to 20 mmol/kg wet muscle) and rapidly depleted.",
+          "Phosphocreatine can only be hydrolyzed in the presence of high concentrations of molecular oxygen.",
+          "The reaction produces toxic nitrogen gas that halts cross-bridge cycling."
+        ],
+        "correct": 1,
+        "rationale": "The ATP-PCr system's capacity is constrained by the small resting pool of phosphocreatine in skeletal muscle, which is depleted within 3 to 15 seconds of all-out exertion."
+      },
+      {
+        "id": 4,
+        "q": "What is the primary bioenergetic reason that fat oxidation takes longer to gear up and delivers energy at a slower rate than carbohydrate oxidation?",
+        "opts": [
+          "Fats are digested exclusively in the brain before reaching contracting muscles.",
+          "Fat catabolism involves multi-step lipolysis, circulatory transport, carnitine mitochondrial entry, and beta-oxidation.",
+          "Fat oxidation produces zero ATP per gram compared to carbohydrates.",
+          "Cellular mitochondria reject fatty acids whenever exercise intensity exceeds resting metabolic rate."
+        ],
+        "correct": 1,
+        "rationale": "Fat oxidation requires complex multi-step processing—including triglyceride lipolysis into FFAs, vascular albumin transport, sarcolemmal uptake, carnitine translocation into mitochondria, and beta-oxidation—slowing its kinetic rate of ATP delivery."
+      },
+      {
+        "id": 5,
+        "q": "According to Textbook Section 2.5, what is the capacity of the oxidative system when utilizing fat as its primary substrate?",
+        "opts": [
+          "Very low, exhausting within 10 to 15 seconds.",
+          "Moderate, limited strictly to 60 minutes of low-intensity walking.",
+          "Virtually unlimited, supported by vast adipose tissue triglyceride reserves.",
+          "Zero, because fats cannot be oxidized for muscular energy."
+        ],
+        "correct": 2,
+        "rationale": "The textbook explicitly states: 'By contrast, fat oxidation takes longer to gear up and produces energy at a slower rate; however, the amount of energy it can produce is unlimited.'"
+      },
+      {
+        "id": 6,
+        "q": "Based on Table 2.3, what is the primary metabolic limiting factor that halts high-intensity ATP resynthesis in the anaerobic glycolytic system?",
+        "opts": [
+          "Complete depletion of whole-body adipose tissue.",
+          "Accumulation of hydrogen ions (H+) causing intracellular muscle acidosis.",
+          "Severe depletion of atmospheric nitrogen in pulmonary alveoli.",
+          "Lack of water molecules required for cross-bridge power strokes."
+        ],
+        "correct": 1,
+        "rationale": "Table 2.3 lists intracellular acidosis (H+ accumulation and muscle pH drop) as the primary limiting factor for the glycolytic system, which allosterically inhibits PFK and impairs cross-bridge calcium binding."
+      },
+      {
+        "id": 7,
+        "q": "How does the central nervous system match skeletal muscle fiber recruitment to the power and capacity demands of exercise?",
+        "opts": [
+          "It recruits fast-twitch Type II fibers first during low-intensity walking to preserve slow-twitch fibers.",
+          "It recruits Type I fibers for low-intensity, high-capacity aerobic work, and progressively recruits Type IIa and IIx fibers as power demand escalates.",
+          "It completely avoids recruiting Type II fibers during any athletic competition.",
+          "It recruits muscle fibers randomly regardless of workload or firing frequency."
+        ],
+        "correct": 1,
+        "rationale": "In accordance with the Henneman size principle, the CNS recruits fatigue-resistant, oxidative Type I fibers for low-to-moderate efforts, and progressively recruits high-power, fast glycolytic Type II fibers as force and velocity requirements rise."
+      },
+      {
+        "id": 8,
+        "q": "When an endurance athlete runs out of muscle and liver glycogen ('hitting the wall'), why are they forced to dramatically reduce their running pace?",
+        "opts": [
+          "The athlete's mitochondria can no longer synthesize ATP from any fuel source.",
+          "The athlete must rely predominantly on fat oxidation, which has a substantially slower rate (power) of ATP resynthesis.",
+          "The body converts all remaining blood glucose into adipose tissue.",
+          "Myosin heads become permanently locked to actin filaments."
+        ],
+        "correct": 1,
+        "rationale": "When glycogen stores are depleted, muscle fibers must rely almost exclusively on fat oxidation. Because fat oxidation produces ATP at a slower rate (power) than carbohydrate oxidation, the athlete is forced to decelerate to a pace matching fat's lower ATP synthesis rate."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "According to Table 2.3 in the textbook, which of the following characteristics describe the anaerobic glycolytic system? (Select all that apply.)",
+        "opts": [
+          "Operates within the soluble cytoplasm (sarcoplasm)",
+          "Does not require molecular oxygen (anaerobic)",
+          "Utilizes glucose or stored glycogen as its fuel substrate",
+          "Possesses a virtually unlimited capacity to produce ATP"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The glycolytic system operates in the cytoplasm, does not require oxygen, and utilizes glucose or glycogen. It has low-to-moderate capacity, NOT unlimited capacity (which is unique to fat oxidation)."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following comparisons between the ATP-PCr system and fat oxidation are TRUE based on Figure 2.13 and Table 2.3? (Select all that apply.)",
+        "opts": [
+          "The ATP-PCr system delivers power at a substantially faster rate than fat oxidation.",
+          "Fat oxidation provides a vastly greater cumulative capacity for ATP production than the ATP-PCr system.",
+          "The ATP-PCr system requires molecular oxygen, whereas fat oxidation is anaerobic.",
+          "Fat oxidation supports sustained low-intensity exercise, whereas ATP-PCr supports brief explosive efforts."
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Statements 1, 2, and 4 correctly define the reciprocal relation between the two systems. Statement 3 is false: ATP-PCr is anaerobic, while fat oxidation strictly requires oxygen."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following factors limit the rate or capacity of mitochondrial carbohydrate oxidation during sustained vigorous exercise? (Select all that apply.)",
+        "opts": [
+          "Depletion of intramuscular muscle glycogen stores",
+          "Depletion of hepatic liver glycogen leading to hypoglycemia",
+          "Exhaustion of whole-body adipose tissue triglyceride reserves",
+          "Cardiorespiratory limitations in delivery of molecular oxygen"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Carbohydrate oxidation is limited by muscle glycogen depletion, liver glycogen depletion (hypoglycemia), and cardiorespiratory oxygen delivery (VO2max). Adipose triglyceride reserves are not depleted during exercise."
+      },
+      {
+        "id": 4,
+        "q": "In designing an athletic conditioning program, which training adaptations directly enhance the power or capacity of human energy systems? (Select all that apply.)",
+        "opts": [
+          "High-intensity sprint training increases intramuscular resting PCr stores and creatine kinase activity.",
+          "Endurance training stimulates mitochondrial biogenesis and elevates beta-oxidation enzyme density.",
+          "Repeated sprint intervals enhance intracellular carnosine and bicarbonate buffering capacity.",
+          "Resistance training permanently converts all oxidative mitochondria into contractile actin filaments."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Options 1, 2, and 3 are established bioenergetic adaptations. Option 4 is physiologically absurd; mitochondria are double-membraned organelles and do not convert into myofilaments."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "According to Figure 2.13, an energy system with a very fast rate of ATP production typically possesses a very large total capacity.",
+        "ans": false,
+        "feedback": "False. Figure 2.13 demonstrates a reciprocal (inverse) relationship: systems with a fast rate of production (like ATP-PCr) possess very low capacity, while systems with a slow rate (like fat oxidation) possess unlimited capacity."
+      },
+      {
+        "id": 2,
+        "q": "Fat oxidation produces energy at a slower rate than carbohydrate oxidation, but its total capacity to produce energy is virtually unlimited.",
+        "ans": true,
+        "feedback": "True. As stated in Section 2.5 and Table 2.3, fat oxidation produces energy at a slower rate, but the amount of energy it can produce is virtually unlimited."
+      },
+      {
+        "id": 3,
+        "q": "The ATP-PCr system operates inside the mitochondria and requires molecular oxygen.",
+        "ans": false,
+        "feedback": "False. Table 2.3 clearly specifies that the ATP-PCr system operates in the soluble cytoplasm (sarcoplasm) and is anaerobic (does not require oxygen)."
+      },
+      {
+        "id": 4,
+        "q": "Fast-twitch Type IIx muscle fibers are structurally optimized for high-power, low-capacity anaerobic exertion.",
+        "ans": true,
+        "feedback": "True. Type IIx fibers possess high stores of phosphocreatine, high creatine kinase and PFK activities, and rapid actomyosin ATPase shortening velocities."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Figure 2.13 illustrates the reciprocal relationship among the energy systems with respect to **power** and capacity.",
+        "targets": [
+          "power"
+        ],
+        "optionsBank": [
+          "power",
+          "volume",
+          "temperature",
+          "viscosity"
+        ],
+        "hint": "Refers to the maximal rate or speed of ATP resynthesis per unit time."
+      },
+      {
+        "id": 2,
+        "statement": "According to Table 2.3, the capacity of the oxidative system utilizing fat is virtually **unlimited**.",
+        "targets": [
+          "unlimited"
+        ],
+        "optionsBank": [
+          "unlimited",
+          "depleted",
+          "negligible",
+          "transient"
+        ],
+        "hint": "Refers to the immense reservoir of tens of thousands of kilocalories stored in adipose tissue."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A marathon runner experiences severe exhaustion at kilometer 32 (mile 20), commonly called 'hitting the wall.' Their heart rate drops, running speed plummets by 3 minutes per mile, and they feel profound muscular heaviness. Using the bioenergetic principles of Figure 2.13 and Table 2.3, explain the physiological mechanism causing this sudden performance decline.",
+        "model": "Hitting the wall at kilometer 32 represents the classic bioenergetic consequence of total muscle and liver glycogen depletion. During the initial hours of the marathon, the runner relied heavily on mitochondrial carbohydrate oxidation, which delivers energy at a moderate rate (~2.5 mmol ATP/kg/s) capable of sustaining a fast marathon race pace. However, carbohydrate capacity is strictly limited by glycogen reserves (~2,000 to 2,500 kcal). Once glycogen is exhausted, the muscle fibers are forced to derive virtually 100% of their ATP resynthesis from fat oxidation. As established in Figure 2.13 and Table 2.3, fat oxidation has a substantially slower rate of ATP production (~1.2 mmol ATP/kg/s) because of the complex transport, lipolytic, and beta-oxidation kinetics required to metabolize fatty acids. Because active cross-bridges cannot receive ATP rapidly enough to maintain the previous stride frequency and force, the runner must drastically reduce running speed to match the slower ATP synthesis rate supported by fat oxidation.",
+        "criteria": [
+          "Identifies glycogen depletion as the cause of hitting the wall, terminating carbohydrate oxidation.",
+          "Contrasts the faster rate (power) of carbohydrate oxidation with the substantially slower rate of fat oxidation.",
+          "Explains that the runner must decelerate because cross-bridges cannot obtain ATP fast enough from fat oxidation alone to sustain race pace."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An exercise scientist designs a high-intensity interval training (HIIT) protocol consisting of 10-second maximal sprints on a cycle ergometer interspersed with either 15 seconds of rest (Group A) or 3 minutes of rest (Group B). Based on the power and capacity characteristics of the ATP-PCr system (Table 2.3), predict and explain the power output trends across 10 sprint repetitions for Group A versus Group B.",
+        "model": "The power output trends will diverge dramatically between the two groups due to the bioenergetic characteristics of the ATP-PCr system. Group A (15 seconds rest) will experience a rapid, severe decline in power output after the first 2 to 3 sprints. A 10-second maximal sprint depletes intramuscular phosphocreatine by 50% to 70%. Because PCr resynthesis requires aerobic ATP production and has a biological half-time of ~30 seconds, 15 seconds is grossly insufficient to replenish PCr. Consequently, Group A will begin subsequent sprints with depleted PCr reserves, forcing active fibers to rely prematurely on anaerobic glycolysis, driving early lactic acidosis and cross-bridge contractile failure. In contrast, Group B (3 minutes rest) will maintain near-maximal power output across all 10 repetitions. Three minutes of passive aerobic recovery allows >90% to 95% complete resynthesis of intramuscular phosphocreatine, enabling the ATP-PCr system to deliver its characteristic maximal power output during each successive 10-second bout.",
+        "criteria": [
+          "Predicts that Group A will experience rapid power decrements while Group B maintains high power across repetitions.",
+          "Explains that a 10-second sprint severely depletes PCr, which requires oxidative phosphorylation for resynthesis.",
+          "Details that 15 seconds of rest leaves PCr severely depleted forcing early glycolytic acidosis, whereas 3 minutes allows >90-95% PCr replenishment."
+        ]
+      }
+    ]
+  }
+}

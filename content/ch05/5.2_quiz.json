@@ -1,0 +1,502 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Under quiet resting conditions, what is the approximate whole-body oxygen consumption of an average adult?",
+        "opts": [
+          "0.3 L of O\u2082/min (300 mL/min)",
+          "1.5 L of O\u2082/min",
+          "0.05 L of O\u2082/min",
+          "3.5 L of O\u2082/min"
+        ],
+        "correct": 0,
+        "rationale": "At rest, an average healthy adult consumes approximately 0.3 L of O\u2082/min (or ~300 mL/min), which satisfies basal metabolic energy requirements."
+      },
+      {
+        "id": 2,
+        "q": "Assuming a standard mixed diet yielding a resting RER of 0.80 (4.80 kcal/L O\u2082), what is the estimated 24-hour resting caloric expenditure of a 70 kg adult consuming 0.3 L O\u2082/min?",
+        "opts": [
+          "Approximately 2,074 kcal/day",
+          "Approximately 500 kcal/day",
+          "Approximately 4,500 kcal/day",
+          "Approximately 10,000 kcal/day"
+        ],
+        "correct": 0,
+        "rationale": "0.3 L O\u2082/min \u00d7 60 min/h \u00d7 24 h/day = 432 L O\u2082/day. Multiplying 432 L O\u2082 by 4.80 kcal/L O\u2082 yields 2,073.6 kcal/day (~2,074 kcal/day)."
+      },
+      {
+        "id": 3,
+        "q": "Which set of standardized clinical laboratory conditions is strictly required to determine a true Basal Metabolic Rate (BMR)?",
+        "opts": [
+          "Supine position in a thermoneutral room, measured immediately upon waking after at least 8 hours of sleep and at least 12 hours of fasting",
+          "Seated position immediately after a high-carbohydrate breakfast and 30 minutes of light cycling",
+          "Standing position in a cold environment (10\u00b0C) after 2 hours of fasting",
+          "Sleeping in a metabolic chamber after 24 hours of continuous high-intensity exercise"
+        ],
+        "correct": 0,
+        "rationale": "A true BMR requires strict standardized conditions: supine posture, thermoneutral environment, immediately upon waking after \u22658 hours of sleep, and \u226512 hours of fasting."
+      },
+      {
+        "id": 4,
+        "q": "How does Resting Metabolic Rate (RMR) compare to Basal Metabolic Rate (BMR) in clinical and research settings?",
+        "opts": [
+          "RMR does not require overnight laboratory sleep, is evaluated after 4 to 6 hours of fasting, and is typically 5% to 10% higher than BMR",
+          "RMR is strictly 50% lower than BMR because it is measured during sleep",
+          "RMR is identical to BMR in all clinical settings with zero difference",
+          "RMR is measured exclusively during maximal sprint exercise on a treadmill"
+        ],
+        "correct": 0,
+        "rationale": "Because true BMR requires overnight laboratory lodging, researchers measure RMR (4\u20136 h fasting, resting quietly without overnight sleep), which is typically 5% to 10% higher than BMR."
+      },
+      {
+        "id": 5,
+        "q": "What is the single most powerful biological determinant of an individual's basal and resting metabolic rate?",
+        "opts": [
+          "Fat-free mass (FFM)",
+          "Total subcutaneous adipose mass",
+          "Circulating blood glucose level",
+          "Resting respiratory tidal volume"
+        ],
+        "correct": 0,
+        "rationale": "Because skeletal muscle and visceral organs possess high metabolic activity compared to adipose tissue, BMR is directly related to fat-free mass (FFM)."
+      },
+      {
+        "id": 6,
+        "q": "What oxygen uptake response is characteristically observed during constant-power submaximal exercise performed below the lactate threshold?",
+        "opts": [
+          "Oxygen uptake increases rapidly and achieves a stable steady-state within 1 to 2 minutes, showing a linear relationship with power output",
+          "Oxygen uptake continues to rise exponentially until volitional exhaustion",
+          "Oxygen uptake drops immediately to zero due to anaerobic inhibition",
+          "Oxygen uptake remains completely unchanged from resting baseline"
+        ],
+        "correct": 0,
+        "rationale": "Below the lactate threshold, oxygen uptake rises from resting values to reach a stable steady-state value within 1 to 2 minutes, demonstrating a linear relationship with work rate."
+      },
+      {
+        "id": 7,
+        "q": "What is the primary physiological mechanism responsible for the slow component of oxygen uptake kinetics observed during constant-power exercise above the lactate threshold?",
+        "opts": [
+          "Altered motor unit recruitment with progressive recruitment of less efficient Type II (fast-twitch) muscle fibers",
+          "Complete depletion of total body water and cessation of sweating",
+          "Sudden failure of the pulmonary alveoli to diffuse oxygen",
+          "Rapid conversion of cardiac muscle into skeletal muscle"
+        ],
+        "correct": 0,
+        "rationale": "Above the lactate threshold, VO\u2082 continues to rise beyond 1 to 2 minutes. The primary mechanism is the recruitment of less efficient Type II muscle fibers, which require more oxygen per unit of power output."
+      },
+      {
+        "id": 8,
+        "q": "What is the definitive laboratory criterion confirming that an individual has reached true maximal oxygen uptake (VO\u2082max) during incremental exercise testing?",
+        "opts": [
+          "A plateau in oxygen consumption (change \u2264 150 mL/min) despite a further increase in exercise workload",
+          "Reaching a heart rate of exactly 100 beats per minute",
+          "Complete inability to breathe through the metabolic mouthpiece",
+          "A decrease in blood lactate concentration to zero"
+        ],
+        "correct": 0,
+        "rationale": "The classic physiological criterion for true VO\u2082max is a plateau in VO\u2082 despite an increase in exercise intensity (defined as an increase \u2264 150 mL/min)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological factors directly influence an individual's Basal Metabolic Rate (BMR)? (Select all that apply)",
+        "opts": [
+          "Fat-free mass (FFM) and body surface area",
+          "Biological age and core body temperature",
+          "Endocrine hormones such as thyroxine and epinephrine",
+          "Atmospheric argon concentration"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "BMR is determined by fat-free mass, surface area, age, core temperature (Q\u2081\u2080 effect), psychological stress, and hormones (thyroxine, epinephrine). Atmospheric argon has no physiological regulatory role."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately contrast the slow component of VO\u2082 kinetics with VO\u2082 drift? (Select all that apply)",
+        "opts": [
+          "The slow component occurs at power outputs above the lactate threshold, whereas VO\u2082 drift occurs well below the lactate threshold",
+          "The slow component is primarily caused by Type II muscle fiber recruitment",
+          "VO\u2082 drift is a subtle, gradual increase during prolonged exercise linked to elevated core temperature, ventilation, and catecholamines",
+          "Both phenomena represent identical physiological mechanisms and identical intensity domains"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The slow component occurs >LT due to Type II fiber recruitment. VO\u2082 drift occurs <LT during prolonged submaximal exercise due to ventilation, catecholamines, and core temperature."
+      },
+      {
+        "id": 3,
+        "q": "Which statements correctly distinguish peak oxygen uptake (VO\u2082peak) from true maximal oxygen uptake (VO\u2082max)? (Select all that apply)",
+        "opts": [
+          "A true VO\u2082max requires demonstrating an oxygen consumption plateau despite an increase in workload",
+          "VO\u2082peak is the highest oxygen uptake achieved when volitional exhaustion halts testing before a plateau is reached",
+          "A marathon runner will typically achieve a higher VO\u2082 on a treadmill (VO\u2082max) than on a cycle ergometer (VO\u2082peak) due to localized quadriceps fatigue",
+          "VO\u2082peak and VO\u2082max are always mathematically identical in all testing modalities"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "VO\u2082max requires a plateau; VO\u2082peak occurs when fatigue precedes a plateau. Run-trained athletes reach true VO\u2082max on treadmills but stop prematurely on cycles due to localized quadriceps fatigue."
+      },
+      {
+        "id": 4,
+        "q": "Which physiological factors explain why adult females generally have VO\u2082max values lower than adult males of similar training status? (Select all that apply)",
+        "opts": [
+          "Females generally possess lower relative fat-free mass and higher percent body fat",
+          "Females have lower blood hemoglobin concentrations, reducing arterial oxygen-carrying capacity",
+          "Females have significantly smaller pulmonary lung volumes and smaller cardiac stroke volumes on average",
+          "Females lack mitochondria in skeletal muscle fibers"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Sex differences in VO\u2082max stem from body composition (lower FFM, higher fat mass), lower hemoglobin content, and smaller cardiac/pulmonary dimensions. Both sexes possess functional mitochondria."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "At rest, an average healthy adult consumes approximately 0.3 L of O\u2082/min, resulting in a baseline energy expenditure of approximately 2,074 kcal/day for a 70 kg individual.",
+        "ans": true,
+        "feedback": "True. With resting VO\u2082 of 0.3 L/min and an RER of 0.80 (4.80 kcal/L O\u2082), 24-hour resting expenditure equals 432 L O\u2082 \u00d7 4.80 kcal/L = 2,074 kcal/day."
+      },
+      {
+        "id": 2,
+        "q": "Basal metabolic rate gradually increases with advancing age after age 30 due to progressive increases in fat-free mass.",
+        "ans": false,
+        "feedback": "False. BMR gradually decreases with increasing age (by ~1% to 2% per decade after age 25\u201330), primarily due to the loss of metabolically active fat-free mass (sarcopenia)."
+      },
+      {
+        "id": 3,
+        "q": "During constant-work-rate cycle exercise performed above the lactate threshold, oxygen uptake continues to rise progressively rather than stabilizing at 1 to 2 minutes.",
+        "ans": true,
+        "feedback": "True. This non-steady-state upward drift above the lactate threshold is termed the slow component of oxygen uptake kinetics."
+      },
+      {
+        "id": 4,
+        "q": "An elite marathon runner tested to volitional exhaustion on a cycle ergometer will always reach their true VO\u2082max with an observable plateau.",
+        "ans": false,
+        "feedback": "False. Runners tested on cycle ergometers typically experience localized quadriceps muscle fatigue before reaching a true cardiorespiratory VO\u2082 plateau, achieving a VO\u2082peak instead."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "BMR testing requires at least **8 hours of sleep** and **12 hours of fasting**, while RMR values are typically **5% to 10% higher**.",
+        "targets": [
+          "8 hours of sleep",
+          "12 hours of fasting",
+          "5% to 10% higher"
+        ],
+        "optionsBank": [
+          "8 hours of sleep",
+          "12 hours of fasting",
+          "5% to 10% higher",
+          "2 hours of sleep",
+          "48 hours of fasting",
+          "50% lower"
+        ],
+        "hint": "Identify the sleep and fasting constraints for BMR and the percentage difference between BMR and RMR."
+      },
+      {
+        "id": 2,
+        "statement": "The slow component occurs **above the lactate threshold** primarily due to the **recruitment of Type II muscle fibers**.",
+        "targets": [
+          "above the lactate threshold",
+          "recruitment of Type II muscle fibers"
+        ],
+        "optionsBank": [
+          "above the lactate threshold",
+          "recruitment of Type II muscle fibers",
+          "below the lactate threshold",
+          "depletion of blood hemoglobin",
+          "cessation of breathing"
+        ],
+        "hint": "Identify the exercise intensity domain and physiological recruitment mechanism responsible for the slow component of VO\u2082."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the difference between true maximal oxygen uptake (VO\u2082max) and peak oxygen uptake (VO\u2082peak), describing the primary physiological criterion for VO\u2082max and giving a classic example of why an athlete may achieve VO\u2082peak.",
+        "model": "Maximal oxygen uptake (VO\u2082max) is the physiological ceiling for whole-body oxygen consumption and aerobic ATP resynthesis. The primary laboratory criterion confirming true VO\u2082max is an oxygen consumption plateau, defined as an increase in VO\u2082 of \u2264 150 mL/min despite an increase in exercise workload. In contrast, peak oxygen uptake (VO\u2082peak) represents the highest VO\u2082 achieved during an incremental exercise test when the participant stops due to volitional exhaustion, localized muscle fatigue, or symptoms before a true plateau is reached. For example, when an elite marathon runner is tested on a cycle ergometer, localized quadriceps fatigue and lactic acidosis halt the test before central cardiac output and pulmonary oxygen transport are driven to maximal limits, resulting in a VO\u2082peak that is 5% to 15% lower than their treadmill VO\u2082max.",
+        "criteria": [
+          "Define VO\u2082max and state the plateau criterion (\u2264 150 mL/min increase despite increasing workload).",
+          "Define VO\u2082peak as the highest attained oxygen uptake when fatigue halts testing before a plateau.",
+          "Provide an applied modality example (runner tested on cycle ergometer halting due to localized quadriceps fatigue vs treadmill VO\u2082max)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Mechanistically differentiate the slow component of oxygen uptake kinetics from VO\u2082 drift, detailing the exercise intensity domains, time courses, and physiological drivers of each.",
+        "model": "The slow component of VO\u2082 kinetics and VO\u2082 drift represent two distinct non-steady-state increases in oxygen uptake during constant-work-rate exercise. The slow component occurs strictly at exercise intensities above the lactate threshold. It becomes evident after 1 to 2 minutes of exercise and continues to drift upward toward VO\u2082max over 5 to 15 minutes. Its primary mechanism is an alteration in motor unit recruitment: as slow-twitch Type I fibers fatigue, the central nervous system recruits less metabolically efficient fast-twitch Type II muscle fibers, which require more oxygen per unit of power output. Conversely, VO\u2082 drift occurs during prolonged submaximal exercise performed well below the lactate threshold (e.g., > 60 min of continuous running). It is a more gradual upward drift driven by progressive elevations in core body temperature (accelerating mitochondrial enzyme kinetics via Q\u2081\u2080), the energetic cost of increased pulmonary ventilation, and rising circulating catecholamines.",
+        "criteria": [
+          "Contrast intensity domains (slow component: above lactate threshold; VO\u2082 drift: well below lactate threshold).",
+          "Contrast kinetic time courses (slow component: onset after 1\u20132 min, rapid rise; VO\u2082 drift: slow, gradual rise during prolonged work > 60 min).",
+          "Detail physiological mechanisms (slow component: Type II fiber recruitment; VO\u2082 drift: core temperature, ventilation, and catecholamines)."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the physiological definition of the oxygen deficit incurred during the transition from rest to steady-state exercise?",
+        "opts": [
+          "The difference between the oxygen required for a given exercise intensity and the actual oxygen consumed during the initial minutes of exercise",
+          "The total volume of carbon dioxide retained in venous blood",
+          "The amount of oxygen consumed during overnight sleep",
+          "The permanent loss of oxygen transport capacity in red blood cells"
+        ],
+        "correct": 0,
+        "rationale": "The oxygen deficit represents the lag in oxygen delivery at exercise onset, calculated as the difference between oxygen required for steady-state ATP resynthesis and actual oxygen consumed."
+      },
+      {
+        "id": 2,
+        "q": "What is Excess Postexercise Oxygen Consumption (EPOC)?",
+        "opts": [
+          "The volume of oxygen consumed during recovery that is above that normally consumed at rest",
+          "The volume of oxygen consumed during the initial 10 seconds of sprinting",
+          "The total amount of nitrogen gas exhaled following exercise",
+          "The oxygen consumed exclusively by the kidneys during digestion"
+        ],
+        "correct": 0,
+        "rationale": "EPOC is the volume of oxygen consumed during the minutes or hours immediately after exercise cessation that exceeds baseline resting oxygen consumption."
+      },
+      {
+        "id": 3,
+        "q": "According to the classical theory of 'oxygen debt', what did the fast component of the recovery curve represent?",
+        "opts": [
+          "The oxygen required to resynthesize the high-energy phosphates ATP and phosphocreatine (PCr) cleaved at exercise onset",
+          "The oxidation of blood lactate in the liver to glycogen",
+          "The immediate loss of core body temperature",
+          "The synthesis of new skeletal muscle capillaries"
+        ],
+        "correct": 0,
+        "rationale": "Classical theory stated that the fast component represented the alactacid debt, which rebuilt ATP and PCr stores cleaved during the initial stages of exercise."
+      },
+      {
+        "id": 4,
+        "q": "Why is the classical theory of EPOC considered overly simplistic by modern exercise physiologists?",
+        "opts": [
+          "EPOC is also driven by elevated body temperature, cardiorespiratory work, catecholamines, and replenishing hemoglobin and myoglobin oxygen stores",
+          "EPOC does not involve any oxygen consumption whatsoever",
+          "Blood lactate is never cleared following exercise",
+          "High-energy phosphates are never resynthesized once broken down"
+        ],
+        "correct": 0,
+        "rationale": "Modern research shows that EPOC reflects elevated core temperature (Q\u2081\u2080 effect), elevated breathing and heart rate, catecholamine stimulation, and re-oxygenating myoglobin/hemoglobin."
+      },
+      {
+        "id": 5,
+        "q": "How is the lactate threshold best defined physiologically?",
+        "opts": [
+          "The point during exercise of increasing intensity when the rate of lactate production exceeds the rate of systemic lactate clearance",
+          "The point where skeletal muscles completely cease producing lactic acid",
+          "The exact exercise intensity where breathing rate drops to resting levels",
+          "The point where an athlete switches 100% to fat oxidation"
+        ],
+        "correct": 0,
+        "rationale": "Lactate threshold is defined as the point during exercise of increasing intensity when the rate of lactate production surpasses the rate of lactate clearance, causing blood lactate accumulation."
+      },
+      {
+        "id": 6,
+        "q": "At what percentage of VO\u2082max does the lactate threshold typically occur in untrained individuals versus elite endurance athletes?",
+        "opts": [
+          "50% to 60% of VO\u2082max in untrained individuals; 70% to 80% of VO\u2082max in elite endurance athletes",
+          "10% of VO\u2082max in untrained individuals; 20% in elite athletes",
+          "95% of VO\u2082max in untrained individuals; 40% in elite athletes",
+          "Exactly 100% of VO\u2082max in all humans regardless of training"
+        ],
+        "correct": 0,
+        "rationale": "Untrained individuals reach lactate threshold at approximately 50% to 60% of VO\u2082max, whereas elite endurance athletes reach it at 70% to 80% of VO\u2082max (or higher)."
+      },
+      {
+        "id": 7,
+        "q": "In the classic Runner A vs. Runner B comparison, both runners had identical VO\u2082max values (64\u201365 mL/kg/min) and ran marathons at 85% VO\u2082max. Why did Runner B beat Runner A by 13 minutes?",
+        "opts": [
+          "Runner B possessed superior economy of effort, consuming significantly less oxygen at all running speeds faster than 11.3 km/h",
+          "Runner B had a VO\u2082max that was twice as high as Runner A",
+          "Runner A walked the entire 26.2 miles",
+          "Runner B consumed 100% fat and zero carbohydrates"
+        ],
+        "correct": 0,
+        "rationale": "Runner B consumed less oxygen at any given running speed >11.3 km/h due to superior running economy, conferring a decided competitive advantage that resulted in a 13-minute marathon victory."
+      },
+      {
+        "id": 8,
+        "q": "What is the proper hierarchical ranking of the four primary characteristics of successful endurance athletes in order of importance?",
+        "opts": [
+          "1. High VO\u2082max; 2. High lactate threshold; 3. High economy of effort; 4. High percentage of Type I muscle fibers",
+          "1. High percent body fat; 2. Low VO\u2082max; 3. Low lactate threshold; 4. High Type IIx fibers",
+          "1. High percentage of Type II fibers; 2. High anaerobic power; 3. High BMR; 4. Low heart rate",
+          "1. Low blood volume; 2. High lung volume; 3. Low cardiac output; 4. High stroke volume"
+        ],
+        "correct": 0,
+        "rationale": "The textbook ranks the four key characteristics in order: (1) High VO\u2082max, (2) High lactate threshold (% VO\u2082max), (3) High economy of effort, and (4) High percentage of Type I muscle fibers."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological factors contribute significantly to Excess Postexercise Oxygen Consumption (EPOC)? (Select all that apply)",
+        "opts": [
+          "Replenishing oxygen stores in hemoglobin and myoglobin",
+          "Elevated core body temperature accelerating metabolic enzyme rates",
+          "Increased cardiorespiratory work required to clear metabolic CO\u2082",
+          "Sustained elevations in circulating catecholamines (epinephrine and norepinephrine)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four factors contribute directly to modern EPOC: myoglobin/hemoglobin re-oxygenation, elevated body temperature, cardiorespiratory work, and catecholamine stimulation."
+      },
+      {
+        "id": 2,
+        "q": "Which factors directly govern blood lactate concentration during progressive exercise? (Select all that apply)",
+        "opts": [
+          "Rate of lactate production in contracting skeletal muscle fibers",
+          "Rate of lactate clearance by the liver, heart, kidneys, and oxidative muscle fibers",
+          "Recruitment of fast-twitch Type II muscle fibers accelerating glycolysis",
+          "Atmospheric humidity in the testing laboratory"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Blood lactate concentration represents the dynamic balance between production (glycolysis, Type II recruitment) and systemic clearance (liver, heart, kidneys, oxidative fibers)."
+      },
+      {
+        "id": 3,
+        "q": "Which biomechanical and physiological factors explain differences in running and swimming economy? (Select all that apply)",
+        "opts": [
+          "Differences in vertical body oscillation (bounce) during running strides",
+          "Elastic energy storage and return in tendon structures",
+          "Efficient application of force against water resistance and buoyancy in swimming",
+          "Differences in hair color and eye pigmentation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Economy is influenced by stride mechanics (vertical bounce), elastic tendon properties, and in swimming by force application against water drag and body buoyancy."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect the energy costs of sprinting versus jogging? (Select all that apply)",
+        "opts": [
+          "Sprinting at 25 km/h expends approximately 29 kcal/min, but can be maintained for only brief seconds",
+          "Jogging at 11 km/h expends approximately 14.5 kcal/min, half that of sprinting",
+          "Jogging can be maintained for considerably longer, resulting in greater total energy expenditure for an exercise session",
+          "Sprinting expends zero calories because it is completely anaerobic"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Sprinting expends ~29 kcal/min for seconds; jogging expends ~14.5 kcal/min for extended durations, producing vastly greater cumulative session caloric expenditure."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An oxygen deficit is incurred only during maximal sprinting and does not occur during light, submaximal exercise.",
+        "ans": false,
+        "feedback": "False. An oxygen deficit accrues even at low exercise intensities because cardiorespiratory oxygen delivery requires several minutes to reach steady-state requirements."
+      },
+      {
+        "id": 2,
+        "q": "Modern exercise physiology confirms that EPOC depends on elevated body temperature, elevated catecholamines, and cardiorespiratory work in addition to ATP/PCr resynthesis.",
+        "ans": true,
+        "feedback": "True. Quantitative research proves that EPOC is multi-factorial, driven by temperature, breathing work, catecholamines, and myoglobin re-oxygenation."
+      },
+      {
+        "id": 3,
+        "q": "Between two athletes with identical VO\u2082max values, the athlete with the higher lactate threshold will typically exhibit superior endurance performance.",
+        "ans": true,
+        "feedback": "True. The lactate threshold dictates the highest fractional utilization of VO\u2082max that can be sustained without fatiguing acidosis, making it a superior race pace predictor."
+      },
+      {
+        "id": 4,
+        "q": "Commercial cardio exercise machines accurately display total caloric cost because their algorithms include the metabolic cost of post-exercise EPOC.",
+        "ans": false,
+        "feedback": "False. Commercial machine readouts typically ignore individual movement economy and completely omit the metabolic cost of EPOC, underestimating total session caloric expenditure."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Lactate threshold occurs at **50% to 60% of VO\u2082max** in untrained individuals, but reaches **70% to 80% of VO\u2082max** in elite endurance athletes.",
+        "targets": [
+          "50% to 60% of VO\u2082max",
+          "70% to 80% of VO\u2082max"
+        ],
+        "optionsBank": [
+          "50% to 60% of VO\u2082max",
+          "70% to 80% of VO\u2082max",
+          "10% to 20% of VO\u2082max",
+          "95% to 100% of VO\u2082max",
+          "zero percent"
+        ],
+        "hint": "Identify the normative lactate threshold percentages of VO\u2082max for untrained versus elite endurance performers."
+      },
+      {
+        "id": 2,
+        "statement": "The four key endurance traits in order are **high VO\u2082max**, **high lactate threshold**, **high economy of effort**, and high percentage of Type I fibers.",
+        "targets": [
+          "high VO\u2082max",
+          "high lactate threshold",
+          "high economy of effort"
+        ],
+        "optionsBank": [
+          "high VO\u2082max",
+          "high lactate threshold",
+          "high economy of effort",
+          "high blood pressure",
+          "high body fat percentage"
+        ],
+        "hint": "Identify the top three ranked characteristics of successful aerobic endurance athletes."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why an oxygen deficit occurs at the beginning of an exercise bout, detail how muscles meet ATP demands during this lag, and explain the multi-factorial basis of modern EPOC.",
+        "model": "At the onset of exercise, cellular ATP demand increases immediately, but the cardiovascular and pulmonary transport systems require several minutes (1 to 2 minutes) to increase cardiac output, ventilation, and capillary blood flow to reach steady-state oxygen delivery. This lag creates an oxygen deficit\u2014the difference between oxygen required for steady-state ATP resynthesis and actual oxygen consumed. During this transition, skeletal muscle meets ATP demand anaerobically by cleaving phosphocreatine (PCr) via creatine kinase and accelerating anaerobic glycolysis. Following exercise, oxygen consumption remains elevated above resting baseline (EPOC). While classical theory viewed this as simple repayment of phosphagens (fast component) and lactate clearance (slow component), modern physiology shows EPOC is multi-factorial: it is driven by replenishing hemoglobin and myoglobin oxygen stores, elevated core body temperature accelerating metabolic enzyme rates (Q\u2081\u2080 effect), increased energy cost of respiratory and cardiac muscles clearing CO\u2082, and sustained metabolic stimulation from circulating catecholamines.",
+        "criteria": [
+          "Explain the cause of oxygen deficit (cardiorespiratory transport lag vs immediate muscle ATP demand).",
+          "State anaerobic pathways bridging the gap (phosphocreatine hydrolysis and anaerobic glycolysis).",
+          "Detail multi-factorial drivers of modern EPOC (myoglobin/hemoglobin replenishment, core temperature/Q\u2081\u2080 effect, respiratory/cardiac work, catecholamines)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Analyze how lactate threshold and economy of effort interact to determine marathon running performance, referencing the classic Runner A vs. Runner B case study.",
+        "model": "Lactate threshold (LT) and economy of effort are the primary determinants of competitive endurance performance among athletes with similar VO\u2082max values. While VO\u2082max sets the aerobic ceiling, LT dictates the fractional utilization (% VO\u2082max) an athlete can sustain for hours without accumulating fatiguing hydrogen ions. Economy of effort dictates the oxygen cost required to maintain a given running velocity. The classic case study of Runner A and Runner B illustrates this interaction: both runners had identical VO\u2082max values (64 to 65 mL/kg/min) and both competed at an identical relative intensity of 85% of their VO\u2082max. However, Runner B possessed superior running economy, consuming significantly less oxygen at all running speeds faster than 11.3 km/h (7.0 mph). Because Runner B required less oxygen and glycogen per stride at race pace, he was able to run at a faster velocity for the same metabolic cost, defeating Runner A by an average margin of 13 minutes across competitive marathons.",
+        "criteria": [
+          "Explain the role of lactate threshold (dictates fractional utilization of VO\u2082max without fatiguing acidosis).",
+          "Explain economy of effort (steady-state oxygen cost per unit velocity).",
+          "Detail the Runner A vs Runner B case study (identical VO\u2082max of 64\u201365 mL/kg/min, identical 85% VO\u2082max pace, Runner B wins by 13 min due to superior running economy)."
+        ]
+      }
+    ]
+  }
+}

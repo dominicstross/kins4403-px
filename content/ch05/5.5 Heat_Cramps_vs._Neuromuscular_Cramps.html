@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="vitals">
+  <title>Heat Cramps vs. Neuromuscular Cramps — Exercise Physiology Explainer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:wght@300..900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces */
+      --background: #ffffff;
+      --surface-container-low: #f1f7f8;
+      --surface-container: #e3f1f3;
+      --surface-container-high: #d5e9ec;
+
+      /* Text */
+      --on-surface: #1b2b33;
+      --on-surface-variant: #46585f;
+
+      /* Rules */
+      --outline: #7b9198;
+      --outline-variant: #d5e3e5;
+
+      /* Accents */
+      --primary: #0f7c8a;
+      --primary-hover: #0b626d;
+      --on-primary: #ffffff;
+      --primary-container: #e3f1f3;
+      --on-primary-container: #0a5560;
+      --secondary: #1d5e3a;
+      --tertiary: #2e7d4f;
+      --error: #b3261e;
+      --on-error: #ffffff;
+
+      /* Data series, in order of use */
+      --data-1: #0f7c8a;                   /* Neuromuscular pathway (teal) */
+      --data-2: #2e7d4f;                   /* Homeostasis / target range (green) */
+      --data-3: #b86e00;                   /* Caution / watch mark (amber, non-text) */
+      --data-4: #5c5fb0;                   /* Heat cramp pathway (indigo) */
+      --data-4-container: #eef0fa;         /* Pale indigo tint */
+      --on-data-4-container: #393b7a;      /* Accessible dark indigo text */
+      --data-context: #b8c7ca;             /* Context series and gridlines */
+
+      /* Fonts */
+      --font-headline: 'Figtree', sans-serif;
+      --font-body: 'Atkinson Hyperlegible', sans-serif;
+      --font-label: 'Figtree', sans-serif;
+
+      /* Shape */
+      --rounded: 0.625rem;
+      --rounded-lg: 0.875rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --top-bar: 6px solid var(--primary);
+      --status-bar-width: 4px;
+      --card-border: 1px solid var(--outline-variant);
+      --card-lift: 0 1px 2px rgb(27 43 51 / 0.05), 0 6px 16px rgb(27 43 51 / 0.05);
+
+      /* Shared semantic & focus tokens */
+      --positive: var(--tertiary);
+      --warning: var(--data-3);
+      --focus: var(--primary);
+
+      /* Narrative type scale */
+      --display-size:  clamp(2.25rem, 1.35rem + 3.2vw, 3.5rem);
+      --headline-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.25rem);
+      --subhead-size:  clamp(1.1875rem, 1.06rem + 0.5vw, 1.375rem);
+      --body-size:     clamp(1.0625rem, 1rem + 0.2vw, 1.125rem);
+      --label-size:    clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;  --space-sm: 0.5rem;
+      --space-md: 1rem;     --space-lg: 1.5rem;
+      --space-xl: 2.5rem;   --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;  --dur-short: 220ms;  --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page {
+      border-top: var(--top-bar);
+      min-height: 100vh;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-2xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1160px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.08;
+      color: var(--on-surface);
+      max-width: 24ch;
+    }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.14;
+      color: var(--on-surface);
+    }
+
+    .subhead {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: var(--on-surface);
+    }
+
+    .kicker {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: var(--space-sm);
+    }
+
+    .lede {
+      font-family: var(--font-body);
+      font-size: 1.125rem;
+      line-height: 1.6;
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+      margin-top: var(--space-md);
+      margin-bottom: 0;
+    }
+
+    .prose {
+      max-width: 65ch;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .prose + .prose {
+      margin-top: var(--space-md);
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Section wash bands */
+    .band {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      border: var(--card-border);
+    }
+
+    .section-block {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .section-header {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* Hero & Key Figures */
+    .hero {
+      padding-top: var(--space-md);
+      display: grid;
+      gap: var(--space-xl);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .card-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .card-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    /* Vitals Status Accent Bar Cards */
+    .status-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .status-card[data-status="ok"]    { border-left-color: var(--tertiary); }
+    .status-card[data-status="alert"] { border-left-color: var(--error); }
+    .status-card[data-status="indigo"] { border-left-color: var(--data-4); }
+    .status-card[data-status="watch"] { border-left-color: var(--data-3); }
+
+    .figure-label {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+
+    .figure-value {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: clamp(1.375rem, 1.15rem + 0.8vw, 1.75rem);
+      line-height: 1.15;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .figure-caption {
+      font-size: 0.9375rem;
+      line-height: 1.45;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    .figure-caption.status-ok { color: var(--secondary); font-weight: 700; }
+    .figure-caption.status-info { color: var(--on-primary-container); font-weight: 700; }
+    .figure-caption.status-indigo { color: var(--on-data-4-container); font-weight: 700; }
+
+    /* Reassurance Chips */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: color-mix(in srgb, var(--tertiary) 14%, var(--background));
+      color: var(--secondary);
+      line-height: 1.3;
+      width: fit-content;
+    }
+    .chip[data-status="info"]   { background: var(--primary-container); color: var(--on-primary-container); }
+    .chip[data-status="indigo"] { background: var(--data-4-container); color: var(--on-data-4-container); }
+    .chip[data-status="alert"]  { background: color-mix(in srgb, var(--error) 10%, var(--background)); color: var(--error); }
+    .chip[data-status="neutral"] { background: var(--surface-container-low); color: var(--on-surface-variant); border: var(--card-border); }
+
+    /* Callout */
+    .callout {
+      background: var(--primary-container);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      color: var(--on-primary-container);
+    }
+    .callout strong { color: var(--on-primary-container); }
+
+    /* Buttons & Controls */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .btn {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded);
+      border: 1px solid transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background: var(--background);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container-low);
+    }
+
+    .btn-tab {
+      background: var(--background);
+      color: var(--on-surface-variant);
+      border: var(--card-border);
+    }
+    .btn-tab:hover:not(:disabled) {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+    }
+    .btn-tab[aria-pressed="true"],
+    .btn-tab[aria-selected="true"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+      box-shadow: inset 0 -3px 0 var(--primary);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Stepper Bar */
+    .stepper-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-md);
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+
+    .step-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* Diagram Cards */
+    .diagram-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      box-shadow: var(--card-lift);
+    }
+
+    .diagram-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .svg-frame {
+      width: 100%;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+    }
+
+    .svg-frame svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .stage-node {
+      transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+    }
+    .stage-node.is-dimmed {
+      opacity: 0.34;
+    }
+    .stage-node.is-active .node-box {
+      stroke-width: 2.5px;
+    }
+
+    .stage-detail {
+      background: var(--surface-container-low);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .stage-detail.indigo {
+      background: var(--data-4-container);
+      border-left-color: var(--data-4);
+    }
+
+    /* Reference Range Threshold Gauges */
+    .range-band {
+      fill: var(--tertiary);
+      fill-opacity: 0.14;
+      stroke: none;
+    }
+
+    .meter-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    /* Evidence Filter & Cards */
+    .evidence-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+      transition: opacity var(--dur-short) var(--ease-out);
+    }
+    .evidence-card[data-theory="electrolyte"] {
+      border-left-color: var(--data-4);
+    }
+    .evidence-card.is-hidden {
+      display: none;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.96875rem;
+    }
+
+    thead th {
+      background: var(--surface-container-low);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      padding: var(--space-md) var(--space-lg);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    tbody td, tbody th {
+      padding: var(--space-md) var(--space-lg);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+      line-height: 1.5;
+    }
+
+    tbody tr:last-child td,
+    tbody tr:last-child th {
+      border-bottom: none;
+    }
+
+    tbody th {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      color: var(--on-surface);
+      width: 22%;
+    }
+
+    /* Simulator Form & Outputs */
+    .sim-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .sim-controls {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .field-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .field-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+
+    .field-label {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+
+    .field-readout {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      font-variant-numeric: tabular-nums;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    select {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      color: var(--on-surface);
+      background: var(--background);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-xl) var(--space-sm) var(--space-md);
+      width: 100%;
+      cursor: pointer;
+    }
+    select:focus {
+      border-color: var(--primary);
+    }
+
+    .sim-output {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .pathway-meter {
+      display: grid;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      border: var(--card-border);
+    }
+
+    .meter-track {
+      height: 14px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-high);
+      overflow: hidden;
+      display: flex;
+    }
+
+    .meter-fill-neuro {
+      background: var(--data-1);
+      height: 100%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    .meter-fill-heat {
+      background: var(--data-4);
+      height: 100%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    .protocol-list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .source-footer {
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-md);
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+
+    /* Container queries for component adaptation */
+    .card-wrapper { container-type: inline-size; }
+    @container (max-width: 440px) {
+      .diagram-card, .meter-card { padding: var(--space-md); }
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 780px) {
+      .sim-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+        gap: var(--space-xl);
+      }
+      .band {
+        padding: var(--space-lg) var(--space-md);
+      }
+      tbody th, tbody td, thead th {
+        padding: var(--space-sm) var(--space-md);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration:  0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior:     auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="page-grid">
+
+      <!-- Opening Header & Key Orientation -->
+      <header class="hero">
+        <div>
+          <p class="kicker">Exercise Physiology · Comparative Reference</p>
+          <h1 class="title">Heat Cramps vs. Neuromuscular Cramps</h1>
+          <p class="lede">
+            Exercise-associated muscle cramps (EAMCs) present as sudden, painful, involuntary skeletal muscle contractions—yet sports science recognizes two distinct physiological mechanisms behind them: altered spinal reflex control from local fatigue, and extracellular fluid contraction from sweat-driven sodium depletion.
+          </p>
+        </div>
+
+        <div class="card-grid" aria-label="Core physiological distinctions">
+          <article class="status-card" data-status="info">
+            <span class="figure-label">Neuromuscular Control</span>
+            <span class="figure-value">Spinal Reflex</span>
+            <p class="figure-caption status-info">Muscle spindle excitation + Golgi tendon organ inhibition</p>
+          </article>
+
+          <article class="status-card" data-status="indigo">
+            <span class="figure-label">Electrolyte Depletion</span>
+            <span class="figure-value">Fluid Shift</span>
+            <p class="figure-caption status-indigo">Interstitial contraction concentrates nerve transmitters</p>
+          </article>
+
+          <article class="status-card" data-status="watch">
+            <span class="figure-label">Clinical Presentation</span>
+            <span class="figure-value">Focal vs. Widespread</span>
+            <p class="figure-caption">Overworked muscle cramp vs. large-group "locking up"</p>
+          </article>
+
+          <article class="status-card" data-status="ok">
+            <span class="figure-label">Targeted Relief</span>
+            <span class="figure-value">Stretch vs. 3 g Na⁺</span>
+            <p class="figure-caption status-ok">GTO activation vs. 3 g salt in 500 mL every 5–10 min</p>
+          </article>
+        </div>
+      </header>
+
+      <!-- Section 1: Differential Context (Pre-training) -->
+      <section class="section-block reveal" aria-labelledby="sec-definitions">
+        <div class="section-header">
+          <p class="kicker">01 · Differential Baseline</p>
+          <h2 class="section-title" id="sec-definitions">Exercise cramps differ sharply from nocturnal cramps and muscle soreness</h2>
+          <p class="prose">
+            Before comparing the two theories of exercise-associated muscle cramps (EAMCs), it helps to separate true spasmodic EAMCs from two common mimics: sleep-related nocturnal cramps and post-exercise muscle soreness (acute soreness and DOMS).
+          </p>
+        </div>
+
+        <div class="card-grid-3">
+          <article class="status-card" data-status="info">
+            <span class="chip" data-status="info">During or Immediately After</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">Exercise-Associated Muscle Cramps (EAMCs)</h3>
+            <p class="prose" style="font-size: 0.96875rem;">
+              Painful, spasmodic, involuntary skeletal muscle contractions striking during peak competition or immediately afterward—even in highly conditioned athletes.
+            </p>
+          </article>
+
+          <article class="status-card" data-status="neutral">
+            <span class="chip" data-status="neutral">60% of Adults · Deep Sleep</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">Nocturnal Muscle Cramps</h3>
+            <p class="prose" style="font-size: 0.96875rem;">
+              Most common in the calf during deep sleep and not necessarily tied to exercise. Driven by muscle fatigue and nerve dysfunction; hydration and electrolytes play little apparent role.
+            </p>
+          </article>
+
+          <article class="status-card" data-status="watch">
+            <span class="chip" data-status="neutral">Hours vs. 24–48 h Peak</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">Acute Soreness &amp; DOMS</h3>
+            <p class="prose" style="font-size: 0.96875rem;">
+              Acute soreness (H⁺ accumulation, plasma fluid edema) fades within hours. Delayed-onset muscle soreness (DOMS) follows unaccustomed eccentric microtrauma, Z-disk streaming, and inflammation over 24–48 hours—though secondary spasms can prolong it.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Interactive Mechanistic Cascade Explorer -->
+      <section class="band section-block reveal" aria-labelledby="sec-mechanisms">
+        <div class="section-header">
+          <p class="kicker">02 · Physiological Mechanisms</p>
+          <h2 class="section-title" id="sec-mechanisms">Two distinct cascades drive motor nerve hyperactivity</h2>
+          <p class="prose">
+            Step through the four physiological stages below to trace how local neuromuscular fatigue unbalances spinal reflex arcs, while heavy sweating and sodium loss compress the extracellular space around peripheral motor nerve terminals.
+          </p>
+        </div>
+
+        <div class="stepper-controls" role="region" aria-label="Cascade stage selector">
+          <div class="step-pills" role="group" aria-label="Mechanism stages">
+            <button type="button" class="btn btn-tab" id="stage-btn-0" aria-pressed="true" onclick="setCascadeStage(0)">Overview (All)</button>
+            <button type="button" class="btn btn-tab" id="stage-btn-1" aria-pressed="false" onclick="setCascadeStage(1)">1. Initiating Trigger</button>
+            <button type="button" class="btn btn-tab" id="stage-btn-2" aria-pressed="false" onclick="setCascadeStage(2)">2. Physiological Shift</button>
+            <button type="button" class="btn btn-tab" id="stage-btn-3" aria-pressed="false" onclick="setCascadeStage(3)">3. Neural Hyperexcitability</button>
+            <button type="button" class="btn btn-tab" id="stage-btn-4" aria-pressed="false" onclick="setCascadeStage(4)">4. Clinical Cramp</button>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" id="prev-stage-btn" onclick="stepCascade(-1)">Previous</button>
+            <button type="button" class="btn btn-primary" id="next-stage-btn" onclick="stepCascade(1)">Next stage</button>
+          </div>
+        </div>
+
+        <div class="card-grid-2">
+          <!-- Pathway A: Neuromuscular Control -->
+          <div class="card-wrapper">
+            <article class="diagram-card">
+              <div class="diagram-header">
+                <div>
+                  <span class="chip" data-status="info">Theory 1 · Spinal Reflex Origin</span>
+                  <h3 class="subhead" style="margin-top: var(--space-xs);">Altered Neuromuscular Control</h3>
+                </div>
+              </div>
+
+              <div class="svg-frame">
+                <svg viewBox="0 0 420 350" role="img" aria-label="Diagram of altered neuromuscular control pathway from muscle fatigue to spindle excitation, Golgi tendon organ inhibition, alpha-motor neuron firing, and localized cramp">
+                  <!-- Connector arrows -->
+                  <line x1="210" y1="68" x2="115" y2="108" stroke="var(--data-1)" stroke-width="2" />
+                  <line x1="210" y1="68" x2="305" y2="108" stroke="var(--data-1)" stroke-width="2" stroke-dasharray="4 3" />
+                  <line x1="115" y1="168" x2="210" y2="202" stroke="var(--data-1)" stroke-width="2.5" />
+                  <line x1="305" y1="168" x2="210" y2="202" stroke="var(--outline)" stroke-width="1.5" stroke-dasharray="4 3" />
+                  <line x1="210" y1="262" x2="210" y2="288" stroke="var(--data-1)" stroke-width="3" />
+
+                  <!-- Stage 1 -->
+                  <g class="stage-node" id="neuro-s1">
+                    <rect class="node-box" x="65" y="14" width="290" height="54" rx="8" fill="var(--background)" stroke="var(--data-1)" stroke-width="1.5" />
+                    <text x="80" y="34" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-primary-container)">1. LOCAL MUSCLE FATIGUE</text>
+                    <text x="80" y="53" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Energy store depletion &amp; excessive workload</text>
+                  </g>
+
+                  <!-- Stage 2 -->
+                  <g class="stage-node" id="neuro-s2">
+                    <rect class="node-box" x="18" y="108" width="184" height="60" rx="8" fill="var(--primary-container)" stroke="var(--data-1)" stroke-width="1.5" />
+                    <text x="30" y="128" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-primary-container)">2A. MUSCLE SPINDLE</text>
+                    <text x="30" y="146" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--on-surface)">Excitation increases (+)</text>
+                    <text x="30" y="160" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Drives contraction reflex</text>
+
+                    <rect class="node-box" x="218" y="108" width="184" height="60" rx="8" fill="var(--background)" stroke="var(--error)" stroke-width="1.5" />
+                    <text x="230" y="128" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--error)">2B. GOLGI TENDON ORGAN</text>
+                    <text x="230" y="146" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--on-surface)">Inhibition drops (−)</text>
+                    <text x="230" y="160" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Braking signal suppressed</text>
+                  </g>
+
+                  <!-- Stage 3 -->
+                  <g class="stage-node" id="neuro-s3">
+                    <rect class="node-box" x="50" y="202" width="320" height="60" rx="8" fill="var(--background)" stroke="var(--data-1)" stroke-width="1.5" />
+                    <text x="66" y="222" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-primary-container)">3. ABNORMAL α-MOTOR NEURON ACTIVITY</text>
+                    <text x="66" y="241" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Unchecked efferent firing without inhibitory feedback</text>
+                    <!-- Spike waveform -->
+                    <polyline points="295,253 302,253 305,237 308,255 312,237 315,255 319,237 322,253 335,253" fill="none" stroke="var(--data-1)" stroke-width="2" />
+                  </g>
+
+                  <!-- Stage 4 -->
+                  <g class="stage-node" id="neuro-s4">
+                    <rect class="node-box" x="50" y="288" width="320" height="50" rx="8" fill="var(--primary-container)" stroke="var(--data-1)" stroke-width="2" />
+                    <text x="66" y="308" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-primary-container)">4. PREFASCICULATIONS → LOCALIZED EAMC</text>
+                    <text x="66" y="326" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Focal spasm confined to the overworked muscle</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="stage-detail" id="neuro-detail">
+                <span class="figure-label" id="neuro-detail-label">Complete Pathway</span>
+                <p class="prose" id="neuro-detail-text" style="font-size: 0.96875rem;">
+                  Fatigue alters communication between the motor neuron and muscle: excitatory spindle signals surge while inhibitory Golgi tendon organ signals fade, triggering sustained α-motor neuron firing in the overworked muscle.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pathway B: Electrolyte Depletion -->
+          <div class="card-wrapper">
+            <article class="diagram-card">
+              <div class="diagram-header">
+                <div>
+                  <span class="chip" data-status="indigo">Theory 2 · Peripheral Fluid Shift</span>
+                  <h3 class="subhead" style="margin-top: var(--space-xs);">Electrolyte Depletion (Heat Cramps)</h3>
+                </div>
+              </div>
+
+              <div class="svg-frame">
+                <svg viewBox="0 0 420 350" role="img" aria-label="Diagram of electrolyte depletion heat cramp pathway from profuse salty sweating to interstitial fluid shift, extracellular contraction, nerve terminal hyperexcitability, and widespread locking up">
+                  <!-- Connector arrows -->
+                  <line x1="210" y1="68" x2="210" y2="104" stroke="var(--data-4)" stroke-width="2.5" />
+                  <line x1="210" y1="168" x2="210" y2="202" stroke="var(--data-4)" stroke-width="2.5" />
+                  <line x1="210" y1="262" x2="210" y2="288" stroke="var(--data-4)" stroke-width="3" />
+
+                  <!-- Stage 1 -->
+                  <g class="stage-node" id="heat-s1">
+                    <rect class="node-box" x="45" y="14" width="330" height="54" rx="8" fill="var(--background)" stroke="var(--data-4)" stroke-width="1.5" />
+                    <text x="62" y="34" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-data-4-container)">1. PROFUSE SWEATING &amp; Na⁺ / Cl⁻ LOSS</text>
+                    <text x="62" y="53" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Heavy fluid loss paired with "salty sweating" in heat</text>
+                  </g>
+
+                  <!-- Stage 2 -->
+                  <g class="stage-node" id="heat-s2">
+                    <rect class="node-box" x="24" y="104" width="372" height="64" rx="8" fill="var(--data-4-container)" stroke="var(--data-4)" stroke-width="1.5" />
+                    <text x="40" y="124" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-data-4-container)">2. FLUID SHIFT &amp; EXTRACELLULAR CONTRACTION</text>
+                    <text x="40" y="143" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Interstitial fluid shifts → Intravascular compartment</text>
+                    <text x="40" y="159" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Extracellular space shrinks around motor nerve endings</text>
+                  </g>
+
+                  <!-- Stage 3 -->
+                  <g class="stage-node" id="heat-s3">
+                    <rect class="node-box" x="24" y="202" width="372" height="60" rx="8" fill="var(--background)" stroke="var(--data-4)" stroke-width="1.5" />
+                    <text x="40" y="222" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-data-4-container)">3. NERVE TERMINAL HYPEREXCITABILITY</text>
+                    <text x="40" y="241" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Neurotransmitter concentration rises → spontaneous firing</text>
+                    <!-- Concentrated dots -->
+                    <circle cx="348" cy="232" r="3" fill="var(--data-4)" />
+                    <circle cx="358" cy="226" r="3" fill="var(--data-4)" />
+                    <circle cx="362" cy="238" r="3" fill="var(--data-4)" />
+                    <circle cx="372" cy="231" r="3" fill="var(--data-4)" />
+                    <circle cx="354" cy="245" r="3" fill="var(--data-4)" />
+                  </g>
+
+                  <!-- Stage 4 -->
+                  <g class="stage-node" id="heat-s4">
+                    <rect class="node-box" x="24" y="288" width="372" height="50" rx="8" fill="var(--data-4-container)" stroke="var(--data-4)" stroke-width="2" />
+                    <text x="40" y="308" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-data-4-container)">4. FASCICULATIONS → WIDESPREAD "LOCKING UP"</text>
+                    <text x="40" y="326" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Begins in legs, spreads across large muscle groups</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="stage-detail indigo" id="heat-detail">
+                <span class="figure-label" id="heat-detail-label">Complete Pathway</span>
+                <p class="prose" id="heat-detail-text" style="font-size: 0.96875rem;">
+                  Significant sodium loss occurs alongside major sweat fluid loss. Dehydration contracts the interstitial compartment, crowding neurotransmitters around motor nerve terminals and sparking spontaneous action potentials.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Vitals Reference-Range Threshold Interactive Visual -->
+        <div class="card-grid-2">
+          <article class="meter-card">
+            <div class="diagram-header">
+              <div>
+                <span class="figure-label">Physiological Threshold · Neuromuscular</span>
+                <h3 class="subhead">Inhibitory braking restores α-motor neuron balance</h3>
+              </div>
+              <button type="button" class="btn btn-secondary" id="toggle-stretch-btn" aria-pressed="false" onclick="toggleStretchDemo()">Simulate Static Stretch</button>
+            </div>
+            <div class="svg-frame" style="background: var(--background);">
+              <svg viewBox="0 0 380 120" role="img" aria-label="Threshold gauge showing Golgi tendon organ inhibition versus muscle spindle excitation relative to the healthy homeostasis range">
+                <text x="12" y="18" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--on-surface-variant)">NET α-MOTOR NEURON DRIVE (NORMAL REFERENCE BAND SHADED)</text>
+                <!-- Track -->
+                <rect x="12" y="38" width="356" height="28" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+                <!-- Green reference range band -->
+                <rect class="range-band" x="12" y="38" width="210" height="28" rx="4" />
+                <line x1="222" y1="30" x2="222" y2="74" stroke="var(--outline)" stroke-width="1.5" stroke-dasharray="4 3" />
+                <text x="226" y="33" font-family="var(--font-label)" font-size="10" font-weight="700" fill="var(--on-surface-variant)">CRAMP THRESHOLD</text>
+                <!-- Indicator Bar -->
+                <rect id="neuro-gauge-bar" x="12" y="45" width="305" height="14" rx="3" fill="var(--data-1)" />
+                <circle id="neuro-gauge-dot" cx="317" cy="52" r="6" fill="var(--error)" />
+                <text id="neuro-gauge-caption" x="12" y="96" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Fatigued state: Spindle excitation exceeds GTO inhibition → Cramp zone</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="meter-card">
+            <div class="diagram-header">
+              <div>
+                <span class="figure-label">Physiological Threshold · Electrolyte</span>
+                <h3 class="subhead">Sodium &amp; fluid loading re-expands interstitial space</h3>
+              </div>
+              <button type="button" class="btn btn-secondary" id="toggle-salt-btn" aria-pressed="false" onclick="toggleSaltDemo()">Simulate 3 g Na⁺ / 500 mL</button>
+            </div>
+            <div class="svg-frame" style="background: var(--background);">
+              <svg viewBox="0 0 380 120" role="img" aria-label="Threshold gauge showing extracellular fluid contraction and neurotransmitter concentration relative to normal isotonic range">
+                <text x="12" y="18" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--on-surface-variant)">NERVE TERMINAL EXCITABILITY (NORMAL ISOTONIC BAND SHADED)</text>
+                <!-- Track -->
+                <rect x="12" y="38" width="356" height="28" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+                <!-- Green reference range band -->
+                <rect class="range-band" x="12" y="38" width="210" height="28" rx="4" />
+                <line x1="222" y1="30" x2="222" y2="74" stroke="var(--outline)" stroke-width="1.5" stroke-dasharray="4 3" />
+                <text x="226" y="33" font-family="var(--font-label)" font-size="10" font-weight="700" fill="var(--on-surface-variant)">HYPEREXCITABLE THRESHOLD</text>
+                <!-- Indicator Bar -->
+                <rect id="heat-gauge-bar" x="12" y="45" width="312" height="14" rx="3" fill="var(--data-4)" />
+                <circle id="heat-gauge-dot" cx="324" cy="52" r="6" fill="var(--error)" />
+                <text id="heat-gauge-caption" x="12" y="96" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Dehydrated + Na⁺ depleted: Contracted interstitial space → Spontaneous firing</text>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Empirical Evidence & Comprehensive Comparison -->
+      <section class="section-block reveal" aria-labelledby="sec-evidence">
+        <div class="section-header">
+          <p class="kicker">03 · Empirical Evidence &amp; Profile Comparison</p>
+          <h2 class="section-title" id="sec-evidence">Clinical and laboratory findings distinguish the two mechanisms</h2>
+          <p class="prose">
+            Neither theory explains every cramp on its own. Filter the eight lines of evidence documented in exercise physiology research to inspect how laboratory testing, field observation, and clinical response support each mechanism.
+          </p>
+        </div>
+
+        <div class="btn-row" role="group" aria-label="Filter evidence by theory">
+          <button type="button" class="btn btn-tab" id="ev-filter-all" aria-pressed="true" onclick="filterEvidence('all')">All Evidence (8)</button>
+          <button type="button" class="btn btn-tab" id="ev-filter-neuro" aria-pressed="false" onclick="filterEvidence('neuro')">Neuromuscular Control (5)</button>
+          <button type="button" class="btn btn-tab" id="ev-filter-electrolyte" aria-pressed="false" onclick="filterEvidence('electrolyte')">Electrolyte Depletion (3)</button>
+        </div>
+
+        <div class="card-grid" id="evidence-grid">
+          <article class="evidence-card" data-theory="neuro">
+            <span class="chip" data-status="info">Neuromuscular Control</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">1. Confined to overworked muscles</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              Cramping remains localized to the specific muscle group subjected to heavy workload rather than affecting rested muscles across the body—consistent with local fatigue rather than systemic dehydration.
+            </p>
+          </article>
+
+          <article class="evidence-card" data-theory="neuro">
+            <span class="chip" data-status="info">Neuromuscular Control</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">2. Fatigue &amp; glycogen depletion precipitate cramps</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              Lack of conditioning, improper training, and depletion of muscle energy stores accelerate local fatigue, driving spindle excitation and Golgi tendon organ inhibition.
+            </p>
+          </article>
+
+          <article class="evidence-card" data-theory="neuro">
+            <span class="chip" data-status="info">Neuromuscular Control</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">3. Lab induction with zero electrolyte change</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              Cramps can be reliably induced in laboratory settings through electrical stimulation or voluntary contraction while blood and tissue electrolytes remain completely unchanged.
+            </p>
+          </article>
+
+          <article class="evidence-card" data-theory="neuro">
+            <span class="chip" data-status="info">Neuromuscular Control</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">4. Stretching breaks the reflex immediately</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              Stretching increases passive tension in the muscle and Golgi tendon organ, directly restoring inhibitory feedback to the hyperactive α-motor neuron without changing hydration status.
+            </p>
+          </article>
+
+          <article class="evidence-card" data-theory="neuro">
+            <span class="chip" data-status="info">Neuromuscular Control</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">5. TRP channel agonists attenuate EAMCs</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              Ingesting transient receptor potential (TRP) channel agonists alters motor neuron excitatory properties and successfully reduces both electrically and voluntarily induced cramps.
+            </p>
+          </article>
+
+          <article class="evidence-card" data-theory="electrolyte">
+            <span class="chip" data-status="indigo">Electrolyte Depletion</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">6. Centuries of heat-labor observations</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              Historical records document severe cramping among laborers working long shifts in hot, humid environments where sweat loss outpaced fluid and salt intake.
+            </p>
+          </article>
+
+          <article class="evidence-card" data-theory="electrolyte">
+            <span class="chip" data-status="indigo">Electrolyte Depletion</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">7. Salt-water ingestion relieves heat cramps</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              In those same hot-environment laborers, consuming small volumes of salt water prevented or rapidly alleviated widespread cramping episodes.
+            </p>
+          </article>
+
+          <article class="evidence-card" data-theory="electrolyte">
+            <span class="chip" data-status="indigo">Electrolyte Depletion</span>
+            <h3 class="subhead" style="font-size: 1.0625rem;">8. "Salty sweaters" in tennis &amp; football</h3>
+            <p class="prose" style="font-size: 0.9375rem;">
+              Athletes most prone to exertional heat cramps—notably tennis and American football players—exhibit elevated sweat sodium concentrations and heavy fluid losses.
+            </p>
+          </article>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Side-by-side comparison table">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Clinical Dimension</th>
+                <th scope="col">Neuromuscular Cramps (Altered Control)</th>
+                <th scope="col">Heat Cramps (Electrolyte Depletion)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Primary Mechanism</th>
+                <td>Muscle fatigue excites muscle spindles and inhibits Golgi tendon organs, causing abnormal α-motor neuron firing.</td>
+                <td>Dehydration + Na⁺/Cl⁻ loss shifts fluid from interstitial to intravascular space, contracting extracellular fluid and making motor nerve terminals hyperexcitable.</td>
+              </tr>
+              <tr>
+                <th scope="row">Risk Factors &amp; Triggers</th>
+                <td>Age, prior cramping history, excessive exercise intensity/duration, poor conditioning, improper training, depleted muscle energy stores.</td>
+                <td>Hot and humid conditions, extensive sweating, high sweat sodium concentration ("salty sweating"), progressive dehydration.</td>
+              </tr>
+              <tr>
+                <th scope="row">Anatomical Scope</th>
+                <td>Localized strictly to the overworked muscle group.</td>
+                <td>Involves large muscle groups ("locking up"); often starts in the legs and can become widespread.</td>
+              </tr>
+              <tr>
+                <th scope="row">Symptom Progression</th>
+                <td>Abnormal firing begins as localized muscle twitches or prefasciculations, progressing to a full cramp if contraction continues.</td>
+                <td>Evolves from small, localized visible muscle fasciculations into severe, debilitating spasms.</td>
+              </tr>
+              <tr>
+                <th scope="row">Acute Clinical Treatment</th>
+                <td>Stretch the affected muscle (activates GTO to inhibit α-motor neuron); consider TRP channel agonists to reduce motor neuron excitability.</td>
+                <td>Promptly ingest high-salt solution (3 g salt in 500 mL sodium beverage every 5–10 min) or administer IV fluid and sodium loading; apply massage and ice to calm muscle and relieve pain; continue electrolyte fluids.</td>
+              </tr>
+              <tr>
+                <th scope="row">Prevention Strategy</th>
+                <td>Build conditioning to delay fatigue, regularly stretch EAMC-prone muscles, preserve carbohydrate stores, and moderate intensity/duration.</td>
+                <td>Maintain fluid and sodium/chloride electrolyte balance alongside carbohydrate stores, stay conditioned, stretch regularly, and reduce intensity/duration in heat if needed.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 4: Interactive Differential Assessment & Clinical Protocol Simulator -->
+      <section class="band section-block reveal" aria-labelledby="sec-simulator">
+        <div class="section-header">
+          <p class="kicker">04 · Clinical Decision Simulator</p>
+          <h2 class="section-title" id="sec-simulator">Match athlete presentation and field conditions to the right clinical protocol</h2>
+          <p class="prose">
+            Adjust the physiological stressors and observed cramp pattern below—or load a common athletic scenario—to evaluate which cramp pathway dominates and see the evidence-based acute and preventive interventions.
+          </p>
+        </div>
+
+        <div class="btn-row" role="group" aria-label="Load athletic preset scenarios">
+          <button type="button" class="btn btn-secondary" onclick="loadPreset('marathon')">Preset: Cool-Weather Marathoner</button>
+          <button type="button" class="btn btn-secondary" onclick="loadPreset('football')">Preset: "Salty Sweater" in August Heat</button>
+          <button type="button" class="btn btn-secondary" onclick="loadPreset('mixed')">Preset: Hot-Weather Ultra-Endurance</button>
+        </div>
+
+        <div class="sim-layout">
+          <div class="sim-controls">
+            <div class="field-group">
+              <div class="field-label-row">
+                <label class="field-label" for="input-sweat">Sweat Fluid Loss &amp; "Salty Sweating"</label>
+                <span class="field-readout" id="readout-sweat">Moderate (45%)</span>
+              </div>
+              <input type="range" id="input-sweat" min="0" max="100" value="45" oninput="updateSimulator()">
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label class="field-label" for="input-heat">Ambient Heat &amp; Humidity Stress</label>
+                <span class="field-readout" id="readout-heat">Moderate (40%)</span>
+              </div>
+              <input type="range" id="input-heat" min="0" max="100" value="40" oninput="updateSimulator()">
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label class="field-label" for="input-fatigue">Local Muscle Fatigue &amp; Overload</label>
+                <span class="field-readout" id="readout-fatigue">High (75%)</span>
+              </div>
+              <input type="range" id="input-fatigue" min="0" max="100" value="75" oninput="updateSimulator()">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="input-pattern">Observed Cramp Scope &amp; Evolution</label>
+              <select id="input-pattern" onchange="updateSimulator()">
+                <option value="localized">Localized to overworked muscle (prefasciculations)</option>
+                <option value="widespread">Starts in legs, spreads to large groups ("locking up")</option>
+                <option value="uncertain">Uncertain / mixed presentation</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="sim-output">
+            <article class="status-card" id="sim-diagnosis-card" data-status="info">
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+                <span class="figure-label">Dominant Physiological Profile</span>
+                <span class="chip" id="sim-badge" data-status="info">Neuromuscular Control</span>
+              </div>
+              <h3 class="subhead" id="sim-headline" style="margin-top: var(--space-xs);">Altered Neuromuscular Control Predominates</h3>
+              <p class="prose" id="sim-summary" style="font-size: 0.96875rem;">
+                Local fatigue and workload overload are the primary drivers, indicating altered muscle spindle and Golgi tendon organ reflex control.
+              </p>
+
+              <div class="pathway-meter" style="margin-top: var(--space-sm);">
+                <div style="display: flex; justify-content: space-between; font-family: var(--font-label); font-size: var(--label-size); font-weight: 600;">
+                  <span style="color: var(--on-primary-container);" id="pct-neuro-label">Neuromuscular: 68%</span>
+                  <span style="color: var(--on-data-4-container);" id="pct-heat-label">Heat / Electrolyte: 32%</span>
+                </div>
+                <div class="meter-track" aria-hidden="true">
+                  <div class="meter-fill-neuro" id="meter-neuro" style="width: 68%;"></div>
+                  <div class="meter-fill-heat" id="meter-heat" style="width: 32%;"></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="status-card" data-status="ok">
+              <span class="figure-label">Acute Clinical Treatment Protocol</span>
+              <ul class="protocol-list" id="sim-acute-list">
+                <li><strong>Immediate passive stretching:</strong> Gently stretch the cramped muscle to raise Golgi tendon organ tension and inhibit α-motor neuron firing.</li>
+                <li><strong>Modulate motor excitability:</strong> Consider transient receptor potential (TRP) channel agonists to dampen abnormal motor neuron discharge.</li>
+                <li><strong>Cease aggravating contraction:</strong> Pause high-intensity effort on the fatigued muscle so prefasciculations subside.</li>
+              </ul>
+            </article>
+
+            <article class="status-card" data-status="neutral">
+              <span class="figure-label">Prevention for Subsequent Bouts</span>
+              <p class="prose" id="sim-prevention" style="font-size: 0.95rem;">
+                Improve event-specific conditioning to delay muscle fatigue, stretch EAMC-prone muscle groups regularly, maintain muscle carbohydrate stores, and moderate intensity or duration during early training.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Summary Callout & Attribution -->
+      <aside class="callout reveal" aria-label="Clinical takeaway">
+        <strong>Core Clinical Takeaway:</strong> Because stretching targets spinal α-motor neuron inhibition while high-salt fluid loading (3 g salt in 500 mL every 5–10 min, or IV sodium/fluid) reverses interstitial contraction, identifying whether an athlete is experiencing a <em>localized fatigue cramp</em> or a <em>widespread salty-sweat heat cramp</em> ensures the fastest, safest return to homeostasis.
+      </aside>
+
+      <footer class="source-footer">
+        <span><strong>Source Material:</strong> Textbook 5.5, <em>Muscle Soreness and Muscle Cramps</em> (Exercise Physiology principles).</span>
+        <span>Educational reference only — consult sports medicine clinicians for severe or recurrent exertional cramping.</span>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    const CASCADE_COPY = {
+      0: {
+        neuroLabel: `Complete Pathway · Altered Neuromuscular Control`,
+        neuroText: `Fatigue alters communication between the motor neuron and muscle: excitatory spindle signals surge while inhibitory Golgi tendon organ signals fade, triggering sustained α-motor neuron firing in the overworked muscle.`,
+        heatLabel: `Complete Pathway · Electrolyte Depletion (Heat Cramps)`,
+        heatText: `Significant sodium loss occurs alongside major sweat fluid loss. Dehydration contracts the interstitial compartment, crowding neurotransmitters around motor nerve terminals and sparking spontaneous action potentials.`
+      },
+      1: {
+        neuroLabel: `Stage 1 · Initiating Trigger`,
+        neuroText: `Exhaustive intensity, prolonged duration, lack of conditioning, or depleted muscle energy stores fatigue the specific working muscle group.`,
+        heatLabel: `Stage 1 · Initiating Trigger`,
+        heatText: `Hot and humid exercise drives profuse sweating—especially in "salty sweaters" (such as tennis and American football athletes) losing large volumes of water, sodium (Na⁺), and chloride (Cl⁻).`
+      },
+      2: {
+        neuroLabel: `Stage 2 · Altered Reflex Feedback`,
+        neuroText: `Fatigue simultaneously excites the muscle spindle (increasing contraction drive) and inhibits the Golgi tendon organ (removing protective inhibitory feedback).`,
+        heatLabel: `Stage 2 · Fluid Compartment Shift`,
+        heatText: `Progressive dehydration and electrolyte depletion pull fluid from the interstitial compartment into the intravascular compartment, contracting the extracellular fluid space.`
+      },
+      3: {
+        neuroLabel: `Stage 3 · Motor Neuron Hyperactivity`,
+        neuroText: `With inhibitory braking lost, α-motor neurons fire abnormally and continuously—a neuromuscular origin demonstrable in labs without any electrolyte shifts.`,
+        heatLabel: `Stage 3 · Nerve Terminal Hyperexcitability`,
+        heatText: `Contraction of the extracellular space increases neurotransmitter concentrations around motor nerve terminals, causing spontaneous discharge and muscle action potentials.`
+      },
+      4: {
+        neuroLabel: `Stage 4 · Localized Cramp & Stretch Relief`,
+        neuroText: `Abnormal firing begins as localized twitches (prefasciculations) and locks into an EAMC if contraction continues. Stretching restores GTO tension to inhibit the α-motor neuron.`,
+        heatLabel: `Stage 4 · Widespread Spasms & Sodium Relief`,
+        heatText: `Small visible fasciculations escalate into severe, widespread "locking up" across large muscle groups (often starting in the legs). High-salt fluid (3 g / 500 mL) or IV sodium restores volume.`
+      }
+    };
+
+    let currentStage = 0;
+    let stretchActive = false;
+    let saltActive = false;
+
+    function setCascadeStage(stage) {
+      currentStage = stage;
+      for (let i = 0; i <= 4; i++) {
+        const btn = document.getElementById(`stage-btn-${i}`);
+        if (btn) {
+          btn.setAttribute(`aria-pressed`, String(i === stage));
+        }
+      }
+
+      const prevBtn = document.getElementById(`prev-stage-btn`);
+      const nextBtn = document.getElementById(`next-stage-btn`);
+      if (prevBtn) prevBtn.disabled = stage <= 0;
+      if (nextBtn) nextBtn.disabled = stage >= 4;
+
+      for (let s = 1; s <= 4; s++) {
+        const nNode = document.getElementById(`neuro-s${s}`);
+        const hNode = document.getElementById(`heat-s${s}`);
+        if (nNode) {
+          nNode.classList.toggle(`is-dimmed`, stage !== 0 && stage !== s);
+          nNode.classList.toggle(`is-active`, stage === s);
+        }
+        if (hNode) {
+          hNode.classList.toggle(`is-dimmed`, stage !== 0 && stage !== s);
+          hNode.classList.toggle(`is-active`, stage === s);
+        }
+      }
+
+      const copy = CASCADE_COPY[stage] || CASCADE_COPY[0];
+      const nLabel = document.getElementById(`neuro-detail-label`);
+      const nText = document.getElementById(`neuro-detail-text`);
+      const hLabel = document.getElementById(`heat-detail-label`);
+      const hText = document.getElementById(`heat-detail-text`);
+      if (nLabel) nLabel.textContent = copy.neuroLabel;
+      if (nText) nText.textContent = copy.neuroText;
+      if (hLabel) hLabel.textContent = copy.heatLabel;
+      if (hText) hText.textContent = copy.heatText;
+    }
+
+    function stepCascade(delta) {
+      const next = Math.max(0, Math.min(4, currentStage + delta));
+      setCascadeStage(next);
+    }
+
+    function toggleStretchDemo() {
+      stretchActive = !stretchActive;
+      const btn = document.getElementById(`toggle-stretch-btn`);
+      const bar = document.getElementById(`neuro-gauge-bar`);
+      const dot = document.getElementById(`neuro-gauge-dot`);
+      const cap = document.getElementById(`neuro-gauge-caption`);
+
+      if (btn) {
+        btn.setAttribute(`aria-pressed`, String(stretchActive));
+        btn.textContent = stretchActive ? `Reset to Fatigued State` : `Simulate Static Stretch`;
+      }
+      if (bar && dot && cap) {
+        if (stretchActive) {
+          bar.setAttribute(`width`, `145`);
+          bar.setAttribute(`fill`, `var(--tertiary)`);
+          dot.setAttribute(`cx`, `157`);
+          dot.setAttribute(`fill`, `var(--tertiary)`);
+          cap.textContent = `Stretch applied: GTO tension rises, inhibiting α-motor neuron back into healthy range`;
+        } else {
+          bar.setAttribute(`width`, `305`);
+          bar.setAttribute(`fill`, `var(--data-1)`);
+          dot.setAttribute(`cx`, `317`);
+          dot.setAttribute(`fill`, `var(--error)`);
+          cap.textContent = `Fatigued state: Spindle excitation exceeds GTO inhibition → Cramp zone`;
+        }
+      }
+    }
+
+    function toggleSaltDemo() {
+      saltActive = !saltActive;
+      const btn = document.getElementById(`toggle-salt-btn`);
+      const bar = document.getElementById(`heat-gauge-bar`);
+      const dot = document.getElementById(`heat-gauge-dot`);
+      const cap = document.getElementById(`heat-gauge-caption`);
+
+      if (btn) {
+        btn.setAttribute(`aria-pressed`, String(saltActive));
+        btn.textContent = saltActive ? `Reset to Depleted State` : `Simulate 3 g Na⁺ / 500 mL`;
+      }
+      if (bar && dot && cap) {
+        if (saltActive) {
+          bar.setAttribute(`width`, `140`);
+          bar.setAttribute(`fill`, `var(--tertiary)`);
+          dot.setAttribute(`cx`, `152`);
+          dot.setAttribute(`fill`, `var(--tertiary)`);
+          cap.textContent = `Sodium + fluid restored: Interstitial volume expands, stabilizing nerve terminals`;
+        } else {
+          bar.setAttribute(`width`, `312`);
+          bar.setAttribute(`fill`, `var(--data-4)`);
+          dot.setAttribute(`cx`, `324`);
+          dot.setAttribute(`fill`, `var(--error)`);
+          cap.textContent = `Dehydrated + Na⁺ depleted: Contracted interstitial space → Spontaneous firing`;
+        }
+      }
+    }
+
+    function filterEvidence(category) {
+      const filters = [`all`, `neuro`, `electrolyte`];
+      filters.forEach((f) => {
+        const btn = document.getElementById(`ev-filter-${f}`);
+        if (btn) btn.setAttribute(`aria-pressed`, String(f === category));
+      });
+
+      const cards = document.querySelectorAll(`#evidence-grid .evidence-card`);
+      cards.forEach((card) => {
+        const theory = card.getAttribute(`data-theory`);
+        const show = category === `all` || theory === category;
+        card.classList.toggle(`is-hidden`, !show);
+      });
+    }
+
+    function formatTier(val, highWord) {
+      const n = Number(val);
+      if (n < 30) return `Low (${n}%)`;
+      if (n < 65) return `Moderate (${n}%)`;
+      return `${highWord} (${n}%)`;
+    }
+
+    function loadPreset(name) {
+      const sweat = document.getElementById(`input-sweat`);
+      const heat = document.getElementById(`input-heat`);
+      const fatigue = document.getElementById(`input-fatigue`);
+      const pattern = document.getElementById(`input-pattern`);
+      if (!sweat || !heat || !fatigue || !pattern) return;
+
+      if (name === `marathon`) {
+        sweat.value = 30;
+        heat.value = 20;
+        fatigue.value = 88;
+        pattern.value = `localized`;
+      } else if (name === `football`) {
+        sweat.value = 92;
+        heat.value = 88;
+        fatigue.value = 45;
+        pattern.value = `widespread`;
+      } else {
+        sweat.value = 78;
+        heat.value = 75;
+        fatigue.value = 82;
+        pattern.value = `uncertain`;
+      }
+      updateSimulator();
+    }
+
+    function updateSimulator() {
+      const sweatEl = document.getElementById(`input-sweat`);
+      const heatEl = document.getElementById(`input-heat`);
+      const fatigueEl = document.getElementById(`input-fatigue`);
+      const patternEl = document.getElementById(`input-pattern`);
+      if (!sweatEl || !heatEl || !fatigueEl || !patternEl) return;
+
+      const sweat = Number(sweatEl.value);
+      const heat = Number(heatEl.value);
+      const fatigue = Number(fatigueEl.value);
+      const pattern = patternEl.value;
+
+      const rSweat = document.getElementById(`readout-sweat`);
+      const rHeat = document.getElementById(`readout-heat`);
+      const rFatigue = document.getElementById(`readout-fatigue`);
+      if (rSweat) rSweat.textContent = formatTier(sweat, `Heavy`);
+      if (rHeat) rHeat.textContent = formatTier(heat, `Hot/Humid`);
+      if (rFatigue) rFatigue.textContent = formatTier(fatigue, `Exhaustive`);
+
+      let neuroScore = fatigue * 1.15 + (pattern === `localized` ? 35 : pattern === `uncertain` ? 10 : 0);
+      let heatScore = (sweat * 0.65 + heat * 0.55) + (pattern === `widespread` ? 35 : pattern === `uncertain` ? 10 : 0);
+
+      const total = Math.max(1, neuroScore + heatScore);
+      const neuroPct = Math.round((neuroScore / total) * 100);
+      const heatPct = 100 - neuroPct;
+
+      const pctNeuroLabel = document.getElementById(`pct-neuro-label`);
+      const pctHeatLabel = document.getElementById(`pct-heat-label`);
+      const meterNeuro = document.getElementById(`meter-neuro`);
+      const meterHeat = document.getElementById(`meter-heat`);
+      if (pctNeuroLabel) pctNeuroLabel.textContent = `Neuromuscular: ${neuroPct}%`;
+      if (pctHeatLabel) pctHeatLabel.textContent = `Heat / Electrolyte: ${heatPct}%`;
+      if (meterNeuro) meterNeuro.style.width = `${neuroPct}%`;
+      if (meterHeat) meterHeat.style.width = `${heatPct}%`;
+
+      const diagCard = document.getElementById(`sim-diagnosis-card`);
+      const badge = document.getElementById(`sim-badge`);
+      const headline = document.getElementById(`sim-headline`);
+      const summary = document.getElementById(`sim-summary`);
+      const acuteList = document.getElementById(`sim-acute-list`);
+      const prevention = document.getElementById(`sim-prevention`);
+
+      if (!diagCard || !badge || !headline || !summary || !acuteList || !prevention) return;
+
+      if (neuroPct >= 60) {
+        diagCard.setAttribute(`data-status`, `info`);
+        badge.setAttribute(`data-status`, `info`);
+        badge.textContent = `Neuromuscular Control`;
+        headline.textContent = `Altered Neuromuscular Control Predominates`;
+        summary.textContent = `Local fatigue and muscle overload outweigh systemic sweat loss. Muscle spindle excitation and suppressed Golgi tendon organ inhibition are driving abnormal α-motor neuron firing in the overworked muscle.`;
+        acuteList.innerHTML = `
+          <li><strong>Immediate passive stretching:</strong> Gently stretch the cramped muscle to raise Golgi tendon organ tension and inhibit α-motor neuron firing.</li>
+          <li><strong>Modulate motor excitability:</strong> Transient receptor potential (TRP) channel agonists can attenuate abnormal motor neuron discharge.</li>
+          <li><strong>Rest the overworked muscle:</strong> Pause intense contraction so localized prefasciculations subside.</li>
+        `;
+        prevention.textContent = `Build sport-specific conditioning to delay fatigue, stretch EAMC-prone muscles regularly, maintain carbohydrate energy stores, and moderate intensity or duration when unaccustomed.`;
+      } else if (heatPct >= 60) {
+        diagCard.setAttribute(`data-status`, `indigo`);
+        badge.setAttribute(`data-status`, `indigo`);
+        badge.textContent = `Electrolyte Depletion`;
+        headline.textContent = `Exertional Heat Cramp (Electrolyte Depletion) Predominates`;
+        summary.textContent = `Heavy fluid and sodium/chloride losses in heat have likely shifted fluid out of the interstitial compartment, contracting extracellular space and making motor nerve terminals hyperexcitable.`;
+        acuteList.innerHTML = `
+          <li><strong>High-salt oral solution:</strong> Promptly ingest <strong>3 g of salt in 500 mL</strong> of a sodium-containing beverage every <strong>5 to 10 minutes</strong> (or administer IV fluid and sodium loading in severe cases).</li>
+          <li><strong>Calm muscle &amp; relieve pain:</strong> Apply massage and ice to affected large muscle groups.</li>
+          <li><strong>Continue electrolyte fluids:</strong> Maintain sodium-containing hydration until extracellular fluid balance stabilizes.</li>
+        `;
+        prevention.textContent = `Maintain fluid and sodium/chloride electrolyte balance alongside carbohydrate stores, stay well conditioned, stretch regularly, and reduce exercise intensity or duration in hot, humid conditions.`;
+      } else {
+        diagCard.setAttribute(`data-status`, `watch`);
+        badge.setAttribute(`data-status`, `neutral`);
+        badge.textContent = `Combined / Overlapping Profile`;
+        headline.textContent = `Dual Mechanism Risk: Fatigue + Electrolyte Loss`;
+        summary.textContent = `Both local neuromuscular fatigue and sweat-driven sodium depletion are contributing substantially. Address both spinal reflex hyperactivity and extracellular fluid contraction simultaneously.`;
+        acuteList.innerHTML = `
+          <li><strong>Gentle static stretching:</strong> Restore Golgi tendon organ inhibitory feedback on the actively cramping muscle group.</li>
+          <li><strong>High-salt sodium replacement:</strong> Administer <strong>3 g salt in 500 mL</strong> of sodium-containing beverage every <strong>5 to 10 minutes</strong> (or IV loading if oral intake is not tolerated).</li>
+          <li><strong>Supportive relief:</strong> Use massage and ice to calm spasms and reduce pain while resting from heavy exertion.</li>
+        `;
+        prevention.textContent = `Combine progressive conditioning and regular stretching with proactive fluid, sodium, and carbohydrate replacement, adjusting intensity and duration when heat and humidity rise.`;
+      }
+    }
+
+    function initReveals() {
+      const items = document.querySelectorAll(`.reveal`);
+      if (!(`IntersectionObserver` in window)) {
+        items.forEach((el) => el.classList.add(`is-visible`));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add(`is-visible`);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      items.forEach((el) => observer.observe(el));
+    }
+
+    document.addEventListener(`DOMContentLoaded`, () => {
+      setCascadeStage(0);
+      updateSimulator();
+      initReveals();
+    });
+  </script>
+</body>
+</html>

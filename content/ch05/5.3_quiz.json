@@ -1,0 +1,500 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How is fatigue formally defined and distinguished from muscle damage in exercise physiology?",
+        "opts": [
+          "Decrements in muscular performance with continued effort or inability to maintain required power output, which is reversible by rest",
+          "Irreversible loss of muscle proteins requiring surgical repair",
+          "Permanent loss of motoneurons due to severe metabolic stress",
+          "Complete depletion of all cellular water and electrolyte stores"
+        ],
+        "correct": 0,
+        "rationale": "Fatigue is defined as decrements in muscular performance with continued effort or inability to maintain required power output. Its reversibility by rest distinguishes it from muscle damage or weakness."
+      },
+      {
+        "id": 2,
+        "q": "Biopsy studies of human thigh muscles during repeated maximal contractions show that fatigue coincides directly with the depletion of which high-energy compound?",
+        "opts": [
+          "Phosphocreatine (PCr)",
+          "Amino acids",
+          "Intramyocellular triglycerides",
+          "Blood lactate"
+        ],
+        "correct": 0,
+        "rationale": "During repeated maximal contractions, fatigue directly coincides with the depletion of phosphocreatine (PCr), which hinders rapid ATP resynthesis."
+      },
+      {
+        "id": 3,
+        "q": "During sustained submaximal running, when is muscle glycogen utilized at its most rapid rate?",
+        "opts": [
+          "During the first few minutes to 75 minutes of exercise",
+          "Only during the final 5 minutes before exhaustion",
+          "Evenly at a constant linear rate throughout the entire run",
+          "Exclusively after the athlete hits the wall"
+        ],
+        "correct": 0,
+        "rationale": "Figure 5.8 demonstrates that muscle glycogen is used most rapidly during the first few minutes to 75 minutes of steady-state exercise."
+      },
+      {
+        "id": 4,
+        "q": "What is the relationship between the rate of muscle glycogen depletion and the sensation of fatigue in endurance exercise?",
+        "opts": [
+          "Fatigue coincides with the absolute depleted concentration of glycogen, not its rate of depletion",
+          "Fatigue is highest when glycogen is being depleted at its fastest rate",
+          "Fatigue occurs immediately when glycogen breakdown begins",
+          "There is zero correlation between glycogen concentration and perceived fatigue"
+        ],
+        "correct": 0,
+        "rationale": "Subjects report low perceived exertion early when glycogen breakdown is fastest; severe fatigue manifests only when absolute glycogen concentration is nearly exhausted."
+      },
+      {
+        "id": 5,
+        "q": "During moderate-intensity endurance running (such as a 30 km run), which muscle fiber type is selectively recruited first and shows the earliest near-total glycogen depletion?",
+        "opts": [
+          "Type I (slow-twitch) fibers",
+          "Type IIx (fast-glycolytic) fibers",
+          "Type IIa (fast-oxidative) fibers",
+          "Cardiac Purkinje fibers"
+        ],
+        "correct": 0,
+        "rationale": "Type I fibers are recruited first during light-to-moderate exercise and become almost completely depleted of glycogen following a 30 km run, as seen in histochemical staining (Figure 5.9)."
+      },
+      {
+        "id": 6,
+        "q": "In treadmill running studies comparing level, uphill, and downhill running for 2 hours at 70% VO2max, which lower extremity muscle consistently underwent the greatest glycogen depletion?",
+        "opts": [
+          "Gastrocnemius (ankle extensor)",
+          "Vastus lateralis (knee extensor)",
+          "Soleus (deep ankle extensor)",
+          "Rectus femoris (hip flexor)"
+        ],
+        "correct": 0,
+        "rationale": "Figure 5.10 shows that regardless of running uphill, downhill, or on a level surface, the gastrocnemius uses significantly more glycogen than the vastus lateralis or soleus."
+      },
+      {
+        "id": 7,
+        "q": "Which metabolic by-product generated from rapid ATP and PCr breakdown is now recognized as perhaps the largest contributor to fatigue during short-term, intense exercise?",
+        "opts": [
+          "Inorganic phosphate (Pi)",
+          "Lactate anion",
+          "Carbonic acid",
+          "Urea"
+        ],
+        "correct": 0,
+        "rationale": "Inorganic phosphate (Pi) accumulates during intense short-term effort from ATP and PCr breakdown, directly impairing cross-bridge function and reducing SR calcium release."
+      },
+      {
+        "id": 8,
+        "q": "In Galloway and Maughan's cycle ergometry study evaluating time to exhaustion at four ambient temperatures (4\u00b0C, 11\u00b0C, 21\u00b0C, and 31\u00b0C), at which temperature did subjects sustain exercise the longest?",
+        "opts": [
+          "11\u00b0C (51\u00b0F)",
+          "31\u00b0C (87\u00b0F)",
+          "21\u00b0C (70\u00b0F)",
+          "4\u00b0C (38\u00b0F)"
+        ],
+        "correct": 0,
+        "rationale": "Time to exhaustion was longest when subjects exercised at 11\u00b0C, whereas performance declined in colder (4\u00b0C) and warmer (21\u00b0C, 31\u00b0C) conditions, with fatigue setting in earliest at 31\u00b0C."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors are classified under peripheral fatigue mechanisms? (Select all that apply)",
+        "opts": [
+          "Depletion of intramuscular PCr and glycogen stores",
+          "Accumulation of metabolic by-products (H+, inorganic phosphate, heat)",
+          "Failure of excitation-contraction coupling within the muscle fiber",
+          "Subconscious down-regulation of motor unit recruitment by the cerebral cortex"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Substrate depletion, by-product accumulation, and contractile failure occur within the muscle (peripheral fatigue). Cerebral cortex down-regulation is central fatigue."
+      },
+      {
+        "id": 2,
+        "q": "Which statements regarding lactic acid and hydrogen ions (H+) are correct according to the textbook? (Select all that apply)",
+        "opts": [
+          "Lactic acid rapidly dissociates into a lactate anion and a hydrogen ion (H+)",
+          "The lactate anion does not impair muscular force generation and can be oxidized by mitochondria for ATP synthesis",
+          "Accumulation of H+ causes muscle acidosis, dropping intracellular pH from 7.1 to as low as 6.4 at exhaustion",
+          "Lactic acid remains trapped in muscle tissue for days and causes delayed-onset muscle soreness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Lactic acid dissociates into lactate and H+. Lactate is recycled as mitochondrial fuel. H+ causes acidosis (pH 7.1 to 6.4). Lactic acid does not cause DOMS and is cleared quickly."
+      },
+      {
+        "id": 3,
+        "q": "Which physiological disruptions occur when intracellular muscle pH drops during severe high-intensity exercise? (Select all that apply)",
+        "opts": [
+          "Intracellular pH below 6.9 inhibits phosphofructokinase (PFK), slowing glycolysis",
+          "At pH 6.4, the influence of H+ completely halts further glycogen breakdown",
+          "H+ decreases the sensitivity of myofilaments to calcium, causing loss of contractile force and velocity",
+          "Intracellular pH drops to 1.5 because skeletal muscle has zero buffering capacity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Acidosis inhibits PFK (<6.9), stops glycogen breakdown at 6.4, and desensitizes troponin to Ca2+. Buffers prevent pH from dropping below ~6.4."
+      },
+      {
+        "id": 4,
+        "q": "How does inorganic phosphate (Pi) accumulation contribute to muscle fatigue during intense contractions? (Select all that apply)",
+        "opts": [
+          "Pi directly impairs the force-generating capacity of actomyosin cross-bridges",
+          "Pi enters the sarcoplasmic reticulum and precipitates with Ca2+ to form calcium phosphate, reducing releasable Ca2+",
+          "Elevated Pi exerts negative feedback that inhibits ATP breakdown",
+          "Pi completely eliminates all resting membrane potentials in nerve axons"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Pi impairs cross-bridge force, forms CaPi precipitate in the SR to reduce releasable Ca2+, and exerts negative feedback on ATPase."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Fatigue is distinguished from muscle damage or neurological weakness by the fact that it is completely reversible by rest.",
+        "ans": true,
+        "feedback": "True. The textbook explicitly states that fatigue's reversibility by rest distinguishes it from muscle weakness or structural damage."
+      },
+      {
+        "id": 2,
+        "q": "Marathon runners frequently exhibit massive accumulations of lactic acid at the end of a 26.2-mile race.",
+        "ans": false,
+        "feedback": "False. Marathon runners often have near-baseline lactic acid concentrations at the finish line; their fatigue is caused by energy depletion (glycogen), not lactic acid."
+      },
+      {
+        "id": 3,
+        "q": "Depletion of localized glycogen pools within the myofibrils interferes with excitation-contraction coupling and sarcoplasmic reticulum Ca2+ release.",
+        "ans": true,
+        "feedback": "True. Depletion of intramyofibrillar glycogen localized near the contractile machinery impairs SR Ca2+ release."
+      },
+      {
+        "id": 4,
+        "q": "Following exhaustive sprint exercise, re-establishing pre-exercise muscle pH requires approximately 30 to 35 minutes of recovery.",
+        "ans": true,
+        "feedback": "True. Figure 5.12 shows that returning muscle pH from an acidotic nadir (~6.4) to resting levels (~7.1) requires 30 to 35 minutes."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "An intracellular pH below **6.9** inhibits the rate-limiting enzyme **phosphofructokinase**, slowing the rate of glycolysis and ATP production.",
+        "targets": [
+          "6.9",
+          "phosphofructokinase"
+        ],
+        "optionsBank": [
+          "6.9",
+          "phosphofructokinase",
+          "7.4",
+          "succinate dehydrogenase",
+          "5.5",
+          "creatine kinase"
+        ],
+        "hint": "Identify the pH threshold for glycolytic enzyme inhibition and the rate-limiting enzyme affected."
+      },
+      {
+        "id": 2,
+        "statement": "In prolonged running, the sensation of 'hitting the wall' at 29 to 35 km coincides with **muscle glycogen depletion** and developing **hypoglycemia**.",
+        "targets": [
+          "muscle glycogen depletion",
+          "hypoglycemia"
+        ],
+        "optionsBank": [
+          "muscle glycogen depletion",
+          "hypoglycemia",
+          "lactic acid toxicity",
+          "hyperthermia",
+          "protein synthesis"
+        ],
+        "hint": "Identify the primary intramuscular substrate depletion and blood sugar drop that cause marathon exhaustion."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the biological mechanisms of intracellular muscle acidosis during high-intensity exercise, detailing how hydrogen ions (H+) impair energy production and cross-bridge force.",
+        "model": "During high-intensity anaerobic glycolysis, lactic acid dissociates into lactate and hydrogen ions (H+). The accumulation of H+ overwhelms cellular buffers, lowering muscle pH from a resting baseline of 7.1 down to approximately 6.4 at exhaustion. This acidosis impairs muscle function through two primary mechanisms: (1) Enzyme Inhibition: A pH below 6.9 inhibits phosphofructokinase (PFK), the rate-limiting enzyme of glycolysis. At pH 6.4, H+ halts glycogen breakdown, causing a rapid deficit in ATP resynthesis. (2) Contractile Disruption: H+ competitively inhibits the binding of Ca2+ to troponin C and reduces myofilament sensitivity to calcium, blunting cross-bridge cycling rate, force generation, and shortening velocity. Re-establishing normal muscle pH requires 30 to 35 minutes of recovery.",
+        "criteria": [
+          "Explain H+ generation from lactic acid dissociation and the pH drop from 7.1 to ~6.4.",
+          "Detail PFK enzyme inhibition (<6.9) and total glycogenolysis arrest at pH 6.4.",
+          "Detail contractile impairment via reduced troponin-Ca2+ sensitivity and cross-bridge force, noting the 30-35 min pH recovery timecourse."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the fatigue mechanisms of a 400 m track sprinter with those of a marathon runner, explaining why the common explanation of 'lactic acid' is incorrect for both athletes.",
+        "model": "Lactic acid does not directly cause fatigue in either athlete; it dissociates into lactate (which is an oxidizable fuel recycled via mitochondria and lactate shuttles) and H+. In the 400 m sprinter (45-60 s maximal effort), fatigue is caused by severe H+ accumulation causing muscle acidosis (inhibiting PFK and desensitizing troponin to Ca2+) combined with rapid phosphocreatine (PCr) depletion and high inorganic phosphate (Pi) accumulation that precipitates SR Ca2+. In contrast, a marathon runner finishes with near-baseline blood and muscle lactate levels. Marathon fatigue is caused by peripheral glycogen depletion in Type I fibers of the gastrocnemius, hepatic glycogen depletion resulting in hypoglycemia, dehydration, and elevated core temperature, rather than lactic acid.",
+        "criteria": [
+          "Debunk the lactic acid myth (rapid dissociation; lactate is an oxidizable energy fuel, not a toxin).",
+          "Detail 400 m sprinter fatigue mechanisms (H+ acidosis, PFK inhibition, PCr depletion, and Pi accumulation).",
+          "Detail marathon runner fatigue mechanisms (near-baseline lactate at finish, Type I fiber glycogen depletion, hypoglycemia, and thermal strain)."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which neurotransmitter relays the motor nerve action potential across the neuromuscular junction to the muscle sarcolemma?",
+        "opts": [
+          "Acetylcholine (ACh)",
+          "Dopamine",
+          "Serotonin",
+          "GABA"
+        ],
+        "correct": 0,
+        "rationale": "Acetylcholine (ACh) is the neurotransmitter synthesized and released by motor axon terminals to transmit action potentials across the neuromuscular junction."
+      },
+      {
+        "id": 2,
+        "q": "How does hyperactive acetylcholinesterase contribute to neuromuscular transmission failure?",
+        "opts": [
+          "It breaks down acetylcholine too rapidly, preventing sufficient concentration to initiate an action potential",
+          "It causes acetylcholine to accumulate endlessly, preventing repolarization",
+          "It blocks calcium release from the sarcoplasmic reticulum directly",
+          "It synthesizes toxic free radicals that destroy myofilaments"
+        ],
+        "correct": 0,
+        "rationale": "If cholinesterase becomes hyperactive, it hydrolyzes ACh too rapidly, preventing sufficient ACh accumulation to depolarize the motor endplate to threshold."
+      },
+      {
+        "id": 3,
+        "q": "During intense, repeated muscle contractions, the massive efflux of which ion into the t-tubules can depolarize the sarcolemma toward half its resting value and cause conduction failure?",
+        "opts": [
+          "Potassium (K+)",
+          "Sodium (Na+)",
+          "Chloride (Cl-)",
+          "Magnesium (Mg2+)"
+        ],
+        "correct": 0,
+        "rationale": "Potassium (K+) leaves contracting muscle fibers during repolarization; excessive extracellular accumulation decreases the resting membrane potential to half its normal value, inactivating Na+ channels."
+      },
+      {
+        "id": 4,
+        "q": "Who first proposed the concept that the brain acts as a central 'governor' to regulate muscular exercise and prevent bodily harm in 1924?",
+        "opts": [
+          "A.V. Hill",
+          "Nathan Zuntz",
+          "J.S. Haldane",
+          "Kenneth Cooper"
+        ],
+        "correct": 0,
+        "rationale": "The concept of a central governor in the brain regulating exercise output was first proposed by Nobel laureate A.V. Hill in 1924."
+      },
+      {
+        "id": 5,
+        "q": "In the 2012 Swiss knee extensor study, what occurred when external electrical stimulation was applied immediately after subjects reached voluntary exhaustion at 20% MVC?",
+        "opts": [
+          "The muscle successfully maintained the 20% MVC force for an additional minute",
+          "The muscle completely tore and suffered irreversible mechanical failure",
+          "The muscle produced zero force under electrical stimulation",
+          "The muscle instantly tripled its maximal voluntary contraction force"
+        ],
+        "correct": 0,
+        "rationale": "When electrical stimulation was applied after voluntary fatigue, the muscle maintained 20% MVC for 1 min, proving the contractile machinery was functional and initial fatigue was central."
+      },
+      {
+        "id": 6,
+        "q": "What did electromyographic (EMG) recordings reveal during maximal voluntary contraction (MVC) following fatigue in the 2012 Swiss study?",
+        "opts": [
+          "Neural activation by the nervous system increased greatly, yet maximal force was reduced, indicating peripheral contractile impairment",
+          "Neural activation was completely flat at zero",
+          "Maximal force increased by 50% above baseline",
+          "Peripheral excitation-contraction coupling was 100% unimpaired"
+        ],
+        "correct": 0,
+        "rationale": "During MVC after fatigue, central neural activation (EMG) was high, but force remained depressed, indicating that peak force impairment was due to peripheral contractile/E-C coupling factors."
+      },
+      {
+        "id": 7,
+        "q": "What effect does verbal encouragement, shouting, or music have on an athlete whose muscles appear to be nearly exhausted?",
+        "opts": [
+          "It can increase the strength of muscle contraction by overriding central nervous system inhibition",
+          "It immediately depletes all remaining glycogen reserves within 1 millisecond",
+          "It causes immediate neuromuscular transmission blockade",
+          "It has zero physiological effect on motor unit recruitment"
+        ],
+        "correct": 0,
+        "rationale": "Sensory inputs like shouting, music, or verbal encouragement can increase motor unit recruitment and contraction strength, demonstrating a central nervous system role in fatigue."
+      },
+      {
+        "id": 8,
+        "q": "What two lines of experimental evidence did Michael Reid present proving that reactive oxygen species (ROS) contribute to muscle fatigue?",
+        "opts": [
+          "Direct exposure to ROS evokes fatigue-like changes, and pretreating muscle with antioxidants delays fatigue",
+          "ROS converts muscle fibers into fat cells, and exercise stops all ROS formation",
+          "ROS lowers blood glucose to zero, and consuming sugar destroys all ROS",
+          "ROS only exists in dead tissue and cannot be measured in living athletes"
+        ],
+        "correct": 0,
+        "rationale": "Michael Reid showed that: (1) exposing muscle cells directly to ROS evokes fatigue-like contractile changes, and (2) pretreating muscle with antioxidants delays the onset of fatigue."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which processes could cause failure of neural transmission across the neuromuscular junction (NMJ)? (Select all that apply)",
+        "opts": [
+          "Reduced synthesis or release of acetylcholine (ACh) from the presynaptic motor axon",
+          "Hyperactive or hypoactive cholinesterase activity in the synaptic cleft",
+          "Sarcolemmal membrane developing an elevated threshold for stimulation",
+          "Competitive receptor binding by substances that block ACh receptors without activating them"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four are explicitly identified in Textbook Section 5.3 as potential mechanisms of neural transmission failure across the NMJ."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe the Central Governor Theory of fatigue? (Select all that apply)",
+        "opts": [
+          "Processes in the brain regulate muscle power output to maintain physiological homeostasis",
+          "The central governor acts as a protective mechanism to prevent unsafe exertion and catastrophic tissue damage",
+          "The brain reduces motor unit recruitment before physiological failure occurs in the muscle cells",
+          "Fatigue is caused exclusively by the physical inability of actin and myosin to slide"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The Central Governor Theory states that the brain down-regulates motor unit recruitment to protect homeostasis and prevent damage, rather than fatigue being purely peripheral cross-bridge failure."
+      },
+      {
+        "id": 3,
+        "q": "Which conclusions were established by the 2012 Swiss knee extensor investigation? (Select all that apply)",
+        "opts": [
+          "Initial fatigue experienced after sustained submaximal exercise (20% MVC) is due to a reduction in central neural drive",
+          "External electrical stimulation can restore required submaximal force when voluntary drive fails",
+          "Impairments in maximal voluntary contraction (MVC) after fatigue are due to peripheral excitation-contraction factors",
+          "Submaximal exercise fatigue is 100% caused by structural bone fractures"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The Swiss 2012 study proved that submaximal endurance failure is central, electrical stimulation restores submaximal force, and maximal force decrements reflect peripheral E-C coupling impairment."
+      },
+      {
+        "id": 4,
+        "q": "Which molecules are classified as reactive oxygen species (ROS) produced during strenuous muscle contractions? (Select all that apply)",
+        "opts": [
+          "Superoxide radicals",
+          "Hydrogen peroxide",
+          "Hydroxyl radicals",
+          "Phosphocreatine"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Superoxide, hydrogen peroxide, and hydroxyl radicals are reactive oxygen species generated during muscle contractions that can oxidize contractile proteins."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The Central Governor Theory proposes that fatigue is a protective brain mechanism that limits muscle recruitment to prevent catastrophic injury.",
+        "ans": true,
+        "feedback": "True. The central governor model states that subconscious brain processes limit muscle recruitment to preserve homeostasis and prevent tissue damage."
+      },
+      {
+        "id": 2,
+        "q": "In the 2012 Swiss study, external electrical stimulation failed to elicit any force from the knee extensors after voluntary exhaustion.",
+        "ans": false,
+        "feedback": "False. Electrical stimulation successfully restored and maintained the 20% MVC force for 1 minute, proving the muscle contractile machinery remained functional."
+      },
+      {
+        "id": 3,
+        "q": "Hypoactive cholinesterase can cause neuromuscular fatigue by allowing acetylcholine to accumulate excessively, preventing muscle repolarization.",
+        "ans": true,
+        "feedback": "True. Inhibited or hypoactive cholinesterase prevents ACh breakdown, resulting in continuous depolarization that blocks further action potential firing."
+      },
+      {
+        "id": 4,
+        "q": "Pretreating skeletal muscle with antioxidants has been shown to delay the onset of muscle fatigue during strenuous contractions.",
+        "ans": true,
+        "feedback": "True. Michael Reid's research demonstrated that antioxidant pretreatment delays fatigue by scavenging reactive oxygen species."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the 2012 Swiss study, electrical stimulation restored submaximal force, proving that initial submaximal fatigue was **central**, whereas maximal force loss was **peripheral**.",
+        "targets": [
+          "central",
+          "peripheral"
+        ],
+        "optionsBank": [
+          "central",
+          "peripheral",
+          "metabolic",
+          "cardiac",
+          "genetic"
+        ],
+        "hint": "Identify whether initial submaximal exhaustion versus maximal force loss originated from central neural drive or peripheral muscle elements."
+      },
+      {
+        "id": 2,
+        "statement": "The Central Governor concept, first proposed by **A.V. Hill** in 1924, states that the brain down-regulates **motor unit recruitment** to protect homeostasis.",
+        "targets": [
+          "A.V. Hill",
+          "motor unit recruitment"
+        ],
+        "optionsBank": [
+          "A.V. Hill",
+          "motor unit recruitment",
+          "Nathan Zuntz",
+          "glycogen storage",
+          "lactic acid production"
+        ],
+        "hint": "Identify the historical scientist who proposed the central governor concept and the neural variable down-regulated by the brain."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Detail the protocol, electrophysiological findings, and conclusions of the 2012 Swiss study on central versus peripheral fatigue during knee extensor contractions.",
+        "model": "Protocol: Subjects sustained an isometric knee extension at 20% MVC until voluntary exhaustion (inability to sustain 20% MVC). Immediately at failure, external electrical stimulation was applied to the quadriceps to maintain 20% MVC for 1 minute, followed by an immediate voluntary maximal voluntary contraction (MVC). Electrophysiological Findings: Under external electrical stimulation, the muscle successfully maintained the 20% MVC force for the full minute, proving the peripheral contractile machinery was not exhausted. During the subsequent MVC, electromyography (EMG) showed that central nervous system activation increased substantially, yet maximal force was significantly depressed. Conclusions: Initial voluntary fatigue during sustained submaximal exercise is primarily central (a reduction in central motor drive from the brain). Conversely, the impairment in maximal force production during maximal efforts reflects peripheral contractile and excitation-contraction coupling failures within the muscle.",
+        "criteria": [
+          "Describe the protocol (20% MVC to voluntary exhaustion, immediate electrical stimulation for 1 min, followed by voluntary MVC).",
+          "Explain the electrical stimulation outcome (muscle maintained 20% MVC, proving peripheral machinery was functional and initial fatigue was central).",
+          "Explain the MVC EMG finding and conclusion (high neural drive with depressed force proves maximal force limitation is peripheral excitation-contraction failure)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the Central Governor Theory of fatigue, detailing its historical origin, homeostatic purpose, and how external psychological factors can override this central regulation.",
+        "model": "The Central Governor Theory was originally proposed by A.V. Hill in 1924 and expanded in modern exercise physiology. It posits that exercise performance is regulated not by catastrophic peripheral muscle failure, but by conscious and subconscious processes in the brain that actively down-regulate motor unit recruitment. Homeostatic Purpose: The central governor functions as a protective mechanism to preserve whole-body physiological homeostasis, preventing severe tissue damage, myocardial ischemia, rigor mortis, or lethal hyperthermia. Fatigue Override: Because fatigue is mediated centrally, psychological and sensory inputs can acutely override central inhibition. When an individual appears exhausted, external stimuli such as verbal encouragement, shouting, music, or intense competition can enhance motor cortex drive and immediately increase muscle force production. Highly trained athletes learn to tolerate perceptual discomfort and pace exertion to manage central inhibitory feedback.",
+        "criteria": [
+          "Cite A.V. Hill (1924) and define the central governor concept (brain down-regulates motor unit recruitment).",
+          "Explain the homeostatic protective purpose (prevents catastrophic tissue damage, ischemia, or extreme hyperthermia).",
+          "Detail psychological override mechanisms (verbal shouting, music, competition restoring force output)."
+        ]
+      }
+    ]
+  }
+}

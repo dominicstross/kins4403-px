@@ -1,0 +1,208 @@
+{
+  "section": "2.4",
+  "sectionTitle": "2.4 The Basic Energy Systems",
+  "course": "PX - KINS 4403 Physiology of Exercise",
+  "slidesCount": 10,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "The Basic Energy Systems: Three Metabolic Pathways for ATP Resynthesis",
+      "speakerScript": "Welcome class. Today we examine Section 2.4: The Basic Energy Systems. As we established in our previous lecture, skeletal muscle fibers store only a very modest amount of preformed ATP\u2014roughly 4 to 6 mmol per kilogram of muscle tissue, or just enough to sustain maximal contraction for 1 to 2 seconds. Because ATP cannot be stored in large quantities, the muscle must constantly generate new ATP to match metabolic demand. In human physiology, this is accomplished through three distinct metabolic pathways: the ATP-PCr system, the glycolytic system, and the oxidative system. The ATP-PCr and glycolytic systems operate in the cytoplasm without oxygen and comprise anaerobic metabolism. The oxidative system requires oxygen and operates inside mitochondria to provide aerobic metabolism. Over the next ten slides, we will deconstruct how these systems operate, their rate-limiting control, their energetic yields, and how they integrate to fuel human exercise.",
+      "keyTakeaways": [
+        "Cells store minimal ATP and must continuously resynthesize it to support muscular contraction and cellular metabolism.",
+        "ATP is generated through three distinct systems: the ATP-PCr system, the glycolytic system, and the oxidative system.",
+        "The ATP-PCr and glycolytic systems are anaerobic (cytosolic), while the oxidative system is aerobic (mitochondrial)."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why did human evolutionary biology favor continuous high-flux ATP resynthesis rather than storing large pools of ATP directly?",
+          "How does the intensity and duration of an athletic event dictate which energy system predominates?"
+        ],
+        "commonMisconceptions": [
+          "Students often believe that energy systems turn on and off like switches, rather than functioning as an integrated continuum where multiple systems contribute simultaneously."
+        ],
+        "appliedClinicalContext": "In cardiac rehabilitation and athletic conditioning, understanding energy pathway kinetics allows practitioners to prescribe precise work-to-rest ratios that target specific metabolic adaptations."
+      }
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "The ATP-PCr System: Rapid Substrate-Level Phosphorylation by Creatine Kinase (Figure 2.5)",
+      "speakerScript": "Slide 2 introduces the simplest and most rapid of the three energy pathways: the ATP-PCr system, illustrated in Figure 2.5. In addition to a tiny store of free ATP, muscle cells contain another high-energy phosphate molecule called phosphocreatine, or PCr, also known as creatine phosphate. Unlike ATP, energy released by breaking down PCr cannot be used directly to power actomyosin cross-bridge cycling. Instead, its sole physiological purpose is to rapidly re-phosphorylate ADP into ATP. This reaction is catalyzed by the enzyme creatine kinase, which cleaves the phosphate group from PCr and donates it directly to ADP, generating ATP and free creatine. Because this phosphate transfer occurs directly between metabolic molecules without an electron transport chain, it is termed substrate-level phosphorylation. It occurs almost instantaneously in the sarcoplasm without requiring oxygen or complex cellular organelles.",
+      "keyTakeaways": [
+        "Phosphocreatine (PCr) stores high-energy phosphate bonds that rapidly regenerate ATP from ADP.",
+        "Creatine kinase (CK) catalyzes the reaction: PCr + ADP + H+ -> ATP + Creatine.",
+        "This process is classified as substrate-level phosphorylation, occurring in the cytosol without oxygen."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why can't muscle cross-bridges cleave phosphocreatine directly to power the power stroke?",
+          "What is the biochemical definition of substrate-level phosphorylation, and how does it differ from oxidative phosphorylation?"
+        ],
+        "commonMisconceptions": [
+          "Students sometimes assume that creatine kinase synthesizes creatine; in reality, it cleaves PCr into creatine while regenerating ATP."
+        ],
+        "appliedClinicalContext": "Oral creatine monohydrate supplementation increases resting intramuscular PCr stores by 10% to 20%, enhancing high-intensity sprint and resistance power output."
+      }
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Phosphagen Depletion Kinetics: 3 to 15 Seconds of Maximal Sprint Power (Figure 2.6)",
+      "speakerScript": "Let us examine Slide 3 and Figure 2.6, which illustrate the depletion kinetics and feedback regulation of the phosphagen system. Creatine kinase is tightly governed by negative feedback. When intense exercise begins, resting ATP is broken down by myosin ATPase, producing a sudden surge in cytosolic ADP and inorganic phosphate. This elevated ADP allosterically activates creatine kinase, accelerating PCr catabolism to resynthesize ATP. During the first few seconds of an all-out sprint, ATP concentration is held relatively constant while PCr declines precipitously. However, intramuscular PCr stores are strictly finite. At exhaustion, both PCr and ATP concentrations reach low levels. The combined resting reserves of ATP and PCr can sustain all-out sprint power for only 3 to 15 seconds. Beyond this brief window, contracting fibers must rely on glycolysis and oxidative metabolism.",
+      "keyTakeaways": [
+        "Creatine kinase is allosterically activated by elevated ADP and Pi at exercise onset, and inhibited by elevated ATP.",
+        "During all-out maximal exertion, ATP is buffered at a constant level for several seconds while PCr drops precipitously.",
+        "Total phosphagen stores sustain all-out maximal effort for only 3 to 15 seconds before exhaustion occurs."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why does intramuscular ATP concentration remain stable during the first 3 seconds of a 100 m sprint even though ATP hydrolysis is massive?",
+          "What rest interval is required to allow 95% to 100% resynthesis of depleted intramuscular PCr stores?"
+        ],
+        "commonMisconceptions": [
+          "Athletes often assume fatigue in a 10-second sprint is caused by lactic acid, when it is primarily caused by intramuscular PCr depletion."
+        ],
+        "appliedClinicalContext": "Sprint coaches design interval training with 3 to 5 minutes of passive recovery between 60 m sprints to ensure full PCr resynthesis, preserving sprint mechanics."
+      }
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Anaerobic Glycolysis: Stepwise Breakdown of Glucose and Glycogen (Figure 2.7)",
+      "speakerScript": "Slide 4 moves us to the second pathway: the glycolytic system, or glycolysis. When intense exertion must continue beyond 15 seconds, muscle fibers accelerate the breakdown of carbohydrates through a 10- to 12-step enzymatic cascade operating entirely in the cytoplasm, as shown in Figure 2.7. Glucose accounts for approximately 99% of all sugars circulating in the blood, originating from dietary digestion and liver glycogen breakdown. Glycogen is synthesized from glucose via glycogenesis and stored in muscle and liver. When needed, muscle glycogen is broken down via glycogenolysis into glucose-1-phosphate, which enters glycolysis as glucose-6-phosphate. Glycolysis breaks down each 6-carbon sugar into two 3-carbon molecules of pyruvic acid. All reactions and enzymes operate within the cell cytoplasm without requiring oxygen.",
+      "keyTakeaways": [
+        "Glycolysis involves a cascade of 10 to 12 enzymatic reactions in the cytoplasm, breaking down hexose sugars into pyruvic acid.",
+        "Circulating glucose represents ~99% of blood sugars, derived from diet and hepatic glycogenolysis.",
+        "Intramuscular glycogen is cleaved via glycogenolysis into glucose-1-phosphate to enter the glycolytic cascade."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why is glycolysis compartmentalized within the sarcoplasm rather than inside mitochondria?",
+          "How does muscle glycogenolysis provide an immediate local fuel advantage compared to extracting glucose from blood capillaries?"
+        ],
+        "commonMisconceptions": [
+          "Students often believe that glycolysis requires oxygen; in fact, the enzymatic steps of glycolysis are completely anaerobic."
+        ],
+        "appliedClinicalContext": "Patients with McArdle's disease lack muscle glycogen phosphorylase, preventing muscle glycogenolysis and causing severe exercise intolerance during the first minute of exertion."
+      }
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Energy Investment vs. Net Yield: Blood Glucose (2 ATP) vs. Muscle Glycogen (3 ATP)",
+      "speakerScript": "On Slide 5, we analyze a critical energetic distinction: the net ATP yield of blood glucose versus muscle glycogen. Glycolysis technically begins once glucose-6-phosphate is formed. When the muscle takes up free blood glucose, it must expend or invest 1 molecule of ATP, catalyzed by hexokinase, to phosphorylate glucose into glucose-6-phosphate. Because the subsequent steps produce 4 gross ATP, free glucose yields a net gain of 2 moles of ATP per mole of glucose. In contrast, when muscle glycogen is broken down via glycogenolysis, glucose-1-phosphate is formed using an inorganic phosphate already present in the cell and isomerized to glucose-6-phosphate without consuming ATP. Therefore, the breakdown of muscle glycogen yields a net gain of 3 moles of ATP. This 50% greater anaerobic yield makes intramuscular glycogen the superior high-output fuel.",
+      "keyTakeaways": [
+        "Phosphorylating blood glucose to glucose-6-phosphate consumes 1 ATP (hexokinase investment).",
+        "Muscle glycogen produces glucose-6-phosphate without ATP expenditure via glycogen phosphorylase.",
+        "Net anaerobic ATP yield is 2 moles of ATP per mole of glucose, and 3 moles of ATP per mole of glycogen."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why is the net yield of glycogen 3 ATP while glucose is only 2 ATP, even though both generate 4 gross ATP?",
+          "How does this energetic difference influence substrate choice during high-intensity competitive sports?"
+        ],
+        "commonMisconceptions": [
+          "Students frequently forget the initial 1 ATP hexokinase investment and incorrectly assume all carbohydrates net 4 ATP."
+        ],
+        "appliedClinicalContext": "Carbohydrate loading protocols expand pre-exercise muscle glycogen reserves, maximizing the availability of the more efficient 3-ATP substrate for competition."
+      }
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Pyruvate Fate, Severe Acidosis, and Rate-Limiting Control by Phosphofructokinase (PFK)",
+      "speakerScript": "Slide 6 deconstructs the fate of pyruvic acid, muscle acidosis, and rate-limiting regulation. Glycolysis produces pyruvic acid without oxygen, but the presence of oxygen dictates pyruvate's fate. Without oxygen, pyruvate is reduced to lactic acid, which dissociates into lactate and free hydrogen ions. In all-out 1- to 2-minute sprints, muscle lactic acid surges from 1 mmol/kg to over 25 mmol/kg, driving muscle pH from 7.1 down to 6.4. This severe acidosis impairs glycolytic enzyme function and displaces calcium from troponin C, blunting contractile force. The master rate-limiting enzyme is phosphofructokinase, or PFK, which converts fructose-6-phosphate to fructose-1,6-bisphosphate. PFK is allosterically stimulated by elevated ADP and inorganic phosphate, accelerating glycolysis when energy demands surge. Conversely, elevated ATP, downstream Krebs cycle citrate, and accumulated hydrogen ions allosterically inhibit PFK.",
+      "keyTakeaways": [
+        "Under anaerobic conditions, pyruvic acid is converted to lactic acid, which rapidly dissociates into lactate and free H+.",
+        "Lactic acid surges to >25 mmol/kg, dropping muscle pH from 7.1 to 6.4, inhibiting PFK and displacing calcium from troponin C.",
+        "Phosphofructokinase (PFK) is the rate-limiting enzyme: activated by ADP and Pi; inhibited by ATP, citrate, and H+."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why is phosphofructokinase considered the master pacemaker of glycolysis rather than hexokinase or lactate dehydrogenase?",
+          "How does the inhibitory effect of citrate on PFK integrate aerobic mitochondrial status with cytoplasmic glycolysis?"
+        ],
+        "commonMisconceptions": [
+          "Students frequently blame the lactate molecule for fatigue; in reality, lactate is a beneficial fuel, while free H+ ions cause the fatiguing acidosis."
+        ],
+        "appliedClinicalContext": "High-intensity interval training (HIIT) enhances muscle carnosine and blood bicarbonate buffering, allowing athletes to buffer H+ ions and delay PFK inhibition."
+      }
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Mitochondrial Cellular Respiration: Aerobic Glycolysis and the Krebs Cycle (Figures 2.8 & 2.9)",
+      "speakerScript": "Now let us turn to Slide 7 and examine the oxidative system, depicted in Figures 2.8 and 2.9. Cellular respiration takes place inside mitochondria, double-membraned organelles clustered adjacent to myofibrils and scattered through the sarcoplasm. It is slow to turn on but possesses massive capacity. In the presence of oxygen, pyruvic acid enters the mitochondria and is converted to acetyl CoA, generating 1 NADH and 1 CO2 per pyruvate. Acetyl CoA enters the Krebs cycle, combining with oxaloacetate to form citrate. For each glucose molecule, two complete Krebs cycles occur, generating 2 GTP (which form 2 ATP via substrate-level phosphorylation), 6 NADH, 2 FADH2, and 4 CO2. The rate-limiting enzyme is isocitrate dehydrogenase, which is inhibited by ATP and activated by ADP and Pi. Crucially, calcium released during muscle contraction directly stimulates isocitrate dehydrogenase, pre-activating mitochondrial metabolism.",
+      "keyTakeaways": [
+        "The oxidative system operates inside mitochondria; it activates slowly but has an immense energy-producing capacity.",
+        "Pyruvate is converted to acetyl CoA, which enters the Krebs cycle to produce 2 ATP (via GTP), 6 NADH, 2 FADH2, and 4 CO2 per glucose.",
+        "Isocitrate dehydrogenase is the rate-limiting enzyme, allosterically stimulated by ADP, Pi, and contracting-muscle Ca2+."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "How does the calcium stimulation of isocitrate dehydrogenase represent an elegant feedforward control mechanism?",
+          "What is the fate of the carbon atoms in glucose during the Krebs cycle, and how are they eliminated from the body?"
+        ],
+        "commonMisconceptions": [
+          "Students often believe that the Krebs cycle produces the majority of ATP directly; in reality, it produces only 2 ATP directly, but captures high-energy electrons in NADH and FADH2."
+        ],
+        "appliedClinicalContext": "Endurance exercise training increases mitochondrial volume and density (mitochondrial biogenesis), vastly expanding Krebs cycle enzyme concentrations in skeletal muscle."
+      }
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "The Electron Transport Chain, Cytochromes, and Modern In Vivo ATP Yields (32 vs. 33 ATP)",
+      "speakerScript": "Slide 8 details the electron transport chain and modern ATP accounting, shown in Figures 2.10 and 2.11. The hydrogen atoms and electrons from NADH and FADH2 are transferred along inner mitochondrial membrane protein complexes and iron-containing cytochromes. Energy released during electron transfer pumps protons into the outer compartment. As protons flow back down their gradient through ATP synthase, ADP is phosphorylated to ATP. Oxygen acts as the terminal electron acceptor, combining with protons to form water. Historically, textbooks cited 3 ATP per NADH and 2 per FADH2. Modern bioenergetics accounts for the active energetic cost of shuttling cytosolic electrons and transporting ATP across membranes, yielding net in vivo ratios of 2.5 ATP per NADH and 1.5 ATP per FADH2. Thus, the complete oxidation of one mole of blood glucose yields exactly 32 ATP, while muscle glycogen yields 33 ATP.",
+      "keyTakeaways": [
+        "Electrons pass through cytochromes in the inner mitochondrial membrane, pumping protons to drive ATP synthase.",
+        "Oxygen serves as the terminal electron and proton acceptor, forming metabolic water (H2O) and preventing cell acidification.",
+        "Modern in vivo accounting yields 2.5 ATP per NADH and 1.5 ATP per FADH2, totaling 32 ATP per glucose and 33 ATP per glycogen."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why did older textbooks claim 36 to 39 ATP per glucose, and why do modern textbooks cite 32 ATP?",
+          "What would happen to mitochondrial electron transport and proton pumping if oxygen delivery were abruptly halted?"
+        ],
+        "commonMisconceptions": [
+          "Students often assume that oxygen is converted into carbon dioxide; oxygen actually combines with hydrogen to form metabolic water."
+        ],
+        "appliedClinicalContext": "Cyanide poisoning specifically blocks Complex IV (cytochrome c oxidase), halting the ETC and causing rapid death despite abundant cellular oxygen."
+      }
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Lipid Oxidation: Lipolysis, Mitochondrial Beta-Oxidation, and Palmitic Acid Yield (129 ATP)",
+      "speakerScript": "Slide 9 covers fat oxidation. Body fat reserves store at least 70,000 to 75,000 kcal of energy, vastly exceeding our 2,500 kcal glycogen store. Stored triglycerides in adipocytes and muscle fibers are cleaved by lipases into glycerol and three free fatty acids in a process called lipolysis. Free fatty acids enter muscle fibers and cross into the mitochondria, requiring an initial activation energy of 2 ATP. Inside the matrix, the fatty acid undergoes beta-oxidation, a cyclical pathway that chops off 2-carbon acyl units, converting each into acetyl CoA while producing 1 NADH and 1 FADH2 per cycle. Beta-oxidation produces zero ATP directly. Acetyl CoA then enters the Krebs cycle and electron transport chain. For 16-carbon palmitic acid, 8 acetyl CoA molecules are generated, producing a massive net total of 129 molecules of ATP.",
+      "keyTakeaways": [
+        "Triglycerides are broken down by lipases into glycerol and 3 free fatty acids (lipolysis), storing over 70,000 kcal.",
+        "Beta-oxidation requires 2 ATP for activation and cyclically cleaves 2-carbon units into acetyl CoA, 1 NADH, and 1 FADH2.",
+        "Complete oxidation of 16-carbon palmitic acid yields 8 acetyl CoA and a net total of 129 ATP molecules."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why does beta-oxidation yield zero ATP directly, yet lead to over 100 ATP downstream?",
+          "How many cycles of beta-oxidation are required to completely cleave a 16-carbon fatty acid, and how many acetyl CoA are formed?"
+        ],
+        "commonMisconceptions": [
+          "Students often believe that beta-oxidation is an anaerobic process; beta-oxidation cannot proceed without active mitochondrial electron transport and oxygen."
+        ],
+        "appliedClinicalContext": "Endurance training up-regulates fatty acid translocases and beta-oxidation enzymes, accelerating fat oxidation and sparing finite muscle glycogen during prolonged competition."
+      }
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Protein Catabolism, Substrate Convergence onto Acetyl CoA, and Relative Oxygen Efficiency",
+      "speakerScript": "Our final slide integrates substrate metabolism, protein catabolism, and relative oxygen efficiency. Amino acids can provide 5% to 10% of energy during prolonged exercise or starvation. Amino acids are deaminated, and the nitrogen is converted into urea for urinary excretion. Because urea synthesis expends ATP, protein yields only ~4.1 kcal/g in the body, compared to 5.65 kcal/g in a bomb calorimeter. Under aerobic conditions, all major foodstuffs\u2014carbohydrates, fats, and amino acids\u2014converge upon acetyl CoA to enter the Krebs cycle, as shown in Figure 2.12. Finally, remember oxygen efficiency: carbohydrate yields 5.05 kcal per liter of oxygen consumed (~6.3 ATP per O2), while fat yields 4.69 kcal per liter (~5.6 ATP per O2). Carbohydrate delivers ~7.7% more energy per unit of oxygen, making it the indispensable fuel when cardiovascular oxygen delivery is near its ceiling.",
+      "keyTakeaways": [
+        "Protein yields 4.1 kcal/g in vivo (vs 5.65 kcal/g in a calorimeter) due to the energy expended converting nitrogen into urea.",
+        "Under aerobic conditions, all substrates converge upon the common intermediate acetyl CoA to enter the Krebs cycle (Figure 2.12).",
+        "Carbohydrate oxidation is ~7.7% more oxygen-efficient than fat oxidation (5.05 vs 4.69 kcal/L O2), explaining glycogen's athletic necessity."
+      ],
+      "pedagogicalInsights": {
+        "discussionPrompts": [
+          "Why does the human body expend ATP to synthesize urea from deaminated amino acids rather than simply releasing free ammonia?",
+          "Why does an athlete 'hit the wall' and decelerate when glycogen runs out, even if they have tens of thousands of calories of fat remaining?"
+        ],
+        "commonMisconceptions": [
+          "Students often assume fat is the preferred fuel for intense racing because it yields 129 ATP; however, its lower oxygen efficiency limits high-speed running."
+        ],
+        "appliedClinicalContext": "Sports nutrition strategies focus on intra-race carbohydrate feeding (30 to 90 g/hr) to maintain high-rate carbohydrate oxidation, preserving race pace and delaying exhaustion."
+      }
+    }
+  ]
+}

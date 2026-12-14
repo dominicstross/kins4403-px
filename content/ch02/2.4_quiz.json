@@ -1,0 +1,517 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which intracellular enzyme catalyzes the immediate transfer of a phosphate group from phosphocreatine (PCr) to ADP, and in which cellular compartment does this reaction occur?",
+        "opts": [
+          "Creatine kinase; operating within the fluid cytosol (sarcoplasm)",
+          "Phosphofructokinase; operating within the outer mitochondrial compartment",
+          "Adenosine triphosphatase; operating along the inner mitochondrial cristae",
+          "Isocitrate dehydrogenase; operating within the sarcoplasmic reticulum"
+        ],
+        "correct": 0,
+        "rationale": "Creatine kinase (CK) catalyzes the breakdown of PCr to transfer an inorganic phosphate group directly to ADP, resynthesizing ATP. This substrate-level phosphorylation occurs within the fluid cytosol (sarcoplasm) of the muscle fiber without requiring oxygen or specialized cellular organelles."
+      },
+      {
+        "id": 2,
+        "q": "How is creatine kinase activity regulated by cellular allosteric feedback mechanisms at the onset of vigorous exercise?",
+        "opts": [
+          "Creatine kinase is allosterically stimulated by elevated concentrations of ADP and inorganic phosphate (Pi), and inhibited by high ATP concentrations.",
+          "Creatine kinase is activated exclusively by elevated ATP concentrations and inhibited by high ADP concentrations.",
+          "Creatine kinase is inhibited by rising intracellular calcium and activated by accumulated lactic acid.",
+          "Creatine kinase is unaffected by adenine nucleotide concentrations, maintaining constant enzymatic velocity at all times."
+        ],
+        "correct": 0,
+        "rationale": "Following the principle of negative feedback, creatine kinase activity is stimulated when cellular energy charge declines (elevated ADP and Pi resulting from ATP hydrolysis) and is inhibited when ATP concentrations are high."
+      },
+      {
+        "id": 3,
+        "q": "During an all-out 100 m sprint, what are the characteristic depletion kinetics of intracellular ATP and phosphocreatine (PCr) across active skeletal muscle fibers?",
+        "opts": [
+          "ATP concentration remains relatively constant for the first few seconds while PCr declines precipitously; at exhaustion, both PCr and ATP are severely depleted.",
+          "ATP drops to zero within 1 second while PCr remains unchanged until the end of the sprint.",
+          "Both ATP and PCr decline at identical linear rates, dropping by 50% every second.",
+          "PCr remains elevated while ATP progressively increases due to accelerated mitochondrial flux."
+        ],
+        "correct": 0,
+        "rationale": "During the initial seconds of all-out exertion, ATP concentration is held relatively constant because PCr donates its phosphate group to rapidly re-form ATP from ADP. As PCr stores become exhausted, ATP can no longer be buffered, and both high-energy phosphates decline to low levels at exhaustion."
+      },
+      {
+        "id": 4,
+        "q": "What is the net ATP yield generated from the complete anaerobic breakdown of one mole of circulating blood glucose compared to one mole of intramuscular glycogen?",
+        "opts": [
+          "Blood glucose yields a net of 2 moles of ATP, whereas muscle glycogen yields a net of 3 moles of ATP.",
+          "Blood glucose yields a net of 3 moles of ATP, whereas muscle glycogen yields a net of 2 moles of ATP.",
+          "Both substrates yield an identical net total of 4 moles of ATP.",
+          "Blood glucose yields 1 mole of ATP, whereas muscle glycogen yields 4 moles of ATP."
+        ],
+        "correct": 0,
+        "rationale": "Blood glucose requires the investment of 1 molecule of ATP (catalyzed by hexokinase) to be phosphorylated into glucose-6-phosphate, resulting in a net yield of 2 ATP. In contrast, glycogen is cleaved via glycogenolysis into glucose-1-phosphate and converted to glucose-6-phosphate without ATP expenditure, producing a net yield of 3 ATP."
+      },
+      {
+        "id": 5,
+        "q": "What physiological factor dictates whether pyruvic acid formed during glycolysis is converted to lactic acid or translocated into mitochondria as acetyl CoA?",
+        "opts": [
+          "The presence and availability of cellular molecular oxygen relative to the rate of glycolytic flux.",
+          "The concentration of circulating blood urea nitrogen in renal tubules.",
+          "The total quantity of phosphocreatine stored within the sarcoplasmic reticulum.",
+          "The number of ribosomes present in the muscle fiber sarcoplasm."
+        ],
+        "correct": 0,
+        "rationale": "Although glycolysis itself does not require oxygen, the presence of adequate oxygen and oxidative capacity determines the fate of pyruvic acid. In the absence of oxygen (or when glycolytic flux exceeds mitochondrial capacity), pyruvate is reduced to lactic acid; in the presence of oxygen, pyruvate is converted to acetyl CoA."
+      },
+      {
+        "id": 6,
+        "q": "During an all-out 400 m sprint lasting 1 to 2 minutes, muscle lactic acid concentrations increase from ~1 mmol/kg to over 25 mmol/kg. How does this intracellular acidification cause muscular fatigue?",
+        "opts": [
+          "Acidosis inhibits phosphofructokinase (PFK) and impairs troponin calcium-binding capacity, decreasing cross-bridge force production.",
+          "Acidosis directly degrades the myosin thick filaments and denatures the actin helix.",
+          "Acidosis accelerates creatine kinase activity to toxic levels, causing uncontrollable muscle spasms.",
+          "Acidosis eliminates mitochondrial cytochromes and converts glycogen into triglycerides."
+        ],
+        "correct": 0,
+        "rationale": "Severe intracellular acidification (dropping muscle pH from 7.1 to 6.4) impairs glycolytic enzyme function, particularly blunting the rate-limiting enzyme PFK. Additionally, surplus hydrogen ions competitively displace calcium from troponin C, reducing cross-bridge binding and mechanical tension."
+      },
+      {
+        "id": 7,
+        "q": "Which enzyme functions as the primary rate-limiting pacemaker of glycolysis, and which intermediate does it produce?",
+        "opts": [
+          "Phosphofructokinase (PFK); converts fructose-6-phosphate to fructose-1,6-bisphosphate",
+          "Creatine kinase; converts creatine phosphate to free creatine",
+          "Isocitrate dehydrogenase; converts isocitrate to alpha-ketoglutarate",
+          "Glycogen phosphorylase; converts glucose-6-phosphate to glucose"
+        ],
+        "correct": 0,
+        "rationale": "Phosphofructokinase (PFK) is the master rate-limiting enzyme of the glycolytic pathway. Located at an early committed step, it catalyzes the conversion of fructose-6-phosphate to fructose-1,6-bisphosphate."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following compounds allosterically inhibit phosphofructokinase (PFK) activity to prevent wasteful glycolytic flux?",
+        "opts": [
+          "Elevated cellular ATP, mitochondrial citrate, and free hydrogen ions (H+)",
+          "Elevated ADP, AMP, and inorganic phosphate (Pi)",
+          "Sarcoplasmic reticulum calcium and circulating epinephrine",
+          "Low cellular glucose-6-phosphate and low blood lactate"
+        ],
+        "correct": 0,
+        "rationale": "PFK is inhibited by elevated cellular concentrations of ATP (signaling sufficient energy charge), citrate (a downstream product of the Krebs cycle signaling saturated mitochondrial capacity), and hydrogen ions (acidosis)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately characterize the ATP-PCr energy system? (Select ALL that apply)",
+        "opts": [
+          "It operates entirely within the fluid cytosol without requiring oxygen.",
+          "It synthesizes ATP via substrate-level phosphorylation.",
+          "Its rate-limiting enzyme is creatine kinase, which is activated by rising ADP concentrations.",
+          "It can sustain all-out maximal sprint power for approximately 3 to 15 seconds.",
+          "It requires the enzymatic activation of two ATP molecules to initiate phosphocreatine breakdown."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The ATP-PCr system operates in the cytosol without oxygen, relies on substrate-level phosphorylation, is rate-limited by creatine kinase (stimulated by ADP/Pi), and sustains all-out effort for 3 to 15 seconds. It does not require any ATP investment to initiate PCr breakdown."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are distinct characteristics of anaerobic glycolysis? (Select ALL that apply)",
+        "opts": [
+          "All 10 to 12 enzymatic reactions take place within the sarcoplasm (cytoplasm).",
+          "It produces pyruvic acid, which is converted to lactic acid when oxygen is limited.",
+          "The master rate-limiting enzyme is phosphofructokinase (PFK).",
+          "The net ATP yield is 2 ATP from free blood glucose and 3 ATP from muscle glycogen.",
+          "It requires oxygen as the terminal electron acceptor to synthesize ATP."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Glycolysis takes place entirely in the cytoplasm, generates pyruvate (converted to lactic acid in anaerobic conditions), is rate-limited by PFK, and nets 2 ATP from glucose or 3 ATP from glycogen. It does not require oxygen."
+      },
+      {
+        "id": 3,
+        "q": "What physiological consequences occur when muscle lactic acid surges to >25 mmol/kg during high-intensity sprint exercise? (Select ALL that apply)",
+        "opts": [
+          "Lactic acid dissociates rapidly into lactate and free hydrogen ions (H+).",
+          "Intracellular muscle pH drops from approximately 7.1 to as low as 6.4.",
+          "Hydrogen ions inhibit the rate-limiting enzyme phosphofructokinase (PFK).",
+          "Hydrogen ions competitively displace calcium from troponin C, blunting cross-bridge binding.",
+          "Lactate anions permanently destroy actin and myosin filaments."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Lactic acid dissociates into lactate and H+, causing pH to fall to ~6.4. H+ inhibits PFK and impairs troponin calcium-binding capacity. Lactate anions do not destroy contractile filaments; lactate is a harmless, beneficial fuel intermediate."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following allosteric regulators stimulate glycolytic flux by activating phosphofructokinase (PFK)? (Select ALL that apply)",
+        "opts": [
+          "Elevated cellular ADP concentrations",
+          "Elevated inorganic phosphate (Pi) concentrations",
+          "Elevated cellular AMP concentrations",
+          "Elevated intracellular hydrogen ion (H+) concentrations",
+          "Elevated mitochondrial citrate concentrations"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "PFK is stimulated by elevated ADP, Pi, and AMP, which signal energy depletion and high ATP turnover. In contrast, elevated H+ and citrate are potent allosteric inhibitors of PFK."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Energy liberated from the breakdown of phosphocreatine (PCr) is used directly by actomyosin cross-bridges to power muscular contraction.",
+        "ans": false,
+        "feedback": "False. Unlike cellular ATP, energy liberated from the breakdown of PCr cannot be used directly to perform cellular work. Its sole function is to re-phosphorylate ADP into ATP, which is then cleaved by myosin ATPase to power contraction."
+      },
+      {
+        "id": 2,
+        "q": "The enzymatic breakdown of muscle glycogen via glycogenolysis to glucose-6-phosphate requires the expenditure of one cellular ATP molecule.",
+        "ans": false,
+        "feedback": "False. Glycogen is broken down by glycogen phosphorylase into glucose-1-phosphate using an inorganic phosphate without consuming ATP, and then isomerized to glucose-6-phosphate. Only free blood glucose requires the expenditure of 1 ATP (via hexokinase) to form glucose-6-phosphate."
+      },
+      {
+        "id": 3,
+        "q": "The ATP-PCr and glycolytic systems together predominate during the opening minutes of high-intensity muscular exertion.",
+        "ans": true,
+        "feedback": "True. The combined actions of the ATP-PCr system (immediate 3 to 15 seconds) and the glycolytic system (predominating up to 2 minutes) allow active muscle fibers to generate high power output even when oxygen delivery is limited."
+      },
+      {
+        "id": 4,
+        "q": "Elevated intracellular ATP concentrations allosterically inhibit both creatine kinase and phosphofructokinase.",
+        "ans": true,
+        "feedback": "True. Following negative feedback principles, high ATP concentrations signal sufficient cellular energy stores and allosterically inhibit both creatine kinase (in the ATP-PCr system) and phosphofructokinase (in glycolysis) to conserve stored substrates."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The breakdown of phosphocreatine into creatine and inorganic phosphate is catalyzed by the enzyme **creatine kinase**, which is allosterically stimulated by elevated intracellular concentrations of **ADP**.",
+        "targets": [
+          "creatine kinase",
+          "ADP"
+        ],
+        "optionsBank": [
+          "creatine kinase",
+          "ADP",
+          "phosphofructokinase",
+          "ATP",
+          "lactate dehydrogenase",
+          "citrate"
+        ],
+        "hint": "Name the enzyme that cleaves PCr in the cytosol and the low-energy adenine nucleotide that activates it."
+      },
+      {
+        "id": 2,
+        "statement": "Anaerobic breakdown of one mole of blood glucose yields a net of **2** moles of ATP, and the master rate-limiting enzyme of the pathway is **phosphofructokinase**.",
+        "targets": [
+          "2",
+          "phosphofructokinase"
+        ],
+        "optionsBank": [
+          "2",
+          "phosphofructokinase",
+          "3",
+          "isocitrate dehydrogenase",
+          "4",
+          "creatine kinase"
+        ],
+        "hint": "State the net ATP yield from glucose after the 1 ATP hexokinase investment and name the rate-limiting enzyme."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why the anaerobic breakdown of muscle glycogen yields a higher net quantity of ATP than the breakdown of free circulating blood glucose.",
+        "model": "Before entering glycolysis, circulating blood glucose must be phosphorylated to glucose-6-phosphate by hexokinase, an activation step that consumes 1 molecule of ATP. In contrast, muscle glycogen is cleaved via glycogenolysis into glucose-1-phosphate by glycogen phosphorylase using an inorganic phosphate, and then converted to glucose-6-phosphate without expending ATP. Because the subsequent steps of glycolysis generate 4 gross ATP, free glucose nets 2 ATP (4 - 1 = 2), whereas muscle glycogen nets 3 ATP (4 - 0 = 3).",
+        "criteria": [
+          "Mentions hexokinase phosphorylation of blood glucose requiring 1 ATP investment.",
+          "Explains that muscle glycogenolysis produces glucose-6-phosphate without consuming ATP.",
+          "Identifies the resulting net yields: 2 ATP for blood glucose versus 3 ATP for muscle glycogen."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the physiological mechanisms by which the rapid accumulation of lactic acid and hydrogen ions causes muscular fatigue during a 400 m sprint.",
+        "model": "During high-intensity sprinting, glycolytic flux produces pyruvic acid faster than mitochondria can oxidize it, converting it to lactic acid which rapidly dissociates into lactate and free hydrogen ions (H+). The accumulation of H+ causes severe intracellular acidosis, dropping muscle pH from 7.1 to ~6.4. This acidosis induces fatigue via two primary mechanisms: (1) H+ allosterically inhibits the rate-limiting enzyme phosphofructokinase (PFK), slowing glycolysis and halting ATP regeneration; and (2) H+ competitively displaces calcium ions (Ca2+) from troponin C, blunting cross-bridge binding and impairing muscular force generation.",
+        "criteria": [
+          "Identifies the dissociation of lactic acid into lactate and free hydrogen ions (H+), lowering muscle pH to ~6.4.",
+          "Explains the allosteric inhibition of phosphofructokinase (PFK) by acidosis halting ATP production.",
+          "Explains the competitive displacement of calcium from troponin C impairing cross-bridge force production."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Where within the skeletal muscle fiber does oxidative ATP production (cellular respiration) take place, and how does its capacity compare to anaerobic systems?",
+        "opts": [
+          "Inside mitochondria adjacent to myofibrils and throughout the sarcoplasm; it is slower to turn on but possesses a vastly larger ATP-producing capacity.",
+          "Within the sarcoplasmic reticulum; it turns on instantly but depletes within 15 seconds.",
+          "Directly on the sarcolemma; it has low capacity and functions only during sleep.",
+          "Within the cell nucleus; it has moderate capacity and requires no oxygen."
+        ],
+        "correct": 0,
+        "rationale": "Cellular respiration occurs within mitochondria located adjacent to contractile myofibrils and scattered throughout the sarcoplasm. Unlike anaerobic systems in the cytoplasm, the oxidative system is slower to activate but has an immense energy-producing capacity, making it the primary pathway for endurance."
+      },
+      {
+        "id": 2,
+        "q": "Under aerobic conditions, what is the common metabolic intermediate through which carbohydrates, fats, and amino acids enter the Krebs cycle?",
+        "opts": [
+          "Acetyl coenzyme A (acetyl CoA)",
+          "Phosphocreatine (PCr)",
+          "Glucose-6-phosphate",
+          "Lactic acid"
+        ],
+        "correct": 0,
+        "rationale": "Under aerobic conditions, pyruvic acid from carbohydrates, free fatty acids from lipids, and deaminated amino acids from proteins are all reduced to the common two-carbon intermediate acetyl coenzyme A (acetyl CoA), which enters the Krebs cycle."
+      },
+      {
+        "id": 3,
+        "q": "Which enzyme functions as the primary rate-limiting pacemaker of the mitochondrial Krebs cycle, and what unique muscular signal allosterically stimulates it during exercise?",
+        "opts": [
+          "Isocitrate dehydrogenase; directly stimulated by elevated intracellular calcium (Ca2+)",
+          "Creatine kinase; directly stimulated by elevated phosphocreatine",
+          "Phosphofructokinase; directly stimulated by elevated citrate",
+          "ATP synthase; directly stimulated by high ATP concentrations"
+        ],
+        "correct": 0,
+        "rationale": "Isocitrate dehydrogenase is the rate-limiting enzyme of the Krebs cycle. It is inhibited by ATP and activated by ADP and Pi. Crucially, because muscle contraction relies on sarcoplasmic calcium release, excess calcium (Ca2+) directly stimulates isocitrate dehydrogenase, coupling cross-bridge work to mitochondrial energy production."
+      },
+      {
+        "id": 4,
+        "q": "What role does molecular oxygen (O2) perform in the mitochondrial electron transport chain (ETC)?",
+        "opts": [
+          "It acts as the terminal electron and proton acceptor, combining with H+ to form metabolic water (H2O) and preventing fatal cellular acidification.",
+          "It directly cleaves high-energy phosphate bonds from creatine phosphate in the matrix.",
+          "It functions as a structural component of the inner membrane phospholipid bilayer.",
+          "It activates hexokinase to phosphorylate glucose within the outer intermembrane space."
+        ],
+        "correct": 0,
+        "rationale": "Molecular oxygen serves as the terminal electron acceptor at the end of the electron transport chain. Oxygen accepts spent electrons and combines with free hydrogen ions (H+) to form metabolic water (H2O), maintaining the proton gradient and preventing cellular acidification."
+      },
+      {
+        "id": 5,
+        "q": "According to modern bioenergetic accounting (which accounts for the energy cost of shuttling cytosolic electrons and moving ATP across mitochondrial membranes), what are the net in vivo ATP yields per NADH and per FADH2?",
+        "opts": [
+          "2.5 ATP per NADH and 1.5 ATP per FADH2",
+          "3.0 ATP per NADH and 2.0 ATP per FADH2",
+          "4.0 ATP per NADH and 3.0 ATP per FADH2",
+          "1.0 ATP per NADH and 1.0 ATP per FADH2"
+        ],
+        "correct": 0,
+        "rationale": "Modern bioenergetics accounts for the active transport cost of moving electrons and ATP across mitochondrial membranes, establishing actual in vivo yields of 2.5 ATP per NADH and 1.5 ATP per FADH2 (revising earlier theoretical ratios of 3 and 2)."
+      },
+      {
+        "id": 6,
+        "q": "What is the total net in vivo ATP yield generated from the complete oxidative combustion of one molecule of circulating blood glucose versus one molecule of muscle glycogen?",
+        "opts": [
+          "32 ATP from blood glucose and 33 ATP from muscle glycogen",
+          "36 ATP from blood glucose and 39 ATP from muscle glycogen",
+          "28 ATP from blood glucose and 30 ATP from muscle glycogen",
+          "129 ATP from blood glucose and 131 ATP from muscle glycogen"
+        ],
+        "correct": 0,
+        "rationale": "Accounting for modern 2.5 and 1.5 P/O ratios, complete oxidation yields 32 ATP per mole of blood glucose and 33 ATP per mole of muscle glycogen (the 1 extra ATP reflecting the absence of the hexokinase investment reaction)."
+      },
+      {
+        "id": 7,
+        "q": "Before a free fatty acid (FFA) can undergo mitochondrial beta-oxidation, what energetic investment is required, and what products are generated by each cycle of beta-oxidation?",
+        "opts": [
+          "An activation energy investment of 2 ATP; each cycle cleaves a 2-carbon acyl unit into acetyl CoA while generating 1 NADH and 1 FADH2.",
+          "An activation energy investment of 4 ATP; each cycle cleaves a 3-carbon unit into pyruvic acid while generating 2 ATP.",
+          "Zero ATP investment; each cycle directly resynthesizes 12 ATP via substrate-level phosphorylation.",
+          "An activation investment of 1 GTP; each cycle converts glycerol into glycogen."
+        ],
+        "correct": 0,
+        "rationale": "Before catabolism can occur, the FFA must be activated at the cost of 2 ATP. Beta-oxidation then cleaves successive 2-carbon units into acetyl CoA, while generating 1 NADH and 1 FADH2 per cleavage cycle, producing zero ATP directly."
+      },
+      {
+        "id": 8,
+        "q": "Why is the physiological energy yield of protein in the human body (~4.1 kcal/g) lower than its heat of combustion in a bomb calorimeter (5.65 kcal/g)?",
+        "opts": [
+          "Because nitrogen cannot be oxidized by the body and is converted to urea for excretion, a metabolic process that expends cellular ATP.",
+          "Because protein molecules cannot be absorbed across intestinal enterocytes during digestion.",
+          "Because amino acids are converted directly into nitrogen gas and exhaled by the lungs.",
+          "Because protein catabolism occurs exclusively in red blood cells that lack mitochondria."
+        ],
+        "correct": 0,
+        "rationale": "Proteins contain nitrogen, which the human body cannot oxidize. The liver converts toxic deaminated nitrogen into urea for urinary excretion. This enzymatic synthesis requires ATP expenditure, reducing protein's net physiological energy yield to ~4.1 kcal/g."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following processes are directly involved in the complete oxidative combustion of carbohydrate? (Select ALL that apply)",
+        "opts": [
+          "Aerobic glycolysis producing pyruvate and cytosolic NADH",
+          "Decarboxylation of pyruvate to acetyl CoA in the mitochondria",
+          "The Krebs cycle producing GTP, NADH, FADH2, and CO2",
+          "The electron transport chain pumping protons to drive ATP synthase",
+          "Lipolysis of triglycerides into free fatty acids by lipases"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Carbohydrate oxidation involves glycolysis, pyruvate-to-acetyl CoA conversion, the Krebs cycle, and the electron transport chain. Lipolysis is the breakdown of fat, not carbohydrate."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following compounds and conditions allosterically regulate the rate-limiting enzyme isocitrate dehydrogenase in the Krebs cycle? (Select ALL that apply)",
+        "opts": [
+          "Inhibition by elevated cellular concentrations of ATP",
+          "Activation by elevated cellular concentrations of ADP",
+          "Activation by elevated concentrations of inorganic phosphate (Pi)",
+          "Direct stimulation by contracting-muscle calcium ions (Ca2+)",
+          "Direct stimulation by high concentrations of circulating urea"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Isocitrate dehydrogenase is allosterically inhibited by ATP and activated by ADP, Pi, and calcium (Ca2+). Urea does not regulate Krebs cycle enzymes."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following statements accurately compare carbohydrate oxidation with fat oxidation? (Select ALL that apply)",
+        "opts": [
+          "Complete oxidation of palmitic acid yields 129 ATP, compared to 32 ATP from glucose.",
+          "Carbohydrate oxidation is more oxygen-efficient, yielding ~5.05 kcal/L O2 versus ~4.69 kcal/L O2 for fat.",
+          "Fat reserves in the body store at least 70,000 to 75,000 kcal, compared to only ~2,500 kcal of carbohydrate.",
+          "Fat oxidation produces ATP faster than carbohydrate oxidation during maximal sprinting.",
+          "Both carbohydrate and fat metabolism converge upon acetyl CoA to enter the Krebs cycle."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Palmitic acid yields 129 ATP vs 32 for glucose; carbohydrate is ~7.7% more oxygen-efficient (5.05 vs 4.69 kcal/L O2); fat stores are vast (~70,000 kcal vs ~2,500 kcal); and both converge on acetyl CoA. However, fat oxidation is substantially slower than carbohydrate oxidation and cannot support maximal sprinting."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following are recognized bioenergetic characteristics of mitochondrial beta-oxidation? (Select ALL that apply)",
+        "opts": [
+          "It requires an initial activation energy expenditure of 2 ATP.",
+          "It cleaves successive 2-carbon acyl segments from the fatty acid chain.",
+          "It produces 1 NADH and 1 FADH2 during each cleavage cycle.",
+          "It generates ATP directly via substrate-level phosphorylation.",
+          "For 16-carbon palmitic acid, it produces 8 molecules of acetyl CoA."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Beta-oxidation requires 2 ATP for activation, chops 2-carbon units into acetyl CoA (yielding 8 acetyl CoA for palmitic acid), and produces 1 NADH and 1 FADH2 per cycle. It produces zero ATP directly via substrate-level phosphorylation."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In skeletal muscle fibers, mitochondria are located exclusively inside the cell nucleus.",
+        "ans": false,
+        "feedback": "False. Mitochondria are located adjacent to the contractile myofibrils and distributed throughout the sarcoplasm (cytoplasm), positioning them directly where ATP is required for cross-bridge cycling and calcium pumping."
+      },
+      {
+        "id": 2,
+        "q": "For every molecule of glucose oxidized in the presence of oxygen, two complete turns of the Krebs cycle occur.",
+        "ans": true,
+        "feedback": "True. One 6-carbon glucose molecule breaks down into two 3-carbon pyruvate molecules, forming two molecules of acetyl CoA. Each acetyl CoA drives one turn of the Krebs cycle, resulting in two complete cycles per glucose."
+      },
+      {
+        "id": 3,
+        "q": "Beta-oxidation directly resynthesizes 2 ATP molecules per cycle through substrate-level phosphorylation.",
+        "ans": false,
+        "feedback": "False. Unlike glycolysis, beta-oxidation produces zero ATP directly via substrate-level phosphorylation; all of its liberated energy is captured as acetyl CoA, NADH, and FADH2, which subsequently drive ATP resynthesis in the Krebs cycle and ETC."
+      },
+      {
+        "id": 4,
+        "q": "Under resting and exercise conditions, healthy individuals derive usually not more than 5% to 10% of total energy expenditure from protein catabolism.",
+        "ans": true,
+        "feedback": "True. Carbohydrates and fats are the preferred fuel substrates; protein typically contributes less than 5% of energy, increasing to 5% to 10% only during prolonged endurance exercise or severe energy depletion."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the mitochondrial Krebs cycle, the master rate-limiting enzyme is **isocitrate dehydrogenase**, and in the electron transport chain, protons flow down their concentration gradient through the enzyme **ATP synthase** to synthesize ATP.",
+        "targets": [
+          "isocitrate dehydrogenase",
+          "ATP synthase"
+        ],
+        "optionsBank": [
+          "isocitrate dehydrogenase",
+          "ATP synthase",
+          "phosphofructokinase",
+          "creatine kinase",
+          "cytochrome oxidase",
+          "hexokinase"
+        ],
+        "hint": "Name the rate-limiting enzyme of the citric acid cycle and the enzyme complex that synthesizes ATP."
+      },
+      {
+        "id": 2,
+        "statement": "Prior to entering mitochondrial beta-oxidation, a free fatty acid requires an initial energy investment of **2** ATP, and the complete oxidation of one 16-carbon palmitic acid molecule generates a net total of **129** ATP.",
+        "targets": [
+          "2",
+          "129"
+        ],
+        "optionsBank": [
+          "2",
+          "129",
+          "1",
+          "32",
+          "33",
+          "4"
+        ],
+        "hint": "Identify the ATP activation cost for fatty acid activation and the total net ATP produced from palmitic acid."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how calcium ions (Ca2+) function as a physiological feedforward regulator of oxidative ATP production in contracting skeletal muscle.",
+        "model": "When a motor nerve stimulates skeletal muscle contraction, action potentials depolarize the T-tubules, triggering the massive release of calcium ions (Ca2+) from the sarcoplasmic reticulum into the sarcoplasm to bind troponin C and initiate cross-bridge cycling. A portion of this cytosolic Ca2+ enters the mitochondria, where it directly binds and allosterically activates isocitrate dehydrogenase, the rate-limiting enzyme of the Krebs cycle. This represents a feedforward mechanism because the identical stimulus that activates mechanical contraction (Ca2+) pre-activates mitochondrial oxidative pathways before cellular ATP levels can significantly drop, ensuring instantaneous metabolic coupling.",
+        "criteria": [
+          "Identifies Ca2+ release from the sarcoplasmic reticulum initiating muscular contraction.",
+          "Explains that Ca2+ enters mitochondria and directly stimulates the rate-limiting enzyme isocitrate dehydrogenase.",
+          "Explains the feedforward concept: pre-activating ATP resynthesis before cellular ATP drops."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why carbohydrate oxidation is described as more 'oxygen-efficient' than fat oxidation, and discuss its competitive significance for a marathon runner.",
+        "model": "Carbohydrate oxidation yields approximately 5.05 kcal of energy per liter of oxygen consumed (~6.3 ATP per O2), whereas fat oxidation yields only 4.69 kcal per liter of oxygen (~5.6 ATP per O2), making carbohydrate ~7.7% more oxygen-efficient. At competitive marathon race paces, cardiovascular oxygen delivery operates near its functional ceiling. If an athlete depletes their glycogen reserves and is forced to rely entirely on fat oxidation, the lower oxygen efficiency means that maintaining the same running speed would require more oxygen than the cardiovascular system can deliver. Consequently, the runner must decelerate to a lower pace compatible with the slower, less oxygen-efficient rate of fat catabolism.",
+        "criteria": [
+          "Contrasts the caloric yields per liter of oxygen: 5.05 kcal/L O2 for carbohydrate versus 4.69 kcal/L O2 for fat.",
+          "Notes that carbohydrate delivers approximately 7% to 8% more energy per unit of oxygen consumed.",
+          "Explains that when oxygen delivery is near maximum during a race, glycogen depletion forces a reduction in running speed."
+        ]
+      }
+    ]
+  }
+}

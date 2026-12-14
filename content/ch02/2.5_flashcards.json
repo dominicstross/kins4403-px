@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "course": "PX - KINS 4403 Physiology of Exercise",
+    "chapter": "2",
+    "section": "2.5",
+    "title": "2.5 Interaction of the Energy Systems - Flashcard Deck",
+    "cardCount": 10
+  },
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "What is the foundational principle regarding energy system independence, and does any human physical activity rely 100% on a single pathway?",
+      "back": "The three energy systems <strong>do not work independently of one another, and no physical activity is 100% supported by a single energy system</strong>.<br><br>From maximal sprints lasting under 10 seconds to multi-hour endurance events, <strong>each of the three energy systems contributes simultaneously</strong> to the body's total ATP resynthesis needs."
+    },
+    {
+      "id": 2,
+      "front": "What primary physiological variables dictate which energy system dominates cellular ATP production during physical exertion?",
+      "back": "Energy system predominance is dictated primarily by two variables:<ul><li><strong>Exercise Intensity:</strong> Determines the required <em>rate or power of ATP hydrolysis</em>; high intensities favor fast cytosolic substrate-level pathways.</li><li><strong>Exercise Duration:</strong> Dictates <em>how long the metabolic rate must be sustained</em>; prolonged durations demand high-capacity mitochondrial respiration.</li></ul>"
+    },
+    {
+      "id": 3,
+      "front": "In an all-out 10-second, 100-meter sprint, what is the precise bioenergetic role of each energy system?",
+      "back": "All three energy pathways cooperate during a 10-second sprint:<ul><li><strong>ATP-PCr System:</strong> The <em>predominant energy system</em>, buffering instantaneous ATP breakdown via creatine kinase (~50\u201355%).</li><li><strong>Anaerobic Glycolysis:</strong> Ramps up within the first strides, supplying a <em>substantial secondary fraction</em> of ATP (~40\u201345%).</li><li><strong>Oxidative Phosphorylation:</strong> Contributes a small but <em>measurable 2% to 5%</em> of total ATP from pre-existing cellular oxygen stores.</li></ul>"
+    },
+    {
+      "id": 4,
+      "front": "In a 30-minute, 10,000-meter run, what essential functions do the ATP-PCr and glycolytic systems perform alongside predominant oxidative phosphorylation?",
+      "back": "While the <strong>oxidative system generates >95% of total ATP</strong>, anaerobic systems remain vital:<ul><li><strong>Race Start:</strong> Bridge the <em>initial oxygen deficit</em> during the opening minutes before cellular respiration achieves steady state.</li><li><strong>Tactical Surges:</strong> Supply immediate high-power ATP resynthesis during <em>mid-race breakaways and hill climbs</em>.</li><li><strong>Final Kick:</strong> Power the maximal anaerobic sprint over the <em>final 200-meter home stretch</em>.</li></ul>"
+    },
+    {
+      "id": 5,
+      "front": "What are metabolic transitions, and what intracellular signals trigger rapid shifts between substrate-level and oxidative phosphorylation?",
+      "back": "<strong>Metabolic transitions</strong> are temporary phases where primary energetic responsibility shifts from one pathway to another as workload changes.<br><br>Sudden increases in intensity cause immediate spikes in cytosolic <strong>ADP and inorganic phosphate (Pi)</strong>, allosterically derepressing <em>creatine kinase and phosphofructokinase (PFK)</em> to accelerate substrate-level phosphorylation."
+    },
+    {
+      "id": 6,
+      "front": "How does Figure 2.13 illustrate the reciprocal relationship between an energy system's power (rate) and capacity?",
+      "back": "Figure 2.13 illustrates an <strong>inverse bioenergetic trade-off</strong>:<ul><li><strong>Rate (Power):</strong> Systems with the <em>highest speed of ATP production</em> (e.g., ATP-PCr) possess the <em>lowest total capacity</em>.</li><li><strong>Capacity:</strong> Systems with the <em>largest total capacity</em> (e.g., fat oxidation) produce ATP at the <em>slowest rate</em> and take longer to gear up.</li></ul>"
+    },
+    {
+      "id": 7,
+      "front": "What are the speed of production, total capacity, and primary limiting factor of the ATP-PCr system (Table 2.3)?",
+      "back": "According to Table 2.3:<ul><li><strong>Speed of ATP Production:</strong> <em>Very fast (Highest)</em> via single-step cytosolic creatine kinase.</li><li><strong>Capacity for ATP Production:</strong> <em>Very low (Lowest)</em>.</li><li><strong>Primary Limiting Factor:</strong> Rapid depletion of finite <em>intramuscular phosphocreatine (PCr)</em> reserves, exhausting maximal power within 3 to 15 seconds.</li></ul>"
+    },
+    {
+      "id": 8,
+      "front": "What are the cellular localization, speed of production, capacity, and primary limiting factor of the anaerobic glycolytic system (Table 2.3)?",
+      "back": "According to Table 2.3:<ul><li><strong>Cellular Localization:</strong> Soluble <em>cytoplasm (sarcoplasm)</em>; anaerobic (no oxygen).</li><li><strong>Speed of ATP Production:</strong> <em>Fast</em>.</li><li><strong>Capacity for ATP Production:</strong> <em>Low to moderate</em>.</li><li><strong>Primary Limiting Factor:</strong> Accumulation of <em>hydrogen ions (H+)</em> causing intracellular <strong>muscle acidosis</strong>, which inhibits PFK and impairs cross-bridge calcium binding.</li></ul>"
+    },
+    {
+      "id": 9,
+      "front": "Why does fat oxidation take longer to gear up and produce energy at a slower rate, and what makes its capacity virtually unlimited?",
+      "back": "<strong>Fat oxidation kinetics:</strong> Slower because fatty acids require multi-step <em>adipose lipolysis, plasma albumin transport, sarcolemmal uptake, carnitine mitochondrial transport, and beta-oxidation</em>.<br><br><strong>Virtually unlimited capacity:</strong> Supported by tens of thousands of kilocalories stored as <em>triglycerides in adipose tissue and intramuscular lipid droplets</em>, capable of fueling low-intensity exercise for days."
+    },
+    {
+      "id": 10,
+      "front": "How does the central nervous system match muscle fiber recruitment (Type I vs. Type II) to energy system power and capacity?",
+      "back": "Via the <strong>Henneman size principle</strong>:<ul><li><strong>Low-Intensity / High-Capacity Work:</strong> Selectively recruits fatigue-resistant <strong>Type I (slow-twitch) fibers</strong>, utilizing high mitochondrial density for fat and carbohydrate oxidation.</li><li><strong>High-Intensity / High-Power Bursts:</strong> Progressively recruits <strong>Type IIa and Type IIx (fast-twitch) fibers</strong>, utilizing rich stores of PCr, creatine kinase, and glycolytic enzymes for maximal power.</li></ul>"
+    }
+  ]
+}

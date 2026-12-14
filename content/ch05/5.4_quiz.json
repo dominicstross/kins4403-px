@@ -1,0 +1,497 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What term do exercise physiologists use to describe the fundamental link between optimal exercise performance and fatigue?",
+        "opts": [
+          "Critical power",
+          "Oxygen deficit",
+          "Respiratory exchange ratio",
+          "Basal metabolic rate"
+        ],
+        "correct": 0,
+        "rationale": "Section 5.4 explicitly states that exercise physiologists have a name for the link between optimal performance and fatigue: critical power."
+      },
+      {
+        "id": 2,
+        "q": "What does critical power define in human exercise performance?",
+        "opts": [
+          "The tolerable duration of high-intensity exercise",
+          "The maximum heart rate attainable during cycling",
+          "The volume of sweat produced during marathon running",
+          "The rate of hepatic gluconeogenesis at rest"
+        ],
+        "correct": 0,
+        "rationale": "Textbook Section 5.4 states that the critical power defines the tolerable duration of high-intensity exercise."
+      },
+      {
+        "id": 3,
+        "q": "What mathematical shape characterizes the curve when power output (or speed) is graphed against the maximal time that intensity can be maintained?",
+        "opts": [
+          "Curvilinear (hyperbolic)",
+          "Linear with a positive slope",
+          "Sinusoidal wave",
+          "Exponentially increasing"
+        ],
+        "correct": 0,
+        "rationale": "Textbook Section 5.4 notes that if we graph the relation between power output and the maximal time that intensity can be maintained, the line is curvilinear (hyperbolic), as depicted in Figure 5.13."
+      },
+      {
+        "id": 4,
+        "q": "What happens to the power-duration relationship as exercise intensity is progressively decreased?",
+        "opts": [
+          "Exercise can be performed for longer durations, eventually leveling off to an asymptote",
+          "Exercise duration drops exponentially to zero",
+          "Power output immediately surges to maximal levels",
+          "Lactate accumulation increases tenfold"
+        ],
+        "correct": 0,
+        "rationale": "As intensity is progressively decreased, exercise can be performed for longer and longer durations until the relation levels off and reaches an asymptote, defining critical power."
+      },
+      {
+        "id": 5,
+        "q": "Bioenergetically, what does critical power represent in cellular metabolism?",
+        "opts": [
+          "The highest metabolic rate that is maintained entirely by oxidative metabolism",
+          "The maximal rate of ATP resynthesis from the phosphagen system",
+          "The lowest metabolic rate required to maintain core body temperature",
+          "The rate of anaerobic lactic glycolysis during a 10-second sprint"
+        ],
+        "correct": 0,
+        "rationale": "Section 5.4 states that critical power represents the highest metabolic rate that is maintained entirely by oxidative metabolism."
+      },
+      {
+        "id": 6,
+        "q": "How does critical power compare to the lactate threshold regarding exercise intensity?",
+        "opts": [
+          "Critical power occurs at slightly higher exercise intensities than the lactate threshold",
+          "Critical power occurs at exactly half the intensity of the lactate threshold",
+          "Critical power occurs at a significantly lower intensity than the lactate threshold",
+          "Critical power and lactate threshold are completely unrelated to exercise intensity"
+        ],
+        "correct": 0,
+        "rationale": "The textbook explicitly states: 'In that regard, it is related to the lactate threshold (discussed earlier in this chapter), but occurs at slightly higher intensities.'"
+      },
+      {
+        "id": 7,
+        "q": "What happens to physiological stability when an individual exercises at a workload above critical power?",
+        "opts": [
+          "A steady-state oxidative metabolism cannot be achieved, and fatigue rapidly limits performance",
+          "Blood lactate drops immediately to resting levels",
+          "Oxygen consumption decreases while power output increases indefinitely",
+          "Heart rate stabilizes permanently at resting baseline"
+        ],
+        "correct": 0,
+        "rationale": "Because critical power is the upper ceiling of pure oxidative metabolism, exercising above it requires progressive anaerobic energy contribution, causing rapid metabolite accumulation and fatigue."
+      },
+      {
+        "id": 8,
+        "q": "In the power-duration curve (Figure 5.13), what does the horizontal asymptote represent?",
+        "opts": [
+          "The maximal intensity that can be sustained without fatigue limiting performance",
+          "The minimal heart rate required to initiate sweating",
+          "The point where respiratory exchange ratio drops to 0.70",
+          "The exact velocity of a 100-meter sprint"
+        ],
+        "correct": 0,
+        "rationale": "The leveling off of the curve reaches an asymptote that defines critical power\u2014the maximal intensity that can be sustained without fatigue limiting performance."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the power-duration relationship illustrated in Figure 5.13? (Select all that apply)",
+        "opts": [
+          "The relationship between power output and maximal sustainable time is curvilinear",
+          "At very high power outputs, exercise can be performed only for short durations",
+          "As exercise intensity is progressively decreased, sustainable exercise duration increases",
+          "Power output remains identical whether exercise lasts 5 seconds or 5 hours"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Figure 5.13 demonstrates a curvilinear relationship where very high power outputs can only be sustained briefly, but as intensity decreases, sustainable duration increases until reaching an asymptote."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological characteristics define critical power? (Select all that apply)",
+        "opts": [
+          "It represents the highest metabolic rate maintained entirely by oxidative metabolism",
+          "It defines the tolerable duration of high-intensity exercise",
+          "It is related to the lactate threshold but occurs at slightly higher intensities",
+          "It represents pure anaerobic energy expenditure without any oxygen consumption"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Critical power defines high-intensity exercise tolerance, represents the highest metabolic rate fueled entirely by oxidative metabolism, and occurs at slightly higher intensities than the lactate threshold."
+      },
+      {
+        "id": 3,
+        "q": "How does critical power relate to other key metabolic markers in exercise physiology? (Select all that apply)",
+        "opts": [
+          "It occurs at higher intensities than the lactate threshold",
+          "It represents the boundary where oxidative metabolism alone can no longer sustain ATP demands",
+          "It occurs below maximal aerobic power (VO2max)",
+          "It is identical in intensity to resting basal metabolic rate"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Critical power is situated above the lactate threshold and below VO2max, marking the upper limit where oxidative metabolism can independently meet energy demands."
+      },
+      {
+        "id": 4,
+        "q": "What occurs when an athlete exercises at an intensity strictly below their critical power? (Select all that apply)",
+        "opts": [
+          "Energy expenditure is supplied predominantly through oxidative phosphorylation",
+          "Blood lactate and oxygen consumption can reach a steady state",
+          "Intramuscular fatigue is not immediately driven by runaway metabolic acidosis",
+          "The athlete is forced to stop within 10 to 15 seconds"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Below critical power, exercise is fueled by oxidative metabolism, allowing steady-state gas exchange and blood lactate without immediate acidotic failure."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Critical power defines the tolerable duration of high-intensity physical exercise.",
+        "ans": true,
+        "feedback": "True. The textbook explicitly defines critical power as the parameter that determines the tolerable duration of high-intensity exercise."
+      },
+      {
+        "id": 2,
+        "q": "Critical power occurs at slightly lower exercise intensities than the lactate threshold.",
+        "ans": false,
+        "feedback": "False. Section 5.4 clearly states that critical power occurs at slightly higher intensities than the lactate threshold."
+      },
+      {
+        "id": 3,
+        "q": "Critical power represents the highest metabolic rate that can be maintained entirely by oxidative metabolism.",
+        "ans": true,
+        "feedback": "True. This is the exact bioenergetic definition given in textbook Section 5.4."
+      },
+      {
+        "id": 4,
+        "q": "The power-duration curve is a linear relationship where time to exhaustion increases at a constant slope regardless of power output.",
+        "ans": false,
+        "feedback": "False. The power-duration relationship is curvilinear (hyperbolic), leveling off to an asymptote at lower intensities."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The line graphing power output against maximal time is **curvilinear**, leveling off at an **asymptote** that defines critical power.",
+        "targets": [
+          "curvilinear",
+          "asymptote"
+        ],
+        "optionsBank": [
+          "curvilinear",
+          "asymptote",
+          "linear",
+          "vertical axis",
+          "inflection point"
+        ],
+        "hint": "Identify the mathematical curve shape and the leveling-off threshold feature in Figure 5.13."
+      },
+      {
+        "id": 2,
+        "statement": "Critical power represents the highest metabolic rate fueled entirely by **oxidative metabolism**, occurring at slightly higher intensities than the **lactate threshold**.",
+        "targets": [
+          "oxidative metabolism",
+          "lactate threshold"
+        ],
+        "optionsBank": [
+          "oxidative metabolism",
+          "lactate threshold",
+          "anaerobic glycolysis",
+          "resting metabolic rate",
+          "glycogenolysis"
+        ],
+        "hint": "Identify the bioenergetic pathway supporting critical power and the related submaximal threshold it exceeds."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Define critical power in terms of the power-duration relationship shown in Figure 5.13 and explain its bioenergetic significance in muscle metabolism.",
+        "model": "Critical power (CP) is the physiological parameter defining the tolerable duration of high-intensity exercise. When power output or exercise intensity is plotted against the maximal time it can be maintained (time to exhaustion), the relationship is curvilinear (hyperbolic). At high power outputs, exercise can only be sustained briefly; as intensity decreases, duration increases until the curve levels off to reach an asymptote. This asymptote is critical power\u2014the maximal intensity that can be sustained without fatigue limiting performance. Bioenergetically, critical power represents the highest metabolic rate that is supported entirely by oxidative metabolism.",
+        "criteria": [
+          "Define critical power as the tolerable duration boundary of high-intensity exercise.",
+          "Describe the curvilinear/hyperbolic power-duration curve and its asymptote.",
+          "State that critical power represents the highest metabolic rate maintained entirely by oxidative metabolism."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the physiological relationship and intensity differences between critical power and the lactate threshold.",
+        "model": "Critical power and the lactate threshold are closely related physiological metrics that demarcate sustainable exercise capacities. The lactate threshold marks the exercise intensity at which blood lactate begins to systematically accumulate above resting baseline levels. Section 5.4 explicitly establishes that while critical power is physiologically related to the lactate threshold, critical power occurs at slightly higher exercise intensities. Critical power represents the upper ceiling of pure oxidative metabolism and the maximal metabolic steady state, situated between the lactate threshold and VO2max.",
+        "criteria": [
+          "State that critical power is related to the lactate threshold.",
+          "Explicitly emphasize that critical power occurs at slightly higher exercise intensities than the lactate threshold.",
+          "Explain that critical power represents the upper boundary of pure oxidative metabolism."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How do endurance training and high-intensity interval training (HIIT) affect critical power?",
+        "opts": [
+          "Critical power is increased following training",
+          "Critical power is decreased by 50%",
+          "Critical power remains completely unchanged",
+          "Critical power converts into anaerobic work capacity"
+        ],
+        "correct": 0,
+        "rationale": "Section 5.4 notes: 'Not surprisingly, critical power is increased with endurance or high-intensity interval training.'"
+      },
+      {
+        "id": 2,
+        "q": "What effect do biological aging and chronic disease states have on critical power?",
+        "opts": [
+          "Critical power is decreased",
+          "Critical power is increased",
+          "Critical power is unaffected by age or disease",
+          "Critical power doubles every decade after age 40"
+        ],
+        "correct": 0,
+        "rationale": "The textbook explicitly states that critical power is 'decreased with aging and in chronic disease states.'"
+      },
+      {
+        "id": 3,
+        "q": "How does exposure to environmental hypoxia (such as at altitude) affect critical power?",
+        "opts": [
+          "Hypoxia reduces critical power",
+          "Hypoxia increases critical power",
+          "Hypoxia has zero physiological impact on critical power",
+          "Hypoxia eliminates the power-duration asymptote entirely"
+        ],
+        "correct": 0,
+        "rationale": "Textbook Section 5.4 states: 'Hypoxia, such as that encountered at altitude (discussed in chapter 13), also reduces critical power.'"
+      },
+      {
+        "id": 4,
+        "q": "What happens to critical power when an athlete breathes elevated oxygen concentrations (hyperoxia)?",
+        "opts": [
+          "Breathing elevated oxygen concentrations elevates critical power",
+          "Breathing elevated oxygen concentrations reduces critical power",
+          "Hyperoxia has no effect on critical power",
+          "Hyperoxia instantly causes muscle fatigue"
+        ],
+        "correct": 0,
+        "rationale": "Section 5.4 states that 'breathing elevated oxygen concentrations elevates it [critical power].'"
+      },
+      {
+        "id": 5,
+        "q": "Over what range of event durations does critical power correlate well with athletic performance in running, rowing, swimming, and team sports?",
+        "opts": [
+          "From a few minutes to two hours",
+          "Only in events lasting under 10 seconds",
+          "Exclusively in ultra-endurance events lasting over 24 hours",
+          "Critical power has zero correlation with athletic performance"
+        ],
+        "correct": 0,
+        "rationale": "Textbook Section 5.4 states that critical power 'correlates well with performance in running, rowing, swimming, and even team sport activities lasting from a few min to 2 h.'"
+      },
+      {
+        "id": 6,
+        "q": "According to textbook Section 5.4, what is the gap between the theoretical concept of critical power and physiological reality?",
+        "opts": [
+          "Theoretically it should be sustainable indefinitely, but in reality it cannot be sustained beyond about 30 minutes",
+          "Theoretically it should last 10 seconds, but in reality it lasts 24 hours",
+          "Theoretically it requires fat oxidation, but in reality it uses only protein",
+          "Theoretically it applies only to cyclists, but in reality it applies only to weightlifters"
+        ],
+        "correct": 0,
+        "rationale": "Section 5.4 states: 'However, while exercise at or below the critical power should theoretically be able to be continued indefinitely, in reality exercise at the critical power cannot be sustained beyond 30 min or so.'"
+      },
+      {
+        "id": 7,
+        "q": "To break the sub-two-hour marathon barrier, what critical speed would a runner need to maintain according to the critical power concept?",
+        "opts": [
+          "21.1 km/h (13.1 mph, or slightly under 4.6 min/mile)",
+          "15.0 km/h (9.3 mph, or 6.5 min/mile)",
+          "30.0 km/h (18.6 mph, or 3.2 min/mile)",
+          "10.5 km/h (6.5 mph, or 9.2 min/mile)"
+        ],
+        "correct": 0,
+        "rationale": "The textbook notes that breaking the 2 h barrier dictates sustaining a critical speed of 21.1 km/h (13.1 mph, or slightly under 4.6 min miles)."
+      },
+      {
+        "id": 8,
+        "q": "Why has sustaining a critical speed of 21.1 km/h for two hours in a marathon proven virtually impossible?",
+        "opts": [
+          "Critical power/speed represents heavy-intensity exercise that cannot physiologically be sustained for 2 hours",
+          "Air resistance at 21.1 km/h causes instant hypothermia",
+          "Marathon courses are legally prohibited from allowing speeds above 20 km/h",
+          "Running shoes melt when subjected to speeds exceeding 13 mph"
+        ],
+        "correct": 0,
+        "rationale": "The critical power concept dictates sustaining a heavy-intensity pace, but because exercise at critical power cannot be sustained beyond approximately 30 minutes, maintaining that heavy-intensity pace for 2 hours has proven virtually impossible."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors are known to alter an individual's critical power? (Select all that apply)",
+        "opts": [
+          "Endurance or high-intensity interval training (increases CP)",
+          "Biological aging and chronic disease states (decreases CP)",
+          "Environmental hypoxia such as altitude (decreases CP)",
+          "Breathing elevated oxygen concentrations (increases CP)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 5.4 explicitly lists all four: training increases CP, aging/disease decreases CP, hypoxia reduces CP, and elevated oxygen concentrations increase CP."
+      },
+      {
+        "id": 2,
+        "q": "Which athletic disciplines exhibit strong performance correlations with critical power or critical speed? (Select all that apply)",
+        "opts": [
+          "Distance running",
+          "Rowing and swimming",
+          "Intermittent team sports",
+          "Competitive rifle shooting"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook notes that critical power correlates well with performance in running, rowing, swimming, and even team sport activities lasting from a few minutes to two hours."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately reflect the sub-two-hour marathon example discussed in Section 5.4? (Select all that apply)",
+        "opts": [
+          "A sub-two-hour marathon requires an average speed of 21.1 km/h (13.1 mph)",
+          "The required pace is slightly under 4.6 minutes per mile",
+          "Sustaining that heavy-intensity critical pace for 2 hours has proven virtually impossible",
+          "Critical power theory states that running at 21.1 km/h requires zero oxygen uptake"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook explains that breaking 2 hours requires sustaining 21.1 km/h (13.1 mph, <4.6 min/mile), but sustaining this heavy-intensity critical speed for 2 hours has proven virtually impossible."
+      },
+      {
+        "id": 4,
+        "q": "Why does exercise at critical power terminate after approximately 30 minutes rather than continuing indefinitely? (Select all that apply)",
+        "opts": [
+          "Progressive glycogen depletion occurs in active muscle fibers",
+          "Thermoregulatory strain and dehydration cause cardiovascular drift",
+          "Neuromuscular transmission failure and central nervous system fatigue accumulate",
+          "Human skeletal muscles dissolve into lactic acid after 30 minutes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Indefinite exercise is prevented by progressive glycogen depletion, hyperthermia/dehydration, and neuromuscular/central fatigue."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Hypoxia encountered at high altitude decreases critical power, while hyperoxia increases it.",
+        "ans": true,
+        "feedback": "True. The textbook explicitly notes that hypoxia reduces critical power, whereas breathing elevated oxygen concentrations elevates it."
+      },
+      {
+        "id": 2,
+        "q": "In actual human exercise testing, exercise performed at critical power can be sustained indefinitely for multiple days.",
+        "ans": false,
+        "feedback": "False. In reality, exercise performed at critical power cannot be sustained beyond approximately 30 minutes or so."
+      },
+      {
+        "id": 3,
+        "q": "Critical power correlates well with competitive performance in events lasting from a few minutes to two hours.",
+        "ans": true,
+        "feedback": "True. Section 5.4 notes that critical power is a useful measure because it correlates with performance in events lasting from a few minutes to 2 hours."
+      },
+      {
+        "id": 4,
+        "q": "To complete a marathon in under two hours, an athlete must maintain a pace of slightly under 4.6 minutes per mile.",
+        "ans": true,
+        "feedback": "True. Section 5.4 notes that breaking the 2-hour barrier requires sustaining a speed of 21.1 km/h (13.1 mph), or slightly under 4.6 minutes per mile."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "While exercise at critical power should theoretically continue indefinitely, in reality it cannot be sustained beyond **30 minutes or so**.",
+        "targets": [
+          "30 minutes or so"
+        ],
+        "optionsBank": [
+          "30 minutes or so",
+          "2 hours",
+          "10 seconds",
+          "24 hours"
+        ],
+        "hint": "Identify the real-world time-to-exhaustion limit when exercising continuously at critical power."
+      },
+      {
+        "id": 2,
+        "statement": "Critical power is reduced by **hypoxia**, increased by **hyperoxia**, and elevated by endurance training.",
+        "targets": [
+          "hypoxia",
+          "hyperoxia"
+        ],
+        "optionsBank": [
+          "hypoxia",
+          "hyperoxia",
+          "dehydration",
+          "glycogenolysis",
+          "hypoglycemia"
+        ],
+        "hint": "Identify the low-oxygen condition that lowers CP and the high-oxygen condition that elevates it."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how environmental oxygen availability (hypoxia and hyperoxia) and physical training influence critical power.",
+        "model": "Critical power represents the highest metabolic rate supported entirely by oxidative metabolism, making it directly dependent on convective oxygen delivery and cellular oxidative capacity. Environmental hypoxia (such as that experienced at terrestrial altitude) lowers arterial oxygen saturation and reduces critical power. In contrast, breathing hyperoxic gas (elevated oxygen concentrations) increases dissolved oxygen content and elevates critical power. Furthermore, endurance training and high-intensity interval training (HIIT) significantly increase critical power by enhancing left ventricular stroke volume, muscular capillarization, mitochondrial density, and oxidative enzyme activity.",
+        "criteria": [
+          "State that hypoxia (altitude) reduces critical power.",
+          "State that hyperoxia (elevated oxygen) elevates critical power.",
+          "Explain that endurance training and HIIT increase critical power through enhanced oxidative capacity."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the gap between critical power theory and real-world human performance, using the sub-two-hour marathon as a practical example.",
+        "model": "The critical power concept exhibits a profound gap between theory and reality. Theoretically, because critical power is an asymptote representing sustainable oxidative metabolism, exercise at or below critical power should be maintainable indefinitely. In reality, human exercise performed at critical power cannot be sustained beyond approximately 30 minutes. In the marathon, breaking the two-hour barrier requires maintaining a critical speed of 21.1 km/h (13.1 mph, or <4.6 min/mile). However, because 21.1 km/h represents a heavy-intensity critical pace that induces exhaustion within 30 minutes, sustaining that speed for a full 2 hours (120 minutes) has proven virtually impossible under competitive conditions due to progressive glycogen depletion, hyperthermia, dehydration, and neuromuscular fatigue.",
+        "criteria": [
+          "Contrast theoretical indefinite sustainability with the real-world limit of ~30 minutes.",
+          "State the marathon pacing metrics (21.1 km/h, 13.1 mph, <4.6 min/mile).",
+          "Explain why sustaining critical speed for 2 hours is impossible (glycogen depletion, hyperthermia, and neuromuscular fatigue)."
+        ]
+      }
+    ]
+  }
+}

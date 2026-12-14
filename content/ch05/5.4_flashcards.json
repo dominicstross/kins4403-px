@@ -1,0 +1,76 @@
+{
+  "chapterId": "5.4",
+  "title": "5.4 Critical Power: The Link Between Energy Systems and Fatigue",
+  "cards": [
+    {
+      "id": "5.4-01",
+      "tag": "Critical Power Definition",
+      "reference": "Section 5.4",
+      "front": "What is the physiological definition of <strong>critical power (CP)</strong> in exercise physiology?",
+      "back": "<strong>Critical power</strong> defines the tolerable duration of high-intensity exercise. It represents the maximal exercise intensity or power output that can theoretically be sustained without fatigue limiting performance, establishing the link between optimal performance and exhaustion."
+    },
+    {
+      "id": "5.4-02",
+      "tag": "Power-Duration Curve",
+      "reference": "Section 5.4",
+      "front": "What mathematical relationship describes the curve when <strong>power output</strong> is plotted against <strong>time to exhaustion</strong>?",
+      "back": "The relationship is <strong>curvilinear (hyperbolic)</strong>:<ul><li><strong>Very High Intensities:</strong> Exercise can be performed only for brief durations.</li><li><strong>Decreasing Intensities:</strong> Exercise duration progressively increases.</li><li><strong>Asymptote:</strong> The curve levels off to a horizontal asymptote, which mathematically defines <strong>critical power</strong>.</li></ul>"
+    },
+    {
+      "id": "5.4-03",
+      "tag": "Oxidative Ceiling",
+      "reference": "Section 5.4",
+      "front": "Bioenergetically, what metabolic boundary does <strong>critical power</strong> represent?",
+      "back": "Critical power represents the <strong>highest metabolic rate that is maintained entirely by oxidative metabolism</strong>. At or below critical power, steady-state oxidative phosphorylation supplies energetic demands; above critical power, steady state cannot be achieved and fatigue rapidly ensues."
+    },
+    {
+      "id": "5.4-04",
+      "tag": "Lactate Threshold Comparison",
+      "reference": "Section 5.4",
+      "front": "How does <strong>critical power</strong> compare to the <strong>lactate threshold</strong> regarding relative exercise intensity?",
+      "back": "While critical power is related to the lactate threshold, critical power occurs at <strong>slightly higher exercise intensities</strong>. The lactate threshold marks initial blood lactate accumulation, whereas critical power reflects the maximal metabolic steady state situated closer to VO<sub>2max</sub>."
+    },
+    {
+      "id": "5.4-05",
+      "tag": "Training Adaptations",
+      "reference": "Section 5.4",
+      "front": "How do <strong>endurance training</strong> and <strong>high-intensity interval training (HIIT)</strong> alter critical power?",
+      "back": "Endurance training and HIIT significantly <strong>increase critical power</strong>. These training modalities enhance cardiac stroke volume, skeletal muscle capillarization, mitochondrial enzyme density, and oxidative capacity, shifting the power-duration asymptote to higher workloads."
+    },
+    {
+      "id": "5.4-06",
+      "tag": "Aging & Chronic Disease",
+      "reference": "Section 5.4",
+      "front": "What effect do <strong>biological aging</strong> and <strong>chronic disease states</strong> have on critical power?",
+      "back": "Critical power is <strong>decreased with aging and in chronic disease states</strong> (such as heart failure, COPD, and diabetes) due to progressive sarcopenia, blunted maximal cardiac output, capillary rarefaction, and reduced muscle oxidative capacity."
+    },
+    {
+      "id": "5.4-07",
+      "tag": "Environmental Oxygen Effects",
+      "reference": "Section 5.4",
+      "front": "How do <strong>hypoxia</strong> (altitude) and <strong>hyperoxia</strong> differentially affect critical power?",
+      "back": "<ul><li><strong>Hypoxia (Altitude):</strong> Reduced atmospheric oxygen availability lowers arterial oxygen saturation and <strong>reduces critical power</strong>.</li><li><strong>Hyperoxia:</strong> Breathing elevated oxygen concentrations increases arterial oxygen content and <strong>elevates critical power</strong>.</li></ul>"
+    },
+    {
+      "id": "5.4-08",
+      "tag": "Athletic Event Prediction",
+      "reference": "Section 5.4",
+      "front": "Over what range of event durations is <strong>critical power</strong> a reliable predictor of athletic performance?",
+      "back": "Critical power correlates strongly with competitive performance in running, rowing, swimming, and team sports across event durations ranging from <strong>a few minutes to two hours</strong>."
+    },
+    {
+      "id": "5.4-09",
+      "tag": "Theory vs. Reality Gap",
+      "reference": "Section 5.4",
+      "front": "What is the discrepancy between the <strong>theoretical concept</strong> of critical power and <strong>physiological reality</strong>?",
+      "back": "<ul><li><strong>Theoretical Concept:</strong> Exercise performed at or below critical power should theoretically be sustainable <em>indefinitely</em> without fatigue limiting performance.</li><li><strong>Physiological Reality:</strong> In real-world exercise, continuous exercise at critical power <strong>cannot be sustained beyond approximately 30 minutes</strong> due to glycogen depletion, hyperthermia, and neuromuscular fatigue.</li></ul>"
+    },
+    {
+      "id": "5.4-10",
+      "tag": "Sub-Two-Hour Marathon",
+      "reference": "Section 5.4",
+      "front": "What running velocity does critical power dictate for breaking the <strong>sub-two-hour marathon barrier</strong>, and why is holding it for two hours impossible?",
+      "back": "Breaking the 2-hour marathon requires sustaining a critical speed of <strong>21.1 km/h (13.1 mph; slightly under 4.6 min/mile)</strong>. Sustaining this heavy-intensity pace for 2 hours has proven virtually impossible under competitive conditions because critical speed cannot physiologically be sustained beyond ~30 minutes without severe homeostatic failure."
+    }
+  ]
+}

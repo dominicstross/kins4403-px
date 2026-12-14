@@ -1,0 +1,76 @@
+{
+  "chapterId": "5.3",
+  "title": "5.3 Fatigue and Its Causes",
+  "cards": [
+    {
+      "id": "5.3-01",
+      "tag": "Definition of Fatigue",
+      "reference": "Section 5.3",
+      "front": "How is <strong>fatigue</strong> defined in exercise physiology, and what critical characteristic distinguishes it from muscle damage?",
+      "back": "Fatigue is defined as <strong>decrements in muscular performance with continued effort</strong> accompanied by general sensations of tiredness, or the inability to maintain required power output. Its key hallmark is that it is <strong>completely reversible by rest</strong>, distinguishing it from mechanical muscle damage or chronic weakness."
+    },
+    {
+      "id": "5.3-02",
+      "tag": "Peripheral vs Central Fatigue",
+      "reference": "Section 5.3",
+      "front": "What is the primary physiological distinction between <strong>peripheral fatigue</strong> and <strong>central fatigue</strong>?",
+      "back": "<ul><li><strong>Peripheral Fatigue:</strong> Occurs within the skeletal muscle itself or at the neuromuscular junction, caused by energy substrate depletion (PCr, glycogen), metabolic by-product accumulation (H+, Pi, heat), or failure of the contractile/E-C coupling machinery.</li><li><strong>Central Fatigue:</strong> Originates within the central nervous system (brain and spinal cord), characterized by reduced motor cortex output and diminished neural recruitment of active motor units.</li></ul>"
+    },
+    {
+      "id": "5.3-03",
+      "tag": "Phosphocreatine Depletion",
+      "reference": "Section 5.3",
+      "front": "How does <strong>phosphocreatine (PCr) depletion</strong> cause fatigue during repeated maximal contractions?",
+      "back": "During all-out maximal efforts, PCr rapidly re-phosphorylates ADP to maintain cellular ATP. Muscle biopsy studies show fatigue directly coincides with <strong>PCr exhaustion</strong>. Once PCr is depleted, the muscle's capacity to rapidly replace spent ATP is severely hindered, leading to a subsequent drop in intracellular ATP concentration and rapid force decline."
+    },
+    {
+      "id": "5.3-04",
+      "tag": "Glycogen Depletion Kinetics",
+      "reference": "Section 5.3",
+      "front": "What does research reveal about the <em>rate</em> versus the <em>absolute concentration</em> of <strong>muscle glycogen depletion</strong> in relation to fatigue?",
+      "back": "Muscle glycogen is metabolized most rapidly during the <strong>first 75 minutes</strong> of sustained exercise, yet perceived exertion remains low early on. Severe fatigue manifests only when <strong>absolute glycogen concentrations are nearly depleted</strong>. Thus, the sensation of fatigue coincides with depleted glycogen stores, not the rate of depletion."
+    },
+    {
+      "id": "5.3-05",
+      "tag": "Fiber-Type & Muscle Group Specificity",
+      "reference": "Section 5.3",
+      "front": "How does <strong>glycogen depletion</strong> vary across muscle fiber types and lower extremity muscle groups during distance running?",
+      "back": "<ul><li><strong>Fiber Types:</strong> During submaximal endurance running, <strong>Type I (slow-twitch) fibers</strong> are recruited first and undergo near-total glycogen depletion, while Type II fibers retain glycogen until exercise intensity increases.</li><li><strong>Muscle Groups:</strong> Whether running uphill, downhill, or on a level treadmill, the <strong>gastrocnemius (ankle extensor)</strong> depletes significantly more glycogen than the vastus lateralis or soleus, isolating running fatigue to the calf musculature.</li></ul>"
+    },
+    {
+      "id": "5.3-06",
+      "tag": "Inorganic Phosphate (Pi)",
+      "reference": "Section 5.3",
+      "front": "Why is <strong>inorganic phosphate (Pi)</strong> accumulation considered perhaps the largest contributor to fatigue in intense short-term exercise?",
+      "back": "Rapid breakdown of ATP and PCr releases large amounts of Pi, which:<ul><li>Directly impairs actomyosin cross-bridge force production.</li><li>Enters the sarcoplasmic reticulum and precipitates with Ca<sup>2+</sup> to form <strong>calcium phosphate (CaPi)</strong>, drastically reducing releasable free Ca<sup>2+</sup>.</li><li>Exerts negative feedback inhibition on further ATP breakdown.</li></ul>"
+    },
+    {
+      "id": "5.3-07",
+      "tag": "Muscle Acidosis & Hydrogen Ions",
+      "reference": "Section 5.3",
+      "front": "Why is the common belief that 'lactic acid causes fatigue' incorrect, and what are the actual effects of <strong>hydrogen ions (H+)</strong>?",
+      "back": "Lactic acid dissociates into a <strong>lactate anion</strong> (a beneficial fuel oxidized by mitochondria) and a <strong>hydrogen ion (H+)</strong>. Accumulation of H+ causes muscle acidosis, dropping intracellular pH from 7.1 to 6.4:<ul><li><strong>Enzyme Inhibition:</strong> pH &lt; 6.9 inhibits <strong>phosphofructokinase (PFK)</strong>, slowing glycolysis; at pH 6.4, glycogen breakdown stops completely.</li><li><strong>Contractile Blunting:</strong> H+ desensitizes myofilaments to Ca<sup>2+</sup>, reducing force and contraction velocity. Recovery requires 30 to 35 minutes.</li></ul>"
+    },
+    {
+      "id": "5.3-08",
+      "tag": "Neuromuscular Junction Fatigue",
+      "reference": "Section 5.3",
+      "front": "What failure mechanisms at the <strong>neuromuscular junction (NMJ)</strong> can prevent muscle activation during repetitive high-frequency stimulation?",
+      "back": "NMJ transmission failure can result from:<ul><li>Reduced synthesis or vesicular release of <strong>acetylcholine (ACh)</strong>.</li><li><strong>Hyperactive cholinesterase</strong> (hydrolyzing ACh too fast) or <strong>hypoactive cholinesterase</strong> (excess ACh causing continuous depolarization).</li><li>Elevated electrical threshold of the sarcolemmal motor endplate.</li><li>Massive <strong>potassium (K+) efflux</strong> into T-tubules, depolarizing the sarcolemma and inactivating voltage-gated Na+ channels.</li></ul>"
+    },
+    {
+      "id": "5.3-09",
+      "tag": "Central Governor Theory",
+      "reference": "Section 5.3",
+      "front": "What is the <strong>Central Governor Theory</strong> of fatigue originally proposed by A.V. Hill in 1924?",
+      "back": "The Central Governor Theory proposes that subconscious neural processes within the <strong>brain regulate motor unit recruitment</strong> and power output as a protective homeostatic mechanism, deliberately limiting muscle activation to prevent catastrophic tissue damage (e.g., hyperthermia or myocardial ischemia)."
+    },
+    {
+      "id": "5.3-10",
+      "tag": "Swiss (2012) Knee Extensor Study",
+      "reference": "Section 5.3",
+      "front": "What did the <strong>2012 Swiss study</strong> prove regarding central versus peripheral fatigue during knee extensor contractions?",
+      "back": "Subjects sustained 20% MVC until voluntary exhaustion, at which point <strong>external electrical stimulation immediately restored and maintained 20% MVC force for 1 minute</strong>. This proved that peripheral contractile machinery was functional and that initial submaximal fatigue was <strong>central</strong>. However, subsequent maximal MVC showed high neural drive (EMG) but depressed maximal force, proving that peak force loss reflects <strong>peripheral excitation-contraction failure</strong>."
+    }
+  ]
+}

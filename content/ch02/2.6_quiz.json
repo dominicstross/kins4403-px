@@ -1,0 +1,489 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Who first described the crossover concept to explain the relative balance between carbohydrate and fat metabolism during sustained exercise?",
+        "opts": [
+          "A.V. Hill and Otto Meyerhof",
+          "George A. Brooks and Jacques Mercier",
+          "D.B. Dill and Rodolfo Margaria",
+          "Bengt Saltin and Per-Olof Åstrand"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.6 states explicitly that the crossover concept was first described by Brooks and Mercier (1994) to describe the relative balance between carbohydrate (CHO) and fat metabolism during sustained exercise."
+      },
+      {
+        "id": 2,
+        "q": "At rest and during exercise at low to moderate intensities (below 60% of maximal oxygen uptake), which substrate serves as the primary fuel for ATP resynthesis?",
+        "opts": [
+          "Circulating blood glucose",
+          "Intramuscular glycogen",
+          "Lipids (fats)",
+          "Branched-chain amino acids"
+        ],
+        "correct": 2,
+        "rationale": "According to Section 2.6, at rest and during exercise at low to moderate intensities (below 60% of maximal oxygen uptake, VO2max), lipids serve as the main substrate for generating ATP."
+      },
+      {
+        "id": 3,
+        "q": "During high-intensity exercise performed above 75% of maximal oxygen uptake, what metabolic shift occurs in skeletal muscle?",
+        "opts": [
+          "A shift to lipids as the primary fuel source",
+          "A shift to carbohydrate as the predominant substrate for generating ATP",
+          "An equal reliance on amino acids and free fatty acids",
+          "A complete cessation of cellular ATP production"
+        ],
+        "correct": 1,
+        "rationale": "Section 2.6 notes that during high-intensity exercise (above 75% of maximal oxygen uptake), skeletal muscle shifts to carbohydrate (CHO) as the predominant substrate for generating ATP."
+      },
+      {
+        "id": 4,
+        "q": "Which two primary physiological mechanisms promote the metabolic transition to carbohydrate at high exercise intensities?",
+        "opts": [
+          "Decreased cardiac output and reduced arterial oxygen saturation",
+          "Increases in muscle glycogenolysis and recruitment of more Type II muscle fibers",
+          "Down-regulation of phosphofructokinase and increased adipose lipolysis",
+          "Elevated ketone body oxidation and selective recruitment of Type I fibers"
+        ],
+        "correct": 1,
+        "rationale": "The source explicitly states that during high-intensity exercise, 'increases in muscle glycogenolysis and the recruitment of more type II muscle fibers promote a shift to CHO as the predominant substrate for generating ATP.'"
+      },
+      {
+        "id": 5,
+        "q": "How is the 'crossover point' formally defined in exercise physiology (Figure 2.15)?",
+        "opts": [
+          "The workload where blood lactate reaches 4.0 mmol/L",
+          "The exercise intensity where fat and carbohydrate utilization intersect as energy from fat decreases and energy from carbohydrate increases",
+          "The heart rate where stroke volume reaches its absolute physiological plateau",
+          "The exact running velocity where intramuscular ATP concentration drops to zero"
+        ],
+        "correct": 1,
+        "rationale": "Section 2.6 defines the crossover point as the exercise intensity where fat and carbohydrate utilization intersect (Figure 2.15) as the energy from fat decreases and the energy from carbohydrate increases."
+      },
+      {
+        "id": 6,
+        "q": "What bioenergetic changes occur as an athlete increases power output beyond the crossover point?",
+        "opts": [
+          "Fat oxidation increases while carbohydrate oxidation plateaus",
+          "Both fat and carbohydrate oxidation decrease equally",
+          "Further increases in power are met with further increments in carbohydrate utilization and decrements in fat oxidation",
+          "Muscles rely exclusively on amino acid transamination"
+        ],
+        "correct": 2,
+        "rationale": "Section 2.6 explains that beyond the crossover point, further increases in power are met with further increments in CHO utilization and decrements in fat oxidation."
+      },
+      {
+        "id": 7,
+        "q": "Why does the recruitment of fast-twitch Type II muscle fibers promote carbohydrate oxidation over fat oxidation?",
+        "opts": [
+          "Type II fibers lack cell membranes and cannot store triglycerides",
+          "Type II fibers are enzymatically enriched for glycolysis and glycogenolysis while possessing fewer mitochondria and oxidative enzymes than Type I fibers",
+          "Type II fibers cannot receive blood flow or oxygen from systemic capillaries",
+          "Type II fibers utilize only extracellular lactate and cannot metabolize glucose"
+        ],
+        "correct": 1,
+        "rationale": "Type II fibers are structured for rapid glycolytic ATP production. They have high concentrations of glycogen phosphorylase, PFK, and LDH, but have lower mitochondrial volume and fewer beta-oxidation enzymes compared to Type I fibers, favoring carbohydrate oxidation."
+      },
+      {
+        "id": 8,
+        "q": "At the exact crossover point on Figure 2.15, what percentage of metabolic energy is supplied by fat and carbohydrate respectively?",
+        "opts": [
+          "70% Fat / 30% Carbohydrate",
+          "50% Fat / 50% Carbohydrate",
+          "20% Fat / 80% Carbohydrate",
+          "100% Fat / 0% Carbohydrate"
+        ],
+        "correct": 1,
+        "rationale": "At the intersection point (the crossover point) between the descending fat curve and the ascending carbohydrate curve, the energy contribution is split equally: exactly 50% fat and 50% carbohydrate."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements regarding substrate utilization across exercise intensities are TRUE? (Select all that apply.)",
+        "opts": [
+          "At rest and low-intensity exercise (<60% VO2max), lipids serve as the main substrate for generating ATP.",
+          "During high-intensity exercise (>75% VO2max), carbohydrate becomes the predominant ATP substrate.",
+          "Beyond the crossover point, fat oxidation accelerates rapidly to match rising power demands.",
+          "Muscle glycogenolysis and Type II fiber recruitment drive the shift toward carbohydrate."
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Options 1, 2, and 4 are directly grounded in Section 2.6. Option 3 is incorrect because beyond the crossover point, fat oxidation undergoes continuous decrements, not acceleration."
+      },
+      {
+        "id": 2,
+        "q": "Which factors contribute mechanistically to the rapid acceleration of muscle glycogenolysis during high-intensity exercise? (Select all that apply.)",
+        "opts": [
+          "Increased sympathoadrenal activation and circulating epinephrine release",
+          "Rapid cytosolic calcium (Ca2+) surges activating phosphorylase kinase",
+          "Complete deactivation of myosin ATPase during cross-bridge cycling",
+          "Allosteric stimulation of glycogen phosphorylase"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "High-intensity exercise activates the sympathetic nervous system, surging epinephrine and releasing Ca2+ during cross-bridge cycling, which allosterically and enzymatically stimulates glycogen phosphorylase. Actomyosin ATPase remains highly active."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following characteristics accurately describe Type II muscle fibers in the context of the crossover concept? (Select all that apply.)",
+        "opts": [
+          "They are recruited progressively as contraction force and power output escalate.",
+          "They possess high glycolytic and glycogenolytic enzyme activity.",
+          "They have higher mitochondrial density and more beta-oxidation enzymes than Type I fibers.",
+          "Their recruitment promotes a decisive metabolic shift toward carbohydrate oxidation."
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Type II fibers are recruited at higher workloads (size principle), possess high glycolytic enzymes (PFK, phosphorylase), and promote carbohydrate oxidation. They have lower mitochondrial density and fewer beta-oxidation enzymes than Type I fibers."
+      },
+      {
+        "id": 4,
+        "q": "Which features characterize the crossover point on a substrate oxidation graph (Figure 2.15)? (Select all that apply.)",
+        "opts": [
+          "It represents the intersection where fat and carbohydrate utilization curves cross.",
+          "At this point, fat and carbohydrate contribute equally (50% each) to ATP generation.",
+          "To the right of this point, carbohydrate oxidation increases while fat oxidation decreases.",
+          "To the left of this point, carbohydrate provides more than 80% of total energy."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Options 1, 2, and 3 correctly describe the crossover point. Option 4 is incorrect because to the left of the crossover point (lower intensities), lipids serve as the predominant fuel (>50% to 70%+)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "At rest and during low-intensity exercise below 60% of VO2max, carbohydrate serves as the main substrate for generating cellular ATP.",
+        "ans": false,
+        "feedback": "False. Section 2.6 explicitly states that at rest and during exercise below 60% of VO2max, lipids (fats) serve as the main substrate for generating ATP."
+      },
+      {
+        "id": 2,
+        "q": "During high-intensity exercise above 75% of maximal oxygen uptake, increases in muscle glycogenolysis promote a shift to carbohydrate as the predominant substrate.",
+        "ans": true,
+        "feedback": "True. Section 2.6 states that during high-intensity exercise (>75% VO2max), increases in muscle glycogenolysis and Type II fiber recruitment promote a shift to CHO as the predominant substrate."
+      },
+      {
+        "id": 3,
+        "q": "The crossover point is the intensity where fat and carbohydrate utilization intersect as energy from fat decreases and energy from carbohydrate increases.",
+        "ans": true,
+        "feedback": "True. This is the verbatim physiological definition of the crossover point presented in Section 2.6 and illustrated in Figure 2.15."
+      },
+      {
+        "id": 4,
+        "q": "Beyond the crossover point, further increases in exercise workload lead to further increases in fat oxidation.",
+        "ans": false,
+        "feedback": "False. Beyond the crossover point, further increases in power are met with increments in carbohydrate utilization and decrements in fat oxidation."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The crossover concept was first articulated by Brooks and Mercier to describe the relative balance between **carbohydrate** and fat metabolism during sustained exercise.",
+        "targets": [
+          "carbohydrate"
+        ],
+        "optionsBank": [
+          "carbohydrate",
+          "protein",
+          "phosphocreatine",
+          "lactate"
+        ],
+        "hint": "The macronutrient whose utilization increases as exercise intensity rises."
+      },
+      {
+        "id": 2,
+        "statement": "During high-intensity exercise above 75% of VO2max, the recruitment of more **Type II** muscle fibers promotes a shift to carbohydrate for ATP resynthesis.",
+        "targets": [
+          "Type II"
+        ],
+        "optionsBank": [
+          "Type II",
+          "Type I",
+          "cardiac",
+          "smooth muscle"
+        ],
+        "hint": "The fast-twitch muscle fiber type characterized by high glycolytic enzyme capacity."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A fitness trainer tells a client that walking at 4.0 km/h burns almost pure carbohydrate because any physical movement immediately exhausts fat oxidation. Using the physiological principles of Section 2.6, explain why this statement is incorrect, specifying which substrate dominates at low-to-moderate intensities and why.",
+        "model": "The trainer's statement contradicts the crossover concept. Section 2.6 states that at rest and during low-to-moderate intensity exercise (below 60% of maximal oxygen uptake), lipids (fats) serve as the main substrate for generating ATP. Walking at 4.0 km/h is a low-intensity activity well below 60% VO2max. At this low power output, ATP demand is modest and matched by slow-twitch Type I muscle fibers. These fibers possess high mitochondrial volume and dense capillary networks that readily support mitochondrial beta-oxidation and the Krebs cycle, allowing fat to supply the majority (60% to 70% or more) of total energy.",
+        "criteria": [
+          "Identifies that walking (<60% VO2max) relies predominantly on lipids (fats), directly refuting the trainer's claim.",
+          "Cites the crossover concept threshold (below 60% VO2max) where fat serves as the primary ATP substrate.",
+          "Explains that modest ATP demand is met by Type I oxidative fibers utilizing mitochondrial beta-oxidation."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An athlete transitions from an easy warm-up jog (50% VO2max) into a series of 800 m repeats at 85% VO2max. Describe the bioenergetic shift that occurs across this intensity transition, and explain the two physiological mechanisms that drive this shift according to Section 2.6.",
+        "model": "As the athlete transitions from 50% to 85% VO2max, they cross their crossover point, causing a decisive metabolic shift from fat predominance to carbohydrate predominance for ATP generation. Beyond the crossover point, carbohydrate utilization increases while fat oxidation decreases. This shift is driven by two specific physiological mechanisms: (1) Increased muscle glycogenolysis: vigorous contractions trigger sympathetic epinephrine release and calcium surges that strongly stimulate glycogen phosphorylase, rapidly accelerating intramuscular glycogen breakdown. (2) Recruitment of Type II muscle fibers: higher force and speed demands recruit fast-twitch Type II motor units, which possess high concentrations of glycolytic enzymes (PFK, phosphorylase) and lower mitochondrial density, relying almost exclusively on carbohydrate for rapid ATP resynthesis.",
+        "criteria": [
+          "Describes the shift across the crossover point from fat predominance to carbohydrate predominance.",
+          "Identifies increased muscle glycogenolysis driven by sympathetic epinephrine/calcium stimulation as the first mechanism.",
+          "Identifies the progressive recruitment of fast-twitch Type II muscle fibers (high glycolytic capacity) as the second mechanism."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 2.6, what are the two primary factors that affect the location of the crossover point?",
+        "opts": [
+          "Ambient temperature and atmospheric barometric pressure",
+          "Exercise intensity and endurance training status",
+          "Blood type and resting hematocrit level",
+          "Athlete age and height"
+        ],
+        "correct": 1,
+        "rationale": "Section 2.6 explicitly states that 'The crossover point is affected by both the exercise intensity and endurance training status.'"
+      },
+      {
+        "id": 2,
+        "q": "Which of the following muscular biochemical adaptations results from chronic endurance training to support enhanced oxidation of free fatty acids (FFAs)?",
+        "opts": [
+          "A decrease in the total number of mitochondria to prioritize cytosolic glycolysis",
+          "An increase in the number of mitochondria and elevated oxidative enzyme activity",
+          "A complete suppression of the electron transport chain",
+          "A conversion of all Type I fibers into non-oxidative Type IIx fibers"
+        ],
+        "correct": 1,
+        "rationale": "Section 2.6 explains that endurance training results in biochemical adaptations within muscle fibers that promote and support oxidation of FFAs, including an increase in the number of mitochondria, increased oxidative enzymes, and changes in beta-oxidation and the electron transport chain."
+      },
+      {
+        "id": 3,
+        "q": "What is the primary physiological benefit of training-induced adaptations that enhance fat oxidation?",
+        "opts": [
+          "It eliminates the need for cardiac blood pumping during exercise",
+          "It allows the body to spare muscle glycogen, since carbohydrate stores within the body are limited",
+          "It permanently deactivates cellular glycolysis and lactic acid production",
+          "It converts dietary nitrogen into oxygen molecules in the lungs"
+        ],
+        "correct": 1,
+        "rationale": "The source notes: 'The result of training is to allow the body to spare muscle glycogen, since carbohydrate stores within the body are limited.'"
+      },
+      {
+        "id": 4,
+        "q": "How do endurance training adaptations alter the graphical position of the crossover point (Figure 2.15)?",
+        "opts": [
+          "They shift the crossover point toward lower exercise intensities",
+          "They shift the crossover point toward higher exercise intensities",
+          "They eliminate the crossover point completely so only protein is oxidized",
+          "They lock the crossover point permanently at resting baseline"
+        ],
+        "correct": 1,
+        "rationale": "Section 2.6 explicitly states: 'These training-induced adaptations shift the crossover point toward higher exercise intensities.'"
+      },
+      {
+        "id": 5,
+        "q": "Which two extrinsic factors play secondary roles in determining the balance of substrate utilization during submaximal exercise?",
+        "opts": [
+          "Diet (energy supply and stores) and prior exercise",
+          "Shoe cushioning and clothing color",
+          "Lung volume and tidal breathing rate",
+          "Bone mineral density and skin pigmentation"
+        ],
+        "correct": 0,
+        "rationale": "Section 2.6 explicitly concludes: 'Diet (energy supply and stores) and prior exercise play secondary roles in determining the balance of substrates utilization during submaximal exercise.'"
+      },
+      {
+        "id": 6,
+        "q": "Why is glycogen sparing such a vital adaptation for competitive endurance athletes?",
+        "opts": [
+          "Carbohydrate stores are strictly limited (~2,000 to 2,500 kcal), and their depletion causes acute fatigue and performance failure",
+          "Glycogen is toxic to mitochondria and must never be catabolized",
+          "Fat cannot generate ATP under any physiological condition",
+          "Sparing glycogen causes the heart to stop beating during running"
+        ],
+        "correct": 0,
+        "rationale": "Carbohydrate stores (muscle and liver glycogen) are limited and can be fully depleted during prolonged strenuous exercise, causing exhaustion ('hitting the wall') and hypoglycemia. Sparing glycogen preserves this finite fuel for sustained and high-intensity efforts."
+      },
+      {
+        "id": 7,
+        "q": "If an endurance-trained runner and an untrained individual both run at 10 km/h, what metabolic difference will be observed?",
+        "opts": [
+          "The trained runner will oxidize more carbohydrate and deplete glycogen faster",
+          "The trained runner will oxidize a higher percentage of fat and spare muscle glycogen because their crossover point is shifted to higher intensities",
+          "Both runners will exhibit identical substrate oxidation rates regardless of training",
+          "The untrained runner will burn 100% fat while the trained runner burns 100% protein"
+        ],
+        "correct": 1,
+        "rationale": "Because endurance training shifts the crossover point to higher intensities, at any given absolute submaximal pace (like 10 km/h), the trained runner derives a greater fraction of energy from fat oxidation, sparing precious glycogen."
+      },
+      {
+        "id": 8,
+        "q": "How does prior exhaustive exercise without carbohydrate refeeding affect substrate utilization in a subsequent exercise bout?",
+        "opts": [
+          "It forces the body to rely more heavily on fat oxidation due to depleted glycogen stores",
+          "It permanently prevents the oxidation of free fatty acids",
+          "It multiplies resting muscle glycogen reserves by 5-fold",
+          "It halts mitochondrial cellular respiration completely"
+        ],
+        "correct": 0,
+        "rationale": "Prior exhaustive exercise depletes muscle and liver glycogen stores. Lacking adequate carbohydrate availability, working muscles are forced to rely more heavily on fat oxidation during subsequent exercise out of metabolic necessity."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following muscular adaptations induced by chronic endurance training support enhanced fat oxidation? (Select all that apply.)",
+        "opts": [
+          "An increase in the total number and size of mitochondria",
+          "Increased activity of mitochondrial oxidative enzymes",
+          "Changes in beta-oxidation enzymes and electron transport chain capacity",
+          "Destruction of capillary beds surrounding Type I muscle fibers"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 2.6 details that endurance training results in an increase in the number of mitochondria, increased oxidative enzymes, and changes in beta-oxidation and the electron transport chain. Capillary density increases, not decreases."
+      },
+      {
+        "id": 2,
+        "q": "Which statements correctly describe the crossover point shift in an endurance-trained athlete compared to an untrained person? (Select all that apply.)",
+        "opts": [
+          "The crossover point shifts toward higher exercise intensities (to the right on Figure 2.15).",
+          "The athlete can sustain higher running speeds or cycling power before carbohydrate becomes predominant.",
+          "The athlete derives a greater percentage of ATP from fat at moderate exercise intensities.",
+          "The crossover point shifts to lower exercise intensities, forcing earlier glycogen depletion."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Options 1, 2, and 3 are direct manifestations of the rightward crossover shift. Option 4 is incorrect because shifting to lower intensities would represent detraining or impairment."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following statements regarding whole-body fuel reserves and glycogen sparing are TRUE? (Select all that apply.)",
+        "opts": [
+          "Carbohydrate stores within the human body are strictly limited.",
+          "Body stores of potential energy in fat are substantially larger than carbohydrate reserves.",
+          "Glycogen sparing allows athletes to preserve limited carbohydrate reserves for late-race surges.",
+          "Fat oxidation supplies energy at a faster rate than glycogenolysis during all-out sprinting."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Options 1, 2, and 3 accurately describe the bioenergetic rationale for glycogen sparing. Option 4 is false because fat oxidation releases energy too slowly to meet the high ATP demand of sprinting."
+      },
+      {
+        "id": 4,
+        "q": "Which secondary factors modulate the balance of substrate utilization during submaximal exercise according to Section 2.6? (Select all that apply.)",
+        "opts": [
+          "Dietary energy supply and carbohydrate stores",
+          "Prior exercise history (pre-existing glycogen depletion)",
+          "Atmospheric nitrogen concentration",
+          "Endurance training status"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Section 2.6 explicitly names diet (energy supply and stores) and prior exercise as secondary roles. Endurance training status (along with exercise intensity) is a primary factor, not secondary."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The crossover point is affected only by exercise intensity and is completely unaffected by endurance training status.",
+        "ans": false,
+        "feedback": "False. Section 2.6 explicitly states: 'The crossover point is affected by both the exercise intensity and endurance training status.'"
+      },
+      {
+        "id": 2,
+        "q": "Endurance training results in biochemical adaptations within muscle fibers that promote the oxidation of free fatty acids, including an increase in the number of mitochondria.",
+        "ans": true,
+        "feedback": "True. Section 2.6 identifies mitochondrial biogenesis, increased oxidative enzymes, and enhancements in beta-oxidation and the electron transport chain as core training adaptations."
+      },
+      {
+        "id": 3,
+        "q": "The primary functional result of endurance training adaptations is to allow the body to spare muscle glycogen, because carbohydrate reserves are limited.",
+        "ans": true,
+        "feedback": "True. Section 2.6 confirms that training allows the body to spare muscle glycogen because carbohydrate stores are limited."
+      },
+      {
+        "id": 4,
+        "q": "Training-induced muscular adaptations shift the crossover point toward lower exercise intensities.",
+        "ans": false,
+        "feedback": "False. Section 2.6 explicitly states that these training-induced adaptations shift the crossover point toward higher exercise intensities."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The cellular adaptations induced by endurance training allow the working body to execute **glycogen sparing**, preserving finite carbohydrate reserves.",
+        "targets": [
+          "glycogen sparing"
+        ],
+        "optionsBank": [
+          "glycogen sparing",
+          "lactic acidosis",
+          "protein deamination",
+          "lipogenesis"
+        ],
+        "hint": "The physiological preservation of stored carbohydrates through increased fat oxidation."
+      },
+      {
+        "id": 2,
+        "statement": "Beyond exercise intensity and training status, nutritional diet and prior exercise play **secondary** roles in determining substrate balance during submaximal exercise.",
+        "targets": [
+          "secondary"
+        ],
+        "optionsBank": [
+          "secondary",
+          "primary",
+          "negligible",
+          "exclusive"
+        ],
+        "hint": "The term used in Section 2.6 to denote modulatory factors that act secondary to intensity and training."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A distance runner completes a 16-week marathon training program. Post-training metabolic testing reveals that their crossover point has shifted from 55% VO2max to 75% VO2max. Explain the biochemical adaptations within their muscle fibers that caused this rightward shift, and describe the competitive advantage this provides during a 42.2 km marathon.",
+        "model": "The rightward shift of the crossover point from 55% to 75% VO2max is driven by chronic biochemical adaptations in skeletal muscle fibers: (1) an increase in the number and density of mitochondria (mitochondrial biogenesis); (2) increased activity of key oxidative enzymes in the Krebs cycle; and (3) enhancements in beta-oxidation enzymes and electron transport chain complexes that promote free fatty acid (FFA) oxidation. In a 42.2 km marathon, this provides a decisive competitive advantage through glycogen sparing. Because human body carbohydrate stores are strictly limited (~2,000 kcal), an untrained runner burning mostly carbohydrate will exhaust their glycogen within 20 to 30 km, experiencing severe fatigue ('hitting the wall'). The trained runner, by oxidizing predominantly fat at marathon race pace, spares their muscle glycogen, delaying exhaustion and leaving carbohydrate available for late-race surges and the finishing sprint.",
+        "criteria": [
+          "Identifies the core biochemical adaptations: increased mitochondria, oxidative enzymes, beta-oxidation, and electron transport chain capacity.",
+          "Defines the resulting mechanism as glycogen sparing due to enhanced FFA oxidation.",
+          "Explains the marathon competitive advantage: delaying glycogen depletion ('hitting the wall') and preserving carbohydrates for the race finish."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Two collegiate cross-country runners are discussing pre-race nutrition. One runner argues that training status is the only factor determining what fuel their muscles burn, and that diet and previous workouts have zero effect. Using the principles in Section 2.6, evaluate this runner's claim, clarifying the relationship between primary determinants and secondary modulators.",
+        "model": "The runner's claim is partially incorrect. While exercise intensity and endurance training status are the two primary determinants of the crossover point, Section 2.6 explicitly emphasizes that diet (energy supply and stores) and prior exercise play important secondary roles in determining substrate utilization during submaximal exertion. Consuming a high-carbohydrate diet maximizes resting muscle and liver glycogen stores, supporting robust carbohydrate oxidation. Conversely, consuming a high-fat diet or experiencing pre-existing glycogen depletion from prior strenuous exercise (without adequate refeeding) forces the muscle to rely more heavily on fat oxidation out of necessity. Therefore, while training status sets the foundational capacity for fat oxidation, diet and prior exercise dynamically modulate actual substrate selection.",
+        "criteria": [
+          "Distinguishes primary determinants (exercise intensity and endurance training status) from secondary roles.",
+          "Identifies diet (energy supply and stores) and prior exercise history as explicit secondary modulators.",
+          "Explains how carbohydrate availability or depletion from prior workouts alters actual substrate reliance."
+        ]
+      }
+    ]
+  }
+}

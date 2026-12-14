@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "course": "PX - KINS 4403 Physiology of Exercise",
+    "chapter": "2",
+    "section": "2.4",
+    "title": "2.4 The Basic Energy Systems Flashcards",
+    "cardCount": 10
+  },
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "What are the three metabolic pathways cells utilize to resynthesize ATP, and how do they differ by subcellular location, oxygen dependency, and power capacity?",
+      "back": "Cells generate ATP through three primary systems:<ul><li><strong>ATP-PCr System:</strong> Operates in the <em>cytosol</em> without oxygen (anaerobic); provides immediate power lasting <strong>3 to 15 seconds</strong>.</li><li><strong>Glycolytic System (Glycolysis):</strong> Operates in the <em>cytosol</em> without oxygen (anaerobic); breaks down glucose/glycogen to support high-intensity efforts lasting <strong>15 seconds to ~2 minutes</strong>.</li><li><strong>Oxidative System (Cellular Respiration):</strong> Operates inside the <em>mitochondria</em> with oxygen (aerobic); slower to activate but possesses vast, sustained capacity for endurance.</li></ul>"
+    },
+    {
+      "id": 2,
+      "front": "How does the ATP-PCr system resynthesize ATP, and what allosteric signals regulate its rate-limiting enzyme?",
+      "back": "The ATP-PCr system regenerates ATP via <strong>substrate-level phosphorylation</strong> in the cytosol:<ul><li>The enzyme <strong>creatine kinase (CK)</strong> cleaves phosphocreatine (PCr), transferring its phosphate group directly to ADP: <em>PCr + ADP + H<sup>+</sup> &rarr; ATP + Creatine</em>.</li><li><strong>Allosteric Regulation:</strong> Creatine kinase is strongly <strong>stimulated by elevated concentrations of ADP and inorganic phosphate (P<sub>i</sub>)</strong> when ATP is cleaved at exercise onset, and is <strong>inhibited by elevated ATP</strong> concentrations.</li></ul>"
+    },
+    {
+      "id": 3,
+      "front": "What are the depletion kinetics of ATP and phosphocreatine (PCr) during an all-out 100 m sprint?",
+      "back": "During an all-out sprint:<ul><li><strong>Opening Seconds:</strong> Intracellular <strong>ATP is maintained at a nearly constant level</strong> because PCr is broken down immediately to buffer the deficit.</li><li><strong>PCr Depletion:</strong> Intramuscular PCr stores decline steadily and precipitously.</li><li><strong>Exhaustion:</strong> When PCr reserves are exhausted (~3 to 15 seconds), ATP concentrations can no longer be maintained and drop significantly, forcing reliance on glycolytic and oxidative pathways.</li></ul>"
+    },
+    {
+      "id": 4,
+      "front": "Why does the anaerobic breakdown of muscle glycogen yield more net ATP than circulating blood glucose?",
+      "back": "The difference in net ATP yield resides in the initial activation reaction:<ul><li><strong>Blood Glucose:</strong> Must be phosphorylated by hexokinase to glucose-6-phosphate, requiring the <strong>investment of 1 ATP</strong>. Subsequent steps yield 4 ATP, resulting in a <strong>net gain of 2 ATP</strong>.</li><li><strong>Muscle Glycogen:</strong> Cleaved via glycogenolysis by glycogen phosphorylase into glucose-1-phosphate and isomerized to glucose-6-phosphate <strong>without ATP expenditure</strong>, resulting in a <strong>net gain of 3 ATP</strong>.</li></ul>"
+    },
+    {
+      "id": 5,
+      "front": "What dictates the metabolic fate of pyruvic acid, and how does anaerobic lactic acid accumulation cause muscle fatigue?",
+      "back": "The <strong>presence or absence of cellular oxygen</strong> determines the fate of pyruvic acid:<ul><li><strong>Aerobic:</strong> Translocated into mitochondria and converted to acetyl CoA.</li><li><strong>Anaerobic / High Flux:</strong> Converted to <strong>lactic acid (C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>)</strong>, which dissociates into <strong>lactate and free H<sup>+</sup></strong>.</li><li><strong>Fatigue Mechanisms:</strong> Sarcoplasmic lactic acid surges from ~1 to &gt;25 mmol/kg, dropping muscle pH from <strong>7.1 to 6.4 (acidosis)</strong>. This acidosis directly <em>inhibits phosphofructokinase (PFK)</em> to halt glycogen breakdown and <em>displaces Ca<sup>2+</sup> from troponin C</em>, impairing cross-bridge force.</li></ul>"
+    },
+    {
+      "id": 6,
+      "front": "Which enzyme functions as the master rate-limiting pacemaker of glycolysis, and what allosteric molecules control its activity?",
+      "back": "The rate-limiting enzyme is <strong>phosphofructokinase (PFK)</strong>, which catalyzes the irreversible conversion of fructose-6-phosphate to fructose-1,6-bisphosphate:<ul><li><strong>Allosteric Stimulators:</strong> Elevated <strong>ADP, AMP, and inorganic phosphate (P<sub>i</sub>)</strong> enhance PFK activity, accelerating glycolysis when energy demand surges.</li><li><strong>Allosteric Inhibitors:</strong> Elevated <strong>ATP</strong>, mitochondrial <strong>citrate</strong>, and accumulated <strong>hydrogen ions (H<sup>+</sup>)</strong> inhibit PFK, preventing unnecessary substrate catabolism.</li></ul>"
+    },
+    {
+      "id": 7,
+      "front": "What are the operational stages of the mitochondrial Krebs cycle, and how does isocitrate dehydrogenase couple mechanical work to metabolism?",
+      "back": "In the mitochondrial matrix:<ul><li>Two molecules of <strong>acetyl CoA</strong> (per glucose) combine with oxaloacetate to form citrate, driving two complete turns of the Krebs cycle to produce <strong>2 ATP (via GTP), 6 NADH, 2 FADH<sub>2</sub>, and 4 CO<sub>2</sub></strong>.</li><li>The rate-limiting enzyme is <strong>isocitrate dehydrogenase</strong>, inhibited by ATP and stimulated by ADP and P<sub>i</sub>.</li><li><strong>Calcium Coupling:</strong> Cytosolic <strong>calcium (Ca<sup>2+</sup>)</strong> released from the sarcoplasmic reticulum during muscle excitation directly stimulates isocitrate dehydrogenase, pre-activating mitochondrial ATP synthesis in direct proportion to cross-bridge cycling.</li></ul>"
+    },
+    {
+      "id": 8,
+      "front": "How does the electron transport chain synthesize ATP, and what are modern in vivo carbohydrate ATP yields?",
+      "back": "In the inner mitochondrial membrane:<ul><li>Electrons from NADH and FADH<sub>2</sub> pass along <strong>cytochromes</strong> to <strong>molecular oxygen (O<sub>2</sub>)</strong>, the terminal acceptor, forming H<sub>2</sub>O.</li><li>Protons (H<sup>+</sup>) pumped into the intermembrane space return through <strong>ATP synthase</strong> to phosphorylate ADP.</li><li><strong>Modern In Vivo Ratios:</strong> Accounting for membrane transport costs, <strong>2.5 ATP per NADH</strong> and <strong>1.5 ATP per FADH<sub>2</sub></strong> are produced.</li><li><strong>Net Total Yield:</strong> Exactly <strong>32 ATP per blood glucose</strong> and <strong>33 ATP per muscle glycogen</strong>.</li></ul>"
+    },
+    {
+      "id": 9,
+      "front": "How are stored triglycerides metabolized via beta-oxidation, and what is the net ATP yield of palmitic acid?",
+      "back": "Fat catabolism proceeds through three sequential stages:<ul><li><strong>Lipolysis:</strong> Lipases cleave triglycerides into 1 glycerol and 3 free fatty acids (FFAs).</li><li><strong>Beta-Oxidation (&beta;-Oxidation):</strong> Requires an initial activation investment of <strong>2 ATP</strong>. It cyclically chops 2-carbon acyl segments into <strong>acetyl CoA</strong>, yielding 1 NADH and 1 FADH<sub>2</sub> per cycle (with 0 direct ATP).</li><li><strong>Palmitic Acid Yield:</strong> Complete oxidation of 16-carbon palmitic acid generates 8 acetyl CoA, producing a net total of <strong>129 moles of ATP</strong>.</li></ul>"
+    },
+    {
+      "id": 10,
+      "front": "Why is carbohydrate more 'oxygen-efficient' than fat, and why is protein's in vivo caloric yield lower than its bomb calorimeter value?",
+      "back": "Energetic efficiency and protein metabolism:<ul><li><strong>Oxygen Efficiency:</strong> Carbohydrate oxidation yields <strong>5.05 kcal/L O<sub>2</sub></strong> (~6.3 ATP/O<sub>2</sub>) versus <strong>4.69 kcal/L O<sub>2</sub></strong> (~5.6 ATP/O<sub>2</sub>) for fat. Carbohydrate delivers <strong>~7.7% more energy per unit of oxygen</strong>, making it essential near VO<sub>2max</sub>.</li><li><strong>Protein Yield:</strong> When burned in a bomb calorimeter, protein yields 5.65 kcal/g. In the human body, deaminated nitrogen must be converted into <strong>urea</strong> for excretion, a process that expends cellular ATP, reducing its net in vivo yield to <strong>4.1 kcal/g</strong>.</li></ul>"
+    }
+  ]
+}

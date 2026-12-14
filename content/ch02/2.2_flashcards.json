@@ -1,0 +1,76 @@
+{
+  "chapterId": "2.2",
+  "title": "2.2 Controlling the Rate of Energy Production",
+  "cards": [
+    {
+      "id": "2.2-01",
+      "tag": "Energy Regulation Determinants",
+      "reference": "Section 2.2",
+      "front": "What two primary biological factors determine the <strong>rate of free-energy release</strong> from chemical compounds in cells?",
+      "back": "The rate of cellular free-energy release is determined by:<ul><li><strong>Substrate Availability:</strong> The abundance and concentration of the primary fuel.</li><li><strong>Enzyme Activity:</strong> The presence, catalytic velocity, and concentration of specialized metabolic enzymes.</li></ul>"
+    },
+    {
+      "id": "2.2-02",
+      "tag": "The Mass Action Effect",
+      "reference": "Section 2.2",
+      "front": "What is the <strong>mass action effect</strong>, and how does it influence cellular fuel utilization?",
+      "back": "The <strong>mass action effect</strong> is the biological principle where the abundance of a specific fuel source dictates metabolic pathway activity. Large amounts of a substrate (such as carbohydrate) cause cells to rely substantially more on that specific fuel than on alternative sources."
+    },
+    {
+      "id": "2.2-03",
+      "tag": "Enzyme Catalytic Role",
+      "reference": "Section 2.2",
+      "front": "What biological role do <strong>enzymes</strong> play in controlling cellular energy release?",
+      "back": "Enzymes are specialized protein molecules that control the rate of free-energy release by <strong>speeding up the catabolic breakdown</strong> of chemical compounds. They function as biological catalysts, accelerating reaction velocity without being consumed in the process."
+    },
+    {
+      "id": "2.2-04",
+      "tag": "Activation Energy Mechanics",
+      "reference": "Section 2.2",
+      "front": "How do enzymes accelerate chemical reactions, and what do they <strong>NOT</strong> do energetically?",
+      "back": "Enzymes speed up reactions strictly by <strong>lowering the activation energy</strong> required to initiate the reaction. Importantly:<ul><li>Enzymes <strong>do NOT cause</strong> chemical reactions to occur that are thermodynamically impossible.</li><li>Enzymes <strong>do NOT determine</strong> the total amount of usable energy (ATP or kilocalories) produced.</li></ul>"
+    },
+    {
+      "id": "2.2-05",
+      "tag": "Enzyme Nomenclature",
+      "reference": "Section 2.2",
+      "front": "What standardized biochemical suffix identifies most biological <strong>enzymes</strong>?",
+      "back": "Most biological enzymes end with the standardized biochemical suffix <strong>-ase</strong> (e.g., ATPase, kinase, isomerase, or dehydrogenase), typically attached to the substrate or reaction they catalyze."
+    },
+    {
+      "id": "2.2-06",
+      "tag": "ATPase Hydrolysis Function",
+      "reference": "Section 2.2",
+      "front": "What is the specific catalytic function of <strong>adenosine triphosphatase (ATPase)</strong> in muscle contraction?",
+      "back": "<strong>ATPase</strong> catalyzes the hydrolytic breakdown of ATP into ADP and inorganic phosphate (P<sub>i</sub>):<br>ATP + H<sub>2</sub>O &rarr; ADP + P<sub>i</sub> + Free Energy<br>The liberated free energy directly powers the mechanical actomyosin cross-bridge power stroke during muscle contraction."
+    },
+    {
+      "id": "2.2-07",
+      "tag": "Multi-Step Pathways & Modulators",
+      "reference": "Section 2.2",
+      "front": "Why are metabolic pathways organized into <strong>multiple steps</strong>, and how can enzyme activity be manipulated?",
+      "back": "Metabolic pathways involve multiple sequential steps where <strong>each individual step is catalyzed by a specific enzyme</strong>. Overall pathway throughput can be increased by:<ul><li>Increasing the total concentration of the enzyme.</li><li>Altering environmental conditions such as <strong>temperature</strong> (moderate warming accelerates kinetics) or <strong>pH</strong>.</li></ul>"
+    },
+    {
+      "id": "2.2-08",
+      "tag": "Enzyme Cofactors",
+      "reference": "Section 2.2",
+      "front": "What are <strong>cofactors</strong>, and how does their availability affect cellular metabolism?",
+      "back": "<strong>Cofactors</strong> are non-protein helper molecules (such as mineral ions or organic coenzymes) required by many enzymes to achieve functional catalytic activity. Consequently, cofactor availability directly governs enzyme function and metabolic reaction rates."
+    },
+    {
+      "id": "2.2-09",
+      "tag": "Rate-Limiting Enzymes",
+      "reference": "Section 2.2",
+      "front": "What is a <strong>rate-limiting enzyme</strong>, and where is it typically positioned in a metabolic pathway?",
+      "back": "A <strong>rate-limiting enzyme</strong> is the primary regulatory enzyme that controls the overall speed and throughput of a metabolic pathway. It is typically positioned at an <strong>early step in the pathway</strong> to act as an initial checkpoint and prevent unnecessary substrate breakdown."
+    },
+    {
+      "id": "2.2-10",
+      "tag": "Negative Feedback Regulation",
+      "reference": "Section 2.2",
+      "front": "How does <strong>negative feedback</strong> control rate-limiting enzymes during rest versus intense exercise?",
+      "back": "Negative feedback regulates rate-limiting enzymes via downstream cellular signals:<ul><li><strong>Inhibition at Rest:</strong> An abundance of the pathway's end product or <strong>ATP</strong> binds allosterically to slow enzyme activity and conserve fuel.</li><li><strong>Stimulation During Exercise:</strong> Elevated levels of <strong>ADP and inorganic phosphate (P<sub>i</sub>)</strong> from ATP breakdown signal energy depletion, stimulating the enzyme to accelerate ATP resynthesis.</li></ul>"
+    }
+  ]
+}

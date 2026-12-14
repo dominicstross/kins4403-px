@@ -1,0 +1,490 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How is the oxidative capacity of muscle formally defined and abbreviated in exercise physiology?",
+        "opts": [
+          "The volume of oxygen consumed during a maximal treadmill test; abbreviated as VO2max.",
+          "A measure of a muscle's maximal capacity to use oxygen; abbreviated as Q.O2.",
+          "The percentage of Type I muscle fibers within a locomotor muscle; abbreviated as MF-O2.",
+          "The total quantity of ATP produced per minute via anaerobic glycolysis; abbreviated as ATP-cap."
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.7 explicitly defines the oxidative capacity of muscle, abbreviated as Q.O2, as a measure of its maximal capacity to use oxygen."
+      },
+      {
+        "id": 2,
+        "q": "Where and how is the oxidative capacity of muscle (Q.O2) typically determined?",
+        "opts": [
+          "In an open-circuit spirometry laboratory during a 400-meter track sprint.",
+          "In the laboratory, where a small amount of muscle tissue can be tested to determine its capacity to consume oxygen when chemically stimulated to generate ATP.",
+          "Via a resting echocardiogram measuring left ventricular ejection fraction and stroke volume.",
+          "Through mathematical extrapolation of blood lactate accumulation during incremental cycle ergometry."
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.7 notes that this measurement is made in the laboratory, where a small amount of muscle tissue can be tested to determine its capacity to consume oxygen when chemically stimulated to generate ATP."
+      },
+      {
+        "id": 3,
+        "q": "Why do exercise physiologists measure selected representative enzymes rather than assaying every enzyme involved in muscle oxidation?",
+        "opts": [
+          "Only two enzymes exist in skeletal muscle mitochondria.",
+          "Measuring all the enzymes in muscles is impossible, so a few representative enzymes have been selected to reflect the aerobic capacity of the fibers.",
+          "Other oxidative enzymes are insoluble and cannot be detected by biochemical spectrophotometry.",
+          "Enzymes outside of the Krebs cycle do not influence ATP production or cellular oxygen consumption."
+        ],
+        "correct": 1,
+        "rationale": "The source explains that measuring all the enzymes in muscles is impossible, so a few representative enzymes have been selected to reflect the aerobic capacity of the fibers."
+      },
+      {
+        "id": 4,
+        "q": "Which two mitochondrial enzymes are most frequently measured to reflect the aerobic capacity of skeletal muscle fibers?",
+        "opts": [
+          "Phosphofructokinase and lactate dehydrogenase",
+          "Creatine kinase and adenylate kinase",
+          "Succinate dehydrogenase and citrate synthase",
+          "Glycogen phosphorylase and hexokinase"
+        ],
+        "correct": 2,
+        "rationale": "Textbook Section 2.7 states that the enzymes most frequently measured are succinate dehydrogenase and citrate synthase, mitochondrial enzymes involved in the Krebs cycle."
+      },
+      {
+        "id": 5,
+        "q": "What physiological relationship is illustrated in Figure 2.14 of the textbook?",
+        "opts": [
+          "The inverse relationship between phosphofructokinase activity and muscle glycogen content.",
+          "The close correlation between succinate dehydrogenase activity in the vastus lateralis muscle and that muscle's oxidative capacity.",
+          "The exponential decrease in citrate synthase activity as exercise intensity increases beyond the lactate threshold.",
+          "The direct correlation between cardiac output and fast-twitch Type IIx fiber recruitment."
+        ],
+        "correct": 1,
+        "rationale": "Figure 2.14 specifically illustrates the close correlation between succinate dehydrogenase (SDH) activity in the vastus lateralis muscle and that muscle's oxidative capacity."
+      },
+      {
+        "id": 6,
+        "q": "Compared to untrained men and women, how much greater are the skeletal muscle oxidative enzyme activities in endurance athletes?",
+        "opts": [
+          "Approximately 10% to 25% greater",
+          "Nearly two to four times greater",
+          "Exactly five to ten times greater",
+          "Identical, because enzyme activity is completely genetically fixed at birth"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.7 explicitly states: 'Endurance athletes’ muscles have oxidative enzyme activities nearly two to four times greater than those of untrained men and women.'"
+      },
+      {
+        "id": 7,
+        "q": "In which metabolic pathways does succinate dehydrogenase (SDH) function?",
+        "opts": [
+          "It functions exclusively in cytoplasmic glycolysis converting fructose-6-phosphate to fructose-1,6-bisphosphate.",
+          "It is a mitochondrial enzyme involved in the Krebs cycle and electron transport chain.",
+          "It hydrolyzes resting phosphocreatine to creatine in the sarcoplasm.",
+          "It cleaves adipose triglycerides into glycerol and free fatty acids."
+        ],
+        "correct": 1,
+        "rationale": "Succinate dehydrogenase is a mitochondrial enzyme involved in the Krebs cycle (and Complex II of the respiratory chain)."
+      },
+      {
+        "id": 8,
+        "q": "What does a high concentration of citrate synthase (CS) in a skeletal muscle biopsy specimen indicate?",
+        "opts": [
+          "A high rate of anaerobic lactate production during maximal sprinting.",
+          "A high mitochondrial content and elevated aerobic capacity in the tested muscle fibers.",
+          "Severe muscle glycogen depletion and acute contraction-induced sarcomeric injury.",
+          "A deficiency in pulmonary alveolar gas exchange."
+        ],
+        "correct": 1,
+        "rationale": "Citrate synthase is a key mitochondrial Krebs cycle marker; its activity reflects mitochondrial density and the aerobic oxidative potential of the muscle fibers."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements regarding muscle oxidative capacity (Q.O2) are TRUE according to Section 2.7? (Select all that apply.)",
+        "opts": [
+          "Q.O2 is a measure of a muscle's maximal capacity to use oxygen.",
+          "The measurement is made in the laboratory on a small amount of chemically stimulated muscle tissue.",
+          "Oxidative metabolism has the highest theoretical energy yield among cellular energy pathways.",
+          "Oxidative processes in living human muscle operate completely without physiological constraints."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Statements 1, 2, and 3 are directly confirmed in Section 2.7. Statement 4 is false because the text emphasizes that oxidative systems operate within certain biological constraints."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following enzymes are specifically identified in Section 2.7 as the most frequently measured representative markers of aerobic potential? (Select all that apply.)",
+        "opts": [
+          "Succinate dehydrogenase",
+          "Citrate synthase",
+          "Phosphofructokinase",
+          "Creatine kinase"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Section 2.7 explicitly names succinate dehydrogenase and citrate synthase as the representative mitochondrial enzymes most frequently measured to reflect aerobic capacity."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe succinate dehydrogenase (SDH) and its physiological significance? (Select all that apply.)",
+        "opts": [
+          "SDH is a mitochondrial enzyme involved in the Krebs cycle.",
+          "SDH activity in the vastus lateralis correlates closely with that muscle's oxidative capacity.",
+          "Untrained individuals have higher SDH activity than elite distance runners.",
+          "SDH activity provides a reliable indication of a muscle fiber's oxidative potential."
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Statements 1, 2, and 4 are supported by Section 2.7 and Figure 2.14. Statement 3 is false because endurance athletes have 2 to 4 times higher oxidative enzyme activities than untrained individuals."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following factors make measuring all oxidative enzymes in human muscle impractical or impossible? (Select all that apply.)",
+        "opts": [
+          "Many different enzymes are required across complex multi-step oxidative cascades.",
+          "Muscle biopsy sample sizes are small (a few milligrams of tissue).",
+          "Representative marker enzymes provide a reasonable and accurate indication of overall oxidative potential.",
+          "Human skeletal muscle contains zero enzymes after exercise begins."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Options 1, 2, and 3 accurately represent the physiological and practical reasons why representative markers (SDH, CS) are utilized. Option 4 is factually absurd."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The oxidative capacity of muscle (Q.O2) is a direct measure of pulmonary oxygen uptake measured at the mouth during a treadmill test.",
+        "ans": false,
+        "feedback": "False. Q.O2 is a laboratory measure of a muscle tissue's maximal capacity to use oxygen when chemically stimulated to generate ATP, whereas pulmonary uptake at the mouth is whole-body VO2."
+      },
+      {
+        "id": 2,
+        "q": "Numerous studies have shown a close relation between a muscle's ability to perform prolonged aerobic exercise and the activity of its oxidative enzymes.",
+        "ans": true,
+        "feedback": "True. Section 2.7 explicitly highlights this close relationship between prolonged aerobic exercise capability and oxidative enzyme activity."
+      },
+      {
+        "id": 3,
+        "q": "According to Figure 2.14, there is a close correlation between succinate dehydrogenase activity in the vastus lateralis muscle and that muscle's oxidative capacity.",
+        "ans": true,
+        "feedback": "True. Figure 2.14 in Section 2.7 illustrates this direct, positive correlation in human vastus lateralis biopsies."
+      },
+      {
+        "id": 4,
+        "q": "Muscle biopsy studies show that untrained men and women have oxidative enzyme activities that are twice as high as those found in elite endurance athletes.",
+        "ans": false,
+        "feedback": "False. Endurance athletes have oxidative enzyme activities nearly two to four times greater than untrained men and women."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The maximal physiological capacity of skeletal muscle tissue to consume oxygen when chemically stimulated is termed **oxidative capacity**.",
+        "targets": [
+          "oxidative capacity"
+        ],
+        "optionsBank": [
+          "oxidative capacity",
+          "anaerobic power",
+          "lactate threshold",
+          "glycolytic flux"
+        ],
+        "hint": "Abbreviated as Q.O2."
+      },
+      {
+        "id": 2,
+        "statement": "The two representative Krebs cycle enzymes most frequently measured to reflect muscle aerobic capacity are citrate synthase and **succinate dehydrogenase**.",
+        "targets": [
+          "succinate dehydrogenase"
+        ],
+        "optionsBank": [
+          "succinate dehydrogenase",
+          "creatine kinase",
+          "phosphofructokinase",
+          "lactate dehydrogenase"
+        ],
+        "hint": "This enzyme's activity in the vastus lateralis correlates directly with Q.O2 in Figure 2.14."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A sports physiology laboratory evaluates muscle biopsies from a sedentary college student and an Olympic cross-country skier. Define Q.O2, and explain why researchers measure succinate dehydrogenase (SDH) and citrate synthase (CS) to estimate this value, citing the expected fold-difference between these two individuals.",
+        "model": "The oxidative capacity of muscle (Q.O2) is defined as a muscle's maximal capacity to consume oxygen when chemically stimulated in the laboratory to generate ATP. Because measuring all the dozens of enzymes involved in carbohydrate and fat oxidation is impossible, exercise physiologists measure representative marker enzymes like succinate dehydrogenase (SDH) and citrate synthase (CS), which reside in the mitochondria and reflect total aerobic potential. Biopsy research demonstrates a close linear correlation between SDH activity and muscle oxidative capacity (Figure 2.14). The Olympic cross-country skier is expected to display oxidative enzyme activities nearly two to four times (200% to 400%) greater than the sedentary college student.",
+        "criteria": [
+          "Accurately defines Q.O2 as the maximal capacity of muscle tissue to use oxygen when chemically stimulated to generate ATP.",
+          "Explains that measuring all oxidative enzymes is impossible, so representative mitochondrial markers (SDH, CS) reflect overall aerobic potential.",
+          "States that endurance athletes have oxidative enzyme activities nearly 2 to 4 times greater than untrained individuals."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A student looking at Figure 2.14 asks why succinate dehydrogenase (SDH) was chosen for the correlation analysis rather than a glycolytic enzyme like phosphofructokinase (PFK). Explain the biochemical role of SDH in cellular respiration and why its activity in the vastus lateralis correlates with aerobic capacity rather than anaerobic power.",
+        "model": "Succinate dehydrogenase (SDH) is a key mitochondrial enzyme involved directly in the Krebs cycle (oxidizing succinate to fumarate) and functioning as Complex II of the electron transport chain. Because oxidative metabolism occurs within the mitochondria, the catalytic activity of SDH directly reflects a muscle fiber's capacity to process metabolic substrates through aerobic respiration and transfer electrons to oxygen. In contrast, PFK is a cytosolic enzyme that regulates anaerobic glycolysis. Figure 2.14 evaluates oxidative capacity (Q.O2); therefore, a mitochondrial respiratory enzyme like SDH provides a direct, linear indication of oxidative potential, whereas PFK reflects glycolytic power.",
+        "criteria": [
+          "Identifies SDH as a mitochondrial enzyme operating in the Krebs cycle and electron transport chain.",
+          "Contrasts mitochondrial oxidative pathways with cytosolic anaerobic glycolysis (PFK).",
+          "Articulates that SDH catalytic activity directly indexes mitochondrial respiration and oxygen utilization capacity (Q.O2)."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What primary structural factor dictates a skeletal muscle's baseline oxidative capacity?",
+        "opts": [
+          "Total bone mineral density of the attached skeleton",
+          "Muscle fiber type composition",
+          "The resting concentration of intracellular creatine phosphate",
+          "The thickness of the subcutaneous adipose layer"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.7 explicitly states: 'A muscle’s fiber type composition primarily determines its oxidative capacity.'"
+      },
+      {
+        "id": 2,
+        "q": "Why do slow-twitch Type I muscle fibers possess a greater capacity for aerobic activity than fast-twitch Type II fibers?",
+        "opts": [
+          "Type I fibers store larger quantities of glycogen and possess higher PFK enzyme activity.",
+          "Type I fibers have more mitochondria and higher concentrations of oxidative enzymes.",
+          "Type I fibers rely entirely on anaerobic substrate-level phosphorylation.",
+          "Type I fibers lack sarcolemma calcium channels, reducing ATP consumption during contraction."
+        ],
+        "correct": 1,
+        "rationale": "The source states that Type I fibers have a greater capacity for aerobic activity than Type II fibers because Type I fibers have more mitochondria and higher concentrations of oxidative enzymes."
+      },
+      {
+        "id": 3,
+        "q": "Which cellular adaptations are stimulated in skeletal muscle fibers by chronic endurance training?",
+        "opts": [
+          "Fewer mitochondria, smaller mitochondria, and decreased oxidative enzymes per mitochondrion",
+          "More mitochondria, larger mitochondria, and more oxidative enzymes per mitochondrion",
+          "Complete destruction of the mitochondrial reticulum to expand myofibrillar cross-sectional area",
+          "Selective atrophy of all Type I fibers accompanied by rapid proliferation of Type IIx fibers"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.7 explains: 'Training that places demands on oxidative phosphorylation stimulates the muscle fibers to develop more mitochondria, larger mitochondria, and more oxidative enzymes per mitochondrion.'"
+      },
+      {
+        "id": 4,
+        "q": "How does an increase in beta-oxidation (b-oxidation) enzymes resulting from endurance training alter muscle fuel utilization?",
+        "opts": [
+          "It forces the muscle to rely exclusively on amino acid deamination for ATP production.",
+          "It enables the muscle to rely more on fat for aerobic ATP production.",
+          "It completely blocks fatty acid entry into mitochondria, accelerating glycogen depletion.",
+          "It increases lactic acid accumulation during low-intensity walking."
+        ],
+        "correct": 1,
+        "rationale": "Section 2.7 notes: 'By increasing the fibers’ enzymes for b-oxidation, this training also enables the muscle to rely more on fat for aerobic ATP production.'"
+      },
+      {
+        "id": 5,
+        "q": "What does exercise physiology conclude regarding the ultimate aerobic potential of an endurance-trained Type II muscle fiber?",
+        "opts": [
+          "An endurance-trained Type II fiber easily surpasses the aerobic capacity of any Type I fiber.",
+          "Type II fibers cannot adapt to endurance training in any measurable way.",
+          "An endurance-trained Type II fiber will not develop the same high endurance capacity as a similarly trained Type I fiber.",
+          "Endurance training converts 100% of Type II fibers into genetically distinct cardiac myocytes."
+        ],
+        "correct": 2,
+        "rationale": "Section 2.7 explicitly states: 'it is generally agreed that an endurance-trained type II fiber will not develop the same high endurance capacity as a similarly trained type I fiber.'"
+      },
+      {
+        "id": 6,
+        "q": "Even when a muscle possesses high mitochondrial density and abundant oxidative enzymes, what does oxidative metabolism ultimately depend on?",
+        "opts": [
+          "An adequate continuous supply of oxygen",
+          "Supraphysiological doses of dietary creatine monohydrate",
+          "The complete absence of carbon dioxide in arterial blood",
+          "High concentrations of lactic acid inside the sarcoplasmic reticulum"
+        ],
+        "correct": 0,
+        "rationale": "Section 2.7 states: 'Although the oxidative capacity of a muscle is determined by the number of mitochondria and the amount of oxidative enzymes present, oxidative metabolism ultimately depends on an adequate supply of oxygen.'"
+      },
+      {
+        "id": 7,
+        "q": "Which of the following acute cardiorespiratory adjustments occur to satisfy contracting muscles' increased demand for oxygen during exercise?",
+        "opts": [
+          "Respiration rate and depth increase, the heart beats faster and more forcefully, and arterioles dilate.",
+          "Respiration slows to conserve alveolar gas, heart rate drops, and muscular arterioles constrict.",
+          "The lungs stop exchanging gases to prevent oxygen toxicity, while splenic blood flow triples.",
+          "Arterioles in working muscle constrict completely to divert all oxygenated blood to adipose tissue."
+        ],
+        "correct": 0,
+        "rationale": "Section 2.7 details that the rate and depth of respiration increase (improving lung gas exchange), the heart beats faster and more forcefully (pumping more oxygenated blood), and arterioles dilate to facilitate arterial blood delivery to muscle capillaries."
+      },
+      {
+        "id": 8,
+        "q": "Why can an accurate estimate of whole-body aerobic energy production be made by measuring oxygen consumed at the lungs (indirect calorimetry)?",
+        "opts": [
+          "The body stores massive amounts of oxygen in the skeleton, releasing it during exercise.",
+          "The human body stores little oxygen, so the amount of oxygen entering the blood at the lungs is directly proportional to the amount used by tissues.",
+          "Lungs directly oxidize glucose and fatty acids to produce mechanical force.",
+          "Cardiovascular circulation operates with zero oxygen extraction by working skeletal muscle."
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.7 explains: 'The human body stores little oxygen. Therefore, the amount of oxygen entering the blood as it passes through the lungs is directly proportional to the amount used by the tissues for oxidative metabolism. Consequently, a reasonably accurate estimate of aerobic energy production can be made by measuring the amount of oxygen consumed at the lungs.'"
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following characteristics explain why slow-twitch Type I fibers have a greater aerobic capacity than fast-twitch Type II fibers? (Select all that apply.)",
+        "opts": [
+          "Type I fibers have more mitochondria.",
+          "Type I fibers possess higher concentrations of oxidative enzymes.",
+          "Type I fibers have higher glycolytic enzyme activities like LDH.",
+          "Elite distance runners possess higher percentages of Type I fibers."
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Options 1, 2, and 4 are confirmed in Section 2.7. Option 3 is false because Type II fibers are better suited for glycolytic energy production."
+      },
+      {
+        "id": 2,
+        "q": "Which adaptations occur within skeletal muscle fibers as a direct result of endurance training? (Select all that apply.)",
+        "opts": [
+          "Development of more mitochondria per fiber",
+          "Development of larger mitochondria (hypertrophy)",
+          "Synthesis of more oxidative enzymes per mitochondrion",
+          "Elevated concentrations of enzymes for beta-oxidation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four adaptations are explicitly stated in Section 2.7: training stimulates muscle fibers to develop more mitochondria, larger mitochondria, more oxidative enzymes per mitochondrion, and increased enzymes for beta-oxidation."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following acute physiological mechanisms facilitate oxygen delivery to contracting muscle fibers during exercise? (Select all that apply.)",
+        "opts": [
+          "Increased rate and depth of pulmonary respiration",
+          "Faster and more forceful cardiac contractions (increased heart rate and stroke volume)",
+          "Vasodilation of terminal arterioles supplying skeletal muscle capillaries",
+          "Massive constriction of active skeletal muscle arterioles to force blood into the kidneys"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Options 1, 2, and 3 are detailed in Section 2.7. Option 4 is false because arterioles dilate in active muscle to facilitate arterial blood delivery."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following statements regarding fiber type plasticity and endurance capacity are accurate? (Select all that apply.)",
+        "opts": [
+          "Endurance training enhances the oxidative capacity of all fibers, especially Type II fibers.",
+          "People with high percentages of Type II fibers can significantly increase their muscle aerobic capacity through endurance training.",
+          "An endurance-trained Type II fiber reaches an aerobic ceiling and will not develop the same endurance capacity as a similarly trained Type I fiber.",
+          "Type I fibers lose all oxidative capacity if exposed to endurance exercise."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Options 1, 2, and 3 represent the exact conclusions of Section 2.7. Option 4 is false because endurance training enhances oxidative capacity across all fiber types."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Elite distance runners typically possess more Type I muscle fibers, more mitochondria, and higher muscle oxidative enzyme activities than untrained individuals.",
+        "ans": true,
+        "feedback": "True. Section 2.7 explicitly states that elite distance runners possess more Type I fibers, more mitochondria, and higher oxidative enzyme activities than untrained individuals."
+      },
+      {
+        "id": 2,
+        "q": "Fast-twitch Type II fibers cannot increase their oxidative capacity in response to endurance exercise training.",
+        "ans": false,
+        "feedback": "False. Section 2.7 states that endurance training enhances the oxidative capacity of all fibers, especially Type II fibers, allowing individuals with high percentages of Type II fibers to increase their muscle aerobic capacity."
+      },
+      {
+        "id": 3,
+        "q": "By increasing enzymes for beta-oxidation, endurance training enables skeletal muscle to rely more on fat for aerobic ATP production.",
+        "ans": true,
+        "feedback": "True. Section 2.7 explains that increased beta-oxidation enzymes enable working muscles to rely more on fat for aerobic ATP resynthesis."
+      },
+      {
+        "id": 4,
+        "q": "Because the human body stores large quantities of oxygen in skeletal muscle and adipose tissue, pulmonary oxygen uptake does not reflect tissue oxygen consumption.",
+        "ans": false,
+        "feedback": "False. The human body stores very little oxygen; therefore, oxygen entering the blood at the lungs is directly proportional to tissue oxidative metabolism."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Endurance training enhances the oxidative capacity of muscle fibers by stimulating the development of more mitochondria, larger mitochondria, and increased enzymes for **beta-oxidation**.",
+        "targets": [
+          "beta-oxidation"
+        ],
+        "optionsBank": [
+          "beta-oxidation",
+          "anaerobic glycolysis",
+          "gluconeogenesis",
+          "glycogenesis"
+        ],
+        "hint": "The cyclical metabolic pathway that cleaves fatty acids into acetyl-CoA."
+      },
+      {
+        "id": 2,
+        "statement": "To facilitate blood delivery to contracting muscle capillaries during exercise, terminal **arterioles** dilate in active tissues.",
+        "targets": [
+          "arterioles"
+        ],
+        "optionsBank": [
+          "arterioles",
+          "bronchioles",
+          "alveoli",
+          "lymphatics"
+        ],
+        "hint": "Small resistance blood vessels that regulate local capillary perfusion."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A sprint athlete with 70% Type II fibers is transitioning to middle-distance running and wonders if their Type II fibers can become as aerobically efficient as those of a natural marathoner. Based on Section 2.7, describe the specific cellular adaptations the sprinter's Type II fibers will undergo, and explain the physiological ceiling they will encounter compared to Type I fibers.",
+        "model": "Endurance training will significantly enhance the oxidative capacity of the sprinter's Type II fibers by stimulating the development of more mitochondria, larger mitochondria, more oxidative enzymes per mitochondrion, and elevated enzymes for beta-oxidation, allowing greater reliance on fat for ATP resynthesis. However, the sprinter will encounter an intrinsic physiological ceiling: it is generally agreed that an endurance-trained Type II fiber will not develop the same high endurance capacity as a similarly trained Type I fiber. Type I fibers possess a native structural superiority, including higher baseline mitochondrial density, greater capillary supply, and intrinsically higher oxidative enzyme concentrations that maintain an enduring aerobic advantage.",
+        "criteria": [
+          "Details cellular adaptations in Type II fibers (more/larger mitochondria, more oxidative enzymes, increased beta-oxidation enzymes).",
+          "Explains that these adaptations increase fat utilization for aerobic ATP production.",
+          "States that trained Type II fibers reach an aerobic ceiling and cannot match the high endurance capacity of similarly trained Type I fibers."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A student asks why sports scientists measure oxygen consumption at the mouth (indirect calorimetry) rather than taking continuous muscle biopsies during an exercise test. Explain the physiological link between lung oxygen consumption and muscle oxidative metabolism described in Section 2.7, including the role of cardiorespiratory delivery and body oxygen stores.",
+        "model": "Although muscle oxidative capacity (Q.O2) is determined by cellular mitochondria and oxidative enzymes, oxidative metabolism ultimately depends on an adequate oxygen supply from the cardiorespiratory system. During exercise, respiration increases (improving pulmonary gas exchange), cardiac output surges (pumping more oxygenated blood), and arterioles dilate to deliver oxygen to active capillaries. Crucially, the human body stores very little oxygen. Therefore, the volume of oxygen entering the blood as it passes through the lungs is directly proportional to the amount of oxygen consumed by active tissues for oxidative metabolism. Consequently, measuring pulmonary oxygen consumption at the lungs provides a non-invasive, highly accurate estimate of whole-body aerobic energy production.",
+        "criteria": [
+          "Explains that muscular oxidative metabolism strictly depends on cardiorespiratory oxygen delivery (ventilation, cardiac output, arteriole dilation).",
+          "Emphasizes that the human body stores very little oxygen.",
+          "Concludes that oxygen entering the blood at the lungs is directly proportional to tissue oxygen consumption, enabling accurate indirect calorimetry."
+        ]
+      }
+    ]
+  }
+}

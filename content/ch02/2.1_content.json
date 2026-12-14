@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "course": "PX - KINS 4403 Physiology of Exercise",
+    "chapter": "2",
+    "section": "2.1",
+    "ch": "2",
+    "mod": "2.1",
+    "moduleTitle": "2.1 Energy Substrates"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Energy Substrates and Carbohydrate Metabolism",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Bioenergetics and Chemical Bond Energy</h2><p>Biological energy is liberated when chemical bonds—the molecular forces holding elemental atoms together—are broken during cellular catabolism. Energy substrates are composed primarily of carbon, hydrogen, oxygen, and, in the case of protein, nitrogen. Because the chemical bonds holding these dietary molecules together are relatively weak, they yield modest energy when cleaved individually. Consequently, dietary nutrients are not utilized directly by cellular organelles to perform biological work. Instead, the chemical potential energy locked within molecular bonds is enzymatically liberated within human cells and trapped to synthesize the universal high-energy phosphate compound, <strong>adenosine triphosphate (ATP)</strong>.</p><h2>Substrate Utilization Across the Exercise Continuum</h2><p>The proportional contribution of primary energy substrates to total ATP production is dynamically regulated by the intensity and duration of physical activity, as well as nutritional status:</p><ul><li><strong>Resting Metabolism:</strong> Under resting conditions, the body derives its baseline metabolic energy almost equally from the concurrent oxidation of carbohydrates (~ 50%) and fats (~ 50%). Proteins serve vital structural and catalytic roles as cellular enzymes, but contribute negligible energy to resting baseline metabolism.</li><li><strong>High-Intensity, Short-Duration Exercise:</strong> During vigorous or near-maximal muscular exertion (such as sprinting or heavy resistance efforts), active motor units rely predominantly on carbohydrates to generate ATP rapidly. Fat oxidation cannot meet the accelerated rate of ATP demand required by high-velocity contractions.</li><li><strong>Prolonged, Submaximal Endurance Exercise:</strong> During sustained, low-to-moderate intensity physical activity, contracting fibers utilize a balanced combination of carbohydrates and fats, progressively increasing reliance on lipid oxidation as duration extends and muscle glycogen depletes.</li></ul><h2>Carbohydrate Metabolism: Glucose and Glycogen Stores</h2><p>The total quantity of carbohydrate catabolized during exercise is governed by substrate availability and the muscular system\\'s highly developed enzymatic machinery for glycolysis and oxidative phosphorylation. Dietary carbohydrates (starches and sugars) are systematically digested and converted into the fundamental six-carbon monosaccharide, <strong>glucose</strong> (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>). Glucose circulates within the systemic vasculature to supply all body tissues.</p><p>Under resting and postprandial conditions, excess circulating glucose is transported across cellular sarcolemma and stored as <strong>glycogen</strong>, a complex, highly branched polysaccharide composed of multiple linked glucose residues:</p><ul><li><strong>Skeletal Muscle Glycogen:</strong> Synthesized and stored directly within the cytoplasm (sarcoplasm) of muscle fibers. Muscle glycogen is trapped locally; it is catabolized directly within the active fiber via glycogenolysis to generate ATP for muscular contraction.</li><li><strong>Hepatic (Liver) Glycogen:</strong> Stored within hepatocytes. Unlike muscle cells, the liver possesses the enzyme glucose-6-phosphatase, allowing hepatic glycogen to be cleaved back into free glucose and released directly into the systemic bloodstream to maintain blood glucose homeostasis and supply peripheral active tissues.</li></ul><h2>Vulnerability of Glycogen Stores and Obligate Brain Metabolism</h2><p>Unlike adipose tissue, whole-body glycogen reserves are strictly finite. During prolonged, vigorous exercise, muscle and liver glycogen stores can become completely depleted, particularly if pre-exercise dietary carbohydrate intake is inadequate. When glycogen reserves are exhausted, contracting muscle fibers are deprived of their primary high-output energy source, precipitating acute muscular fatigue and forcing an immediate reduction in exercise power output. Consequently, athletes rely heavily on habitual dietary carbohydrates to continually replenish hepatic and intramuscular glycogen pools.</p><p>Crucially, <strong>carbohydrate is the exclusive obligatory energy substrate utilized by central nervous system (brain) tissue under normal physiological conditions</strong>. Brain neurons lack the enzymatic machinery to oxidize free fatty acids directly. Therefore, when severe carbohydrate depletion or prolonged fasting depresses circulating blood glucose, cerebral metabolism is compromised, producing severe central fatigue, dizziness, impaired executive decision-making, and negative cognitive consequences.</p><table class=\"data-table\"><thead><tr><th>Metabolic Substrate Pool</th><th>Anatomical Storage Site</th><th>Primary Physiological Function</th><th>Relative Storage Capacity</th></tr></thead><tbody><tr><td><strong>Glucose</strong></td><td>Blood plasma &amp; interstitial fluid</td><td>Circulating fuel delivery; obligate substrate for brain tissue</td><td>Extremely limited (transient vascular pool)</td></tr><tr><td><strong>Muscle Glycogen</strong></td><td>Skeletal muscle sarcoplasm</td><td>Immediate, localized intracellular fuel for contraction and ATP resynthesis</td><td>Limited (depleted in 60–90 min of heavy exercise)</td></tr><tr><td><strong>Liver Glycogen</strong></td><td>Hepatic parenchyma</td><td>Regulates blood glucose homeostasis; supplies brain and active tissues</td><td>Finite (~80–100 g reserve)</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Clinical / Coaching Application</div><p>Because skeletal muscle cannot release its intracellular glycogen back into systemic circulation to support blood glucose, endurance athletes must execute structured carbohydrate fueling protocols before and during competition. Maintaining euglycemia through intra-workout exogenous carbohydrate ingestion protects liver glycogen stores and prevents cerebral hypoglycemia, preserving cognitive focus and motor unit recruitment during the final stages of endurance events.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Fat and Protein Metabolism, Fuel Stores, and Non-Energy Lipids",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Fat Metabolism: Structure and Triacylglycerol Breakdown</h2><p>Fats (lipids) provide the predominant fuel substrate utilized during prolonged, low-to-moderate intensity exercise. Potential energy reserves stored in the form of fat are substantially greater than carbohydrate reserves in terms of both physical mass and total caloric capacity. However, stored fat is less readily accessible for immediate cellular metabolism because it exists in a complex storage molecule: <strong>triglyceride (triacylglycerol)</strong>.</p><p>A triglyceride molecule consists of a glycerol backbone esterified to three individual fatty acid chains. Before fat can be metabolized to synthesize ATP, the triglyceride must undergo <strong>lipolysis</strong>, an enzymatic hydrolytic cleavage that separates the molecule into its basic components: one glycerol molecule and three <strong>free fatty acids (FFAs)</strong>. Only free fatty acids can cross mitochondrial membranes and enter beta-oxidation to form ATP.</p><h2>Energy Density and Rate of Energy Release: Fat vs. Carbohydrate</h2><p>A profound energetic contrast exists between lipid and carbohydrate substrates regarding caloric density and kinetics of energy liberation:</p><ul><li><strong>Caloric Density:</strong> Complete catabolism of fat yields <strong>$9.4 kcal/g</strong> (39.3 kJ/g), which is more than double the caloric yield of carbohydrate, which provides <strong>4.1 kcal/g</strong> (17.2 kJ/g). Fat represents the most concentrated, lightweight chemical energy storage matrix in the human body.</li><li><strong>Kinetics of ATP Release:</strong> Despite its high energy density, the rate of energy liberation from fat oxidation is substantially slower than that from carbohydrate. Fatty acid mobilization from adipose tissue, vascular transport, cellular uptake, and mitochondrial beta-oxidation require complex, multi-step pathways. Consequently, fat oxidation cannot supply ATP rapidly enough to meet the heavy energy demands of intense muscular exertion.</li></ul><h2>Quantitative Comparison of Whole-Body Fuel Stores</h2><p>In a lean individual with approximately12%$ body fat, adipose tissue triglyceride stores provide an abundant, virtually inexhaustible energy reservoir compared to the limited reserves of carbohydrate. In an average middle-aged adult with higher adiposity, adipose fat stores are approximately twice as large, whereas carbohydrate reserves remain essentially unchanged.</p><p>Thus, while carbohydrate stores can be exhausted within several hours of continuous strenuous exertion, body fat reserves contain sufficient potential energy to sustain metabolic basal requirements and prolonged walking for multiple days or weeks.</p><h2>Non-Energy Producing Structural Lipids</h2><p>In addition to triglycerides used for metabolic energy production, other specialized lipid classes perform essential non-energetic physiological roles:</p><ul><li><strong>Phospholipids:</strong> Form the primary structural phospholipid bilayer of all cell membranes and organelles. They also constitute myelin sheaths that insulate large nerve axons, enabling rapid saltatory action potential propagation.</li><li><strong>Steroids:</strong> Structurally characterized by four interconnected hydrocarbon rings. Steroids are integral components of cellular plasma membranes (regulating membrane fluidity) and function as critical biological hormones or hormone precursors, including reproductive and anabolic sex hormones such as estrogen and testosterone.</li></ul><h2>Protein as a Substrate: Gluconeogenesis and Lipogenesis</h2><p>Under ordinary physiological conditions, dietary and structural proteins function minimally as energy substrates. Proteins serve as the structural fabric of connective tissues and skeletal muscle contractile apparatus (actin and myosin) and act as catalytic enzymes and transport proteins. Only the fundamental building blocks of protein—<strong>amino acids</strong>—can be catabolized for energy, yielding approximately <strong>$4.1 kcal/g</strong>.</p><p>To be utilized for metabolic energy, amino acids must first undergo nitrogen deamination and enzymatic conversion into intermediary metabolites:</p><ul><li><strong>Gluconeogenesis:</strong> The biological pathway by which non-carbohydrate precursors, primarily amino acids (such as alanine) or glycerol, are converted in the liver into glucose. This process is accelerated during prolonged exercise or caloric restriction to maintain blood glucose levels.</li><li><strong>Lipogenesis:</strong> The biochemical conversion of excess amino acids or carbohydrate precursors into free fatty acids and triglycerides for adipose storage. In situations of severe starvation or extreme energy depletion, protein catabolism may even be recruited to generate fatty acids for cellular energy.</li></ul><p>During prolonged endurance exercise lasting several hours, amino acid oxidation can increase to supply up to <strong>5% to  10%</strong> of the total energy required to sustain muscular activity.</p><table class=\"data-table\"><thead><tr><th>Energy Substrate</th><th>Chemical Energy Density</th><th>Primary Anatomical Storage Form</th><th>Typical Energy Contribution During Prolonged Exercise</th><th>Speed of ATP Resynthesis</th></tr></thead><tbody><tr><td><strong>Carbohydrate</strong></td><td>4.1 kcal/g</td><td>Glycogen (muscle &amp; liver); glucose (blood)</td><td>Primary fuel for high intensity; depleted in prolonged bouts</td><td>Rapid (anaerobic &amp; aerobic)</td></tr><tr><td><strong>Fat</strong></td><td>9.4 kcal/g</td><td>Triglycerides (adipose tissue &amp; intramuscular)</td><td>Major fuel for prolonged, lower-intensity exertion</td><td>Slow (strictly aerobic)</td></tr><tr><td><strong>Protein</strong></td><td>4.1 kcal/g</td><td>Muscle protein &amp; free amino acid pool</td><td>Minor contribution (5% to  10%$ in prolonged exercise)</td><td>Very slow (requires deamination)</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Clinical / Coaching Application</div><p>In ultra-endurance racing, coaches and sports dietitians must recognize that although fat supplies the vast majority of calories burned over multiple hours, fat catabolism is dependent on continuous carbohydrate flux through the Krebs cycle (\"fat burns in a carbohydrate flame\"). If glycogen stores become completely depleted and gluconeogenesis from protein cannot match the required oxaloacetate replenishment, overall aerobic power output drops drastically.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Adenosine Triphosphate (ATP)",
+      "def": "A high-energy phosphate compound that stores and transfers energy within cells to fuel biological work, synthesized from the breakdown of food substrates."
+    },
+    {
+      "term": "Substrates",
+      "def": "Basic chemical fuel sources derived from food—primarily carbohydrates, fats, and proteins—whose molecular bonds are broken to release energy for ATP production."
+    },
+    {
+      "term": "Glucose",
+      "def": "A simple six-carbon sugar (monosaccharide) that circulates in the blood and serves as the primary immediate carbohydrate fuel for active tissues and the brain."
+    },
+    {
+      "term": "Glycogen",
+      "def": "The complex, multi-branched polysaccharide storage form of glucose found primarily in the cytoplasm of skeletal muscle cells and the liver."
+    },
+    {
+      "term": "Triglyceride",
+      "def": "The primary storage form of fat in the body, consisting of three free fatty acid molecules esterified to a glycerol backbone."
+    },
+    {
+      "term": "Free Fatty Acids (FFAs)",
+      "def": "The basic, cleaved components of triglycerides that can cross cellular membranes and enter mitochondrial beta-oxidation to form ATP."
+    },
+    {
+      "term": "Phospholipids",
+      "def": "A non-energy-producing class of structural lipids that form cell membranes and protective myelin sheaths around large nerve fibers."
+    },
+    {
+      "term": "Steroids",
+      "def": "A class of lipids containing four hydrocarbon rings that serve as structural cell membrane components and function as hormones, such as estrogen and testosterone."
+    },
+    {
+      "term": "Gluconeogenesis",
+      "def": "The metabolic process by which the liver converts non-carbohydrate precursors, such as amino acids or glycerol/fat, into glucose."
+    },
+    {
+      "term": "Lipogenesis",
+      "def": "The biochemical process of converting protein or other non-lipid precursors into fatty acids for energy storage."
+    },
+    {
+      "term": "Amino Acids",
+      "def": "The basic structural building blocks of protein that can be converted into metabolic intermediates or glucose to supply up to 5% to 10% of energy during prolonged exercise."
+    }
+  ]
+}

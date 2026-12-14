@@ -1,0 +1,76 @@
+{
+  "chapterId": "2.1",
+  "title": "2.1 Energy Substrates",
+  "cards": [
+    {
+      "id": "2.1-01",
+      "tag": "Bioenergetics & ATP",
+      "reference": "Section 2.1",
+      "front": "Why is <strong>food not used directly</strong> by cells to power biological work, and how is its energy harnessed?",
+      "back": "The chemical bonds holding food molecules together are relatively weak and yield modest energy when cleaved. Therefore, cells chemically liberate this bond energy and store it as <strong>adenosine triphosphate (ATP)</strong>, which directly powers cellular work."
+    },
+    {
+      "id": "2.1-02",
+      "tag": "Resting Substrate Reliance",
+      "reference": "Section 2.1",
+      "front": "How is energy derived under <strong>resting conditions</strong> between carbohydrates, fats, and proteins?",
+      "back": "At rest, metabolic energy is derived almost equally from the breakdown of:<ul><li><strong>Carbohydrates:</strong> Approximately 50%.</li><li><strong>Fats:</strong> Approximately 50%.</li><li><strong>Proteins:</strong> Provide negligible energy, serving primarily as enzymes and structural building blocks.</li></ul>"
+    },
+    {
+      "id": "2.1-03",
+      "tag": "Exercise Intensity & Substrate Shifts",
+      "reference": "Section 2.1",
+      "front": "How does <strong>exercise intensity and duration</strong> alter the relative utilization of carbohydrates versus fats?",
+      "back": "Substrate utilization shifts dynamically:<ul><li><strong>Intense, Short-Duration Effort:</strong> Relies predominantly on <strong>carbohydrates</strong> to rapidly generate ATP.</li><li><strong>Longer, Less Intense Exercise:</strong> Relies on a combination of <strong>carbohydrates and fats</strong> for sustained energy production.</li></ul>"
+    },
+    {
+      "id": "2.1-04",
+      "tag": "Carbohydrate Digestion & Glucose",
+      "reference": "Section 2.1",
+      "front": "What is the primary circulating form of carbohydrate in the human body, and how is it classified chemically?",
+      "back": "All ingested carbohydrates are ultimately converted into <strong>glucose</strong>, a simple six-carbon sugar classified as a <strong>monosaccharide</strong> (one-unit sugar) that is transported via the blood to all body tissues."
+    },
+    {
+      "id": "2.1-05",
+      "tag": "Glycogen Storage & Function",
+      "reference": "Section 2.1",
+      "front": "How do <strong>skeletal muscle glycogen</strong> and <strong>liver glycogen</strong> differ in their physiological functions?",
+      "back": "Glycogen is a complex polysaccharide stored in two primary sites:<ul><li><strong>Muscle Glycogen:</strong> Stored in muscle cell cytoplasm and metabolized locally to form ATP for muscular contraction.</li><li><strong>Liver Glycogen:</strong> Converted back to glucose and released into the bloodstream to maintain systemic blood glucose homeostasis.</li></ul>"
+    },
+    {
+      "id": "2.1-06",
+      "tag": "Brain Glucose Dependency",
+      "reference": "Section 2.1",
+      "front": "Why does severe whole-body <strong>carbohydrate depletion</strong> result in negative cognitive symptoms and central fatigue?",
+      "back": "<strong>Carbohydrates are the only energy source utilized by brain tissue</strong> under normal physiological conditions. When carbohydrate stores are depleted and blood glucose falls, cerebral metabolism is compromised, producing adverse cognitive effects."
+    },
+    {
+      "id": "2.1-07",
+      "tag": "Triglycerides & Lipolysis",
+      "reference": "Section 2.1",
+      "front": "In what form is fat stored in the body, and what must occur before it can be metabolized into ATP?",
+      "back": "Fat is stored as complex <strong>triglycerides</strong> (a glycerol backbone bound to three fatty acids). Before fat can form ATP, it must be reduced via lipolysis into <strong>glycerol</strong> and <strong>free fatty acids (FFAs)</strong>. Only FFAs are metabolized to synthesize ATP."
+    },
+    {
+      "id": "2.1-08",
+      "tag": "Fat Energetics Paradox",
+      "reference": "Section 2.1",
+      "front": "How do the <strong>caloric density</strong> and <strong>rate of energy release</strong> of fat compare to carbohydrate?",
+      "back": "Fat vs. Carbohydrate energetic characteristics:<ul><li><strong>Caloric Density:</strong> Fat yields <strong>9.4 kcal/g</strong>, more than double the <strong>4.1 kcal/g</strong> provided by carbohydrate.</li><li><strong>Rate of Energy Release:</strong> Fat breakdown is <strong>too slow</strong> to meet the heavy energy demands of intense muscular activity, whereas carbohydrate releases energy rapidly.</li></ul>"
+    },
+    {
+      "id": "2.1-09",
+      "tag": "Non-Energy Lipids",
+      "reference": "Section 2.1",
+      "front": "What are the primary physiological roles of <strong>phospholipids</strong> and <strong>steroids</strong> in the human body?",
+      "back": "Both represent non-energy-producing lipids:<ul><li><strong>Phospholipids:</strong> Form the structural lipid bilayer of all cell membranes and provide protective myelin sheaths around large nerves.</li><li><strong>Steroids:</strong> Reside in cell membranes and function as biological hormones or hormone precursors (e.g., estrogen and testosterone).</li></ul>"
+    },
+    {
+      "id": "2.1-10",
+      "tag": "Protein Metabolism & Gluconeogenesis",
+      "reference": "Section 2.1",
+      "front": "Under what conditions is <strong>protein used for energy</strong>, what is its caloric yield, and how is it converted into fuel?",
+      "back": "Protein yields <strong>4.1 kcal/g</strong> and is metabolized via amino acids:<ul><li><strong>Energy Contribution:</strong> Supplies up to <strong>5% to 10%</strong> of the energy needed during prolonged endurance exercise or starvation.</li><li><strong>Gluconeogenesis:</strong> The liver converts protein (amino acids) or fat into glucose.</li><li><strong>Lipogenesis:</strong> Converts protein into fatty acids for energy storage.</li></ul>"
+    }
+  ]
+}

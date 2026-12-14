@@ -1,0 +1,76 @@
+{
+  "chapterId": "5.1",
+  "title": "5.1 Measuring Energy Expenditure",
+  "cards": [
+    {
+      "id": "5.1-01",
+      "tag": "Thermodynamics & Heat Production",
+      "reference": "Section 5.1",
+      "front": "What percentage of chemical energy liberated during the cellular metabolism of glucose and fats is captured in <strong>ATP</strong> versus released as <strong>heat</strong>?",
+      "back": "During nutrient catabolism:<ul><li><strong>~40% of liberated energy</strong> is harnessed to synthesize adenosine triphosphate (ATP) for cellular work.</li><li><strong>~60% of liberated energy</strong> is converted directly into thermal energy (heat).</li></ul>Because metabolic heat production is proportional to energy expenditure, measuring heat provides a direct index of metabolic rate."
+    },
+    {
+      "id": "5.1-02",
+      "tag": "Direct Calorimetry",
+      "reference": "Section 5.1",
+      "front": "How does a <strong>respiration chamber calorimeter</strong> directly measure human metabolic rate, and who developed it?",
+      "back": "First described by <strong>Nathan Zuntz and Hagemann</strong> in the late 1800s, direct calorimetry uses an airtight, insulated chamber lined with copper pipes through which water circulates:<ul><li>Metabolic heat radiated from the body warms the chamber air and circulating water.</li><li>Metabolic rate is calculated by measuring the temperature rise in the circulating water and airflow differentials.</li></ul>"
+    },
+    {
+      "id": "5.1-03",
+      "tag": "Direct Calorimetry Limitations",
+      "reference": "Section 5.1",
+      "front": "What are the primary operational and physiological <strong>limitations of direct calorimetry</strong> in exercise science?",
+      "back": "Direct calorimetry has major constraints:<ul><li><strong>Thermal Latency:</strong> The chamber is slow to register heat changes and cannot track rapid fluctuations in exercise intensity.</li><li><strong>Equipment Heat Artifacts:</strong> Friction and motors from treadmills or cycle ergometers generate external heat that confounds calculations.</li><li><strong>Core Heat Storage:</strong> Working muscles store substantial heat, causing body core temperature to rise before heat is liberated.</li><li><strong>Sweating Artifacts:</strong> Sweating and condensation alter humidity and physical constants used in heat calculations.</li><li><strong>Prohibitive Cost:</strong> Respiration chambers are extremely expensive to build and maintain.</li></ul>"
+    },
+    {
+      "id": "5.1-04",
+      "tag": "Indirect Calorimetry Principles",
+      "reference": "Section 5.1",
+      "front": "What physiological principle underlies <strong>indirect calorimetry</strong>, and what critical metabolic condition is required for its validity?",
+      "back": "<strong>Principle:</strong> Indirect calorimetry estimates energy expenditure by measuring the respiratory exchange of oxygen (VO<sub>2</sub>) and carbon dioxide (VCO<sub>2</sub>) at the lungs, which normally equals cellular usage and production by tissues.<br><br><strong>Critical Requirement:</strong> Energy production must be <strong>almost completely oxidative (aerobic)</strong>. If significant ATP is produced anaerobically, respiratory gases do not capture total energy liberation, underestimating true energy expenditure."
+    },
+    {
+      "id": "5.1-05",
+      "tag": "The Haldane Transformation",
+      "reference": "Section 5.1",
+      "front": "Why is inspired air volume (V<sub>I</sub>) not always equal to expired air volume (V<sub>E</sub>), and how does the <strong>Haldane transformation</strong> resolve this?",
+      "back": "V<sub>I</sub> equals V<sub>E</sub> only when oxygen consumed equals carbon dioxide produced (VO<sub>2</sub> = VCO<sub>2</sub>). When VO<sub>2</sub> &gt; VCO<sub>2</sub> (fat oxidation), V<sub>I</sub> &gt; V<sub>E</sub>; when VCO<sub>2</sub> &gt; VO<sub>2</sub> (hyperventilation/intense exercise), V<sub>E</sub> &gt; V<sub>I</sub>.<br><br><strong>Haldane Transformation:</strong> Because molecular nitrogen (N<sub>2</sub>) is physiologically inert, the volume of nitrogen inspired equals the volume of nitrogen expired:<ul><li><strong>V<sub>I</sub> x F<sub>I</sub>N<sub>2</sub> = V<sub>E</sub> x F<sub>E</sub>N<sub>2</sub></strong></li><li>Solving for V<sub>I</sub>: <strong>V<sub>I</sub> = (V<sub>E</sub> x F<sub>E</sub>N<sub>2</sub>) / F<sub>I</sub>N<sub>2</sub></strong></li></ul>This allows accurate calculation of VO<sub>2</sub> using only expired gas measurements."
+    },
+    {
+      "id": "5.1-06",
+      "tag": "Gas Volume Standardization",
+      "reference": "Section 5.1",
+      "front": "Why must respiratory gas volumes measured at <strong>BTPS</strong> be converted to <strong>STPD</strong> conditions?",
+      "back": "Expired air is measured at <strong>BTPS</strong>: Body Temperature (37 °C), Ambient Barometric Pressure, and Saturated with water vapor. Gas volumes expand and contract with temperature and pressure differences.<br><br>Converting to <strong>STPD</strong>: Standard Temperature (0 °C / 273 K), Standard Pressure (760 mmHg), and Dry equivalent (zero water vapor) eliminates ambient altitude and weather artifacts, ensuring that gas measurements reflect actual molar quantities of metabolized oxygen."
+    },
+    {
+      "id": "5.1-07",
+      "tag": "Respiratory Exchange Ratio (RER)",
+      "reference": "Section 5.1",
+      "front": "What is the <strong>Respiratory Exchange Ratio (RER)</strong>, and why does it differ between <strong>glucose</strong> and <strong>palmitic acid</strong>?",
+      "back": "<strong>RER = VCO<sub>2</sub> / VO<sub>2</sub></strong> (ratio of CO<sub>2</sub> released to O<sub>2</sub> consumed at the lungs). It reflects fuel substrate mixture due to differing chemical stoichiometry:<ul><li><strong>Glucose (Carbohydrate):</strong> C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6 O<sub>2</sub> &rarr; 6 CO<sub>2</sub> + 6 H<sub>2</sub>O + 32 ATP &rarr; <strong>RER = 6 / 6 = 1.00</strong>.</li><li><strong>Palmitic Acid (Fat):</strong> C<sub>16</sub>H<sub>32</sub>O<sub>2</sub> + 23 O<sub>2</sub> &rarr; 16 CO<sub>2</sub> + 16 H<sub>2</sub>O + 129 ATP &rarr; <strong>RER = 16 / 23 = 0.70</strong>.</li></ul>Fats contain fewer oxygen atoms relative to carbon and hydrogen, requiring substantially more oxygen per molecule combusted."
+    },
+    {
+      "id": "5.1-08",
+      "tag": "Caloric Equivalents of Oxygen",
+      "reference": "Section 5.1",
+      "front": "How much energy (in <strong>kcal per liter of O<sub>2</sub></strong>) is liberated during the oxidation of pure carbohydrate versus pure fat?",
+      "back": "The caloric yield per liter of oxygen consumed depends on the substrate:<ul><li><strong>Pure Carbohydrate:</strong> Liberates <strong>5.05 kcal/L O<sub>2</sub></strong> (~6.3 ATP per O<sub>2</sub> consumed).</li><li><strong>Pure Fat:</strong> Liberates <strong>4.69 kcal/L O<sub>2</sub></strong> (~5.6 ATP per O<sub>2</sub> consumed).</li><li><strong>Pure Protein:</strong> Liberates <strong>4.46 kcal/L O<sub>2</sub></strong>.</li></ul>Carbohydrate oxidation is more oxygen-efficient than fat oxidation, yielding ~7.7% more energy per liter of oxygen consumed."
+    },
+    {
+      "id": "5.1-09",
+      "tag": "Limitations of RER",
+      "reference": "Section 5.1",
+      "front": "Why does RER exceed <strong>1.00</strong> during exhaustive exercise, and what is the <strong>nonprotein RER</strong> assumption?",
+      "back": "<ul><li><strong>RER &gt; 1.00:</strong> Near or above the lactate threshold, blood lactic acid accumulates. Bicarbonate buffers excess hydrogen ions (H<sup>+</sup> + HCO<sub>3</sub><sup>-</sup> &harr; H<sub>2</sub>CO<sub>3</sub> &harr; H<sub>2</sub>O + CO<sub>2</sub>), releasing large volumes of non-metabolic CO<sub>2</sub> that drives RER to 1.10–1.25.</li><li><strong>Nonprotein RER:</strong> Protein is not completely oxidized in the body; its nitrogen is excreted in urine as urea. Because nitrogen is not exhaled, RER ignores protein oxidation. This assumption introduces minimal error during short exercise, but protein can contribute up to 5%–10% of energy during prolonged multi-hour endurance bouts.</li><li><strong>Gluconeogenesis:</strong> Hepatic glucose synthesis from fats/amino acids drops RER below 0.70.</li></ul>"
+    },
+    {
+      "id": "5.1-10",
+      "tag": "Doubly Labeled Water Technique",
+      "reference": "Section 5.1",
+      "front": "How does the <strong>doubly labeled water</strong> technique determine free-living daily energy expenditure over days to weeks?",
+      "back": "The subject drinks water labeled with two stable, nonradioactive isotopes: <strong>deuterium (<sup>2</sup>H)</strong> and <strong>oxygen-18 (<sup>18</sup>O)</strong>:<ul><li><strong>Deuterium (<sup>2</sup>H):</strong> Equilibrates in total body water and exits exclusively as water (H<sub>2</sub>O).</li><li><strong>Oxygen-18 (<sup>18</sup>O):</strong> Equilibrates in both body water and the bicarbonate pool, exiting as both water (H<sub>2</sub>O) and carbon dioxide (CO<sub>2</sub>).</li><li><strong>Calculation:</strong> The difference in elimination rates (k<sub>18O</sub> - k<sub>2H</sub>) reflects total metabolic CO<sub>2</sub> production, which converts to daily caloric expenditure with <strong>&gt;98% accuracy</strong>.</li></ul><em>Limitation:</em> Slow isotope turnover requires 1 to 3 weeks of measurement, making it unsuitable for acute, minute-by-minute exercise monitoring."
+    }
+  ]
+}

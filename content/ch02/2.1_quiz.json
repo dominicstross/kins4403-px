@@ -1,0 +1,503 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why is dietary food not utilized directly by contracting skeletal muscle cells to perform biological work?",
+        "opts": [
+          "Molecular bonds in food nutrients are relatively weak and must be chemically cleaved and trapped into high-energy ATP",
+          "Nutrients contain too much nitrogen to cross the muscle sarcolemma directly",
+          "Food molecules can only be oxidized inside red blood cells before entering muscle tissue",
+          "Dietary nutrients are converted exclusively into body heat rather than mechanical energy"
+        ],
+        "correct": 0,
+        "rationale": "Substrates are held together by relatively weak chemical bonds that release modest energy when cleaved individually. Consequently, cells chemically liberate this energy to synthesize the high-energy compound adenosine triphosphate (ATP), which directly powers cellular work."
+      },
+      {
+        "id": 2,
+        "q": "Under resting conditions, from which primary fuel sources does the human body derive its metabolic energy requirements?",
+        "opts": [
+          "Almost equally from the breakdown of carbohydrates (~50%) and fats (~50%)",
+          "Exclusively from skeletal muscle glycogen stores (100%)",
+          "Predominantly from the deamination and oxidation of amino acids (>75%)",
+          "Exclusively from intramuscular triglyceride stores (100%)"
+        ],
+        "correct": 0,
+        "rationale": "At rest, the energy that the body needs is derived almost equally from the catabolism of carbohydrates and fats. Protein provides negligible metabolic energy under resting conditions."
+      },
+      {
+        "id": 3,
+        "q": "During intense, short-duration muscular effort (such as sprinting or heavy lifting), how does metabolic substrate reliance shift?",
+        "opts": [
+          "More carbohydrate is utilized, with less reliance on fat to generate ATP",
+          "Fat oxidation increases to supply over 90% of cellular ATP",
+          "Protein catabolism becomes the primary substrate for rapid cross-bridge cycling",
+          "Substrate utilization ceases entirely and the muscle relies only on free extracellular oxygen"
+        ],
+        "correct": 0,
+        "rationale": "During intense, short-duration muscular effort, more carbohydrate is used, with less reliance on fat to generate ATP, because carbohydrate can generate ATP at a much faster rate via glycolysis."
+      },
+      {
+        "id": 4,
+        "q": "All dietary carbohydrates are ultimately converted into which simple six-carbon sugar for transport through the blood?",
+        "opts": [
+          "Glucose",
+          "Fructose",
+          "Galactose",
+          "Sucrose"
+        ],
+        "correct": 0,
+        "rationale": "All ingested carbohydrates are ultimately converted into the simple six-carbon sugar, glucose, a monosaccharide transported through the blood to all body tissues."
+      },
+      {
+        "id": 5,
+        "q": "Under resting conditions, how is carbohydrate stored within skeletal muscle and the liver?",
+        "opts": [
+          "As glycogen, a complex polysaccharide composed of multiple linked sugar molecules",
+          "As free glucose dissolved in large lipid droplets",
+          "As triglycerides bonded to glycerol molecules",
+          "As polypeptide chains stored in cell nuclei"
+        ],
+        "correct": 0,
+        "rationale": "Under resting conditions, ingested carbohydrate is stored in muscles and the liver in the form of a more complex polysaccharide (multiple linked sugar molecules), glycogen."
+      },
+      {
+        "id": 6,
+        "q": "What is the primary physiological distinction between glycogen stored in skeletal muscle versus glycogen stored in the liver?",
+        "opts": [
+          "Liver glycogen can be converted back to glucose and released into the blood, whereas muscle glycogen is used locally to form ATP",
+          "Muscle glycogen can be released directly into the bloodstream to feed the brain, whereas liver glycogen cannot",
+          "Muscle glycogen consists of amino acids, whereas liver glycogen consists of free fatty acids",
+          "Liver glycogen is inexhaustible, whereas muscle glycogen is depleted within 5 seconds"
+        ],
+        "correct": 0,
+        "rationale": "Glycogen stored in muscle cells is trapped locally in the cytoplasm until those cells use it to form ATP. The glycogen stored in the liver is converted back to glucose as needed and transported by the blood to active tissues to maintain blood glucose homeostasis."
+      },
+      {
+        "id": 7,
+        "q": "Why does severe whole-body carbohydrate depletion lead to negative cognitive and central nervous system effects?",
+        "opts": [
+          "Carbohydrates are the only energy source utilized by brain tissue under normal conditions",
+          "The brain relies exclusively on free fatty acids which become toxic during glycogen depletion",
+          "Carbohydrate depletion causes brain tissue to convert entirely into structural phospholipids",
+          "Lack of carbohydrate causes muscle fibers to pump excess nitrogen into cerebral circulation"
+        ],
+        "correct": 0,
+        "rationale": "Carbohydrates are the only energy source utilized by brain tissue; therefore, severe carbohydrate depletion and hypoglycemia produce adverse cognitive symptoms and central fatigue."
+      },
+      {
+        "id": 8,
+        "q": "Which factor directly limits continuous, high-intensity exercise performance when dietary carbohydrate intake is inadequate?",
+        "opts": [
+          "Limited muscle and liver glycogen stores that can become depleted",
+          "The complete exhaustion of total body adipose tissue reserves within 15 minutes",
+          "Excessive accumulation of dietary starches in active motor neurons",
+          "The immediate breakdown of all cellular phospholipids in peripheral nerves"
+        ],
+        "correct": 0,
+        "rationale": "Liver and muscle glycogen stores are strictly limited and can be depleted during prolonged, intense exercise, especially if the diet contains an insufficient amount of carbohydrate to replenish reserves."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe how substrate utilization varies with exercise intensity and duration? (Select all that apply)",
+        "opts": [
+          "At rest, energy needs are met almost equally from carbohydrates and fats",
+          "Intense, short-duration muscular effort relies more on carbohydrate with less reliance on fat",
+          "Longer, less intense exercise utilizes carbohydrate and fat for sustained energy production",
+          "Proteins serve as the primary fuel source for sprint exercise lasting under 10 seconds"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The text states that at rest energy is derived almost equally from carbohydrates and fats; intense short effort relies more on carbohydrate; longer less intense effort uses both carbohydrate and fat; proteins usually provide little energy for metabolism."
+      },
+      {
+        "id": 2,
+        "q": "Which characteristics correctly define glucose and its storage as glycogen? (Select all that apply)",
+        "opts": [
+          "Glucose is a simple six-carbon sugar and monosaccharide",
+          "Glycogen is a complex polysaccharide made of multiple linked sugar molecules",
+          "Muscle glycogen is stored in the cytoplasm of muscle cells",
+          "Liver glycogen is converted back to glucose as needed to maintain blood glucose levels"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All listed statements are explicitly stated in section 2.1: glucose is a six-carbon monosaccharide; glycogen is a complex polysaccharide; muscle glycogen is stored in muscle cell cytoplasm; liver glycogen is converted to glucose and released into blood."
+      },
+      {
+        "id": 3,
+        "q": "What are the physiological consequences of depleting body carbohydrate reserves? (Select all that apply)",
+        "opts": [
+          "Muscles are deprived of their primary high-intensity energy source",
+          "Negative cognitive effects manifest because brain tissue relies exclusively on carbohydrates",
+          "Fat oxidation completely ceases and cannot produce any ATP under any circumstances",
+          "Athletes experience severe fatigue during prolonged, intense muscular exercise"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Depleting carbohydrate reserves deprives muscles of their primary energy source, impairs brain function causing negative cognitive effects, and triggers fatigue. Fat oxidation continues (though at a limited rate)."
+      },
+      {
+        "id": 4,
+        "q": "Which elements primarily compose dietary energy substrates according to textbook section 2.1? (Select all that apply)",
+        "opts": [
+          "Carbon",
+          "Hydrogen",
+          "Oxygen",
+          "Nitrogen (in the case of protein)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Substrates are composed primarily of carbon, hydrogen, oxygen, and (in the case of protein) nitrogen."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Food is utilized directly by cell organelles to perform muscular contraction without being converted into ATP.",
+        "ans": false,
+        "feedback": "False. Food is not used directly for cellular operations. The energy in food molecular bonds is released within cells and stored as adenosine triphosphate (ATP)."
+      },
+      {
+        "id": 2,
+        "q": "At rest, the body derives its energy almost equally from the breakdown of carbohydrates and fats.",
+        "ans": true,
+        "feedback": "True. Under resting conditions, the energy the body needs is derived almost equally from carbohydrate and fat catabolism (~50/50 split)."
+      },
+      {
+        "id": 3,
+        "q": "Muscle glycogen can be released directly into the systemic bloodstream as free glucose to nourish the brain during exercise.",
+        "ans": false,
+        "feedback": "False. Glycogen stored in muscle cells is used locally within those cells to form ATP; only liver glycogen is converted back to glucose and transported in the blood to active tissues."
+      },
+      {
+        "id": 4,
+        "q": "Under normal physiological conditions, carbohydrates are the only energy source utilized by brain tissue.",
+        "ans": true,
+        "feedback": "True. The textbook explicitly states that carbohydrates are the only energy source utilized by brain tissue; therefore, severe carbohydrate depletion produces negative cognitive effects."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "All dietary carbohydrates are ultimately converted into the simple six-carbon sugar **glucose**, which is stored in muscles and the liver as **glycogen**.",
+        "targets": [
+          "glucose",
+          "glycogen"
+        ],
+        "optionsBank": [
+          "glucose",
+          "glycogen",
+          "glycerol",
+          "triglyceride",
+          "sucrose"
+        ],
+        "hint": "Identify the circulating six-carbon monosaccharide and its storage polysaccharide form."
+      },
+      {
+        "id": 2,
+        "statement": "At rest, energy is derived almost equally from **carbohydrates** and **fats**, while intense effort relies predominantly on carbohydrates.",
+        "targets": [
+          "carbohydrates",
+          "fats"
+        ],
+        "optionsBank": [
+          "carbohydrates",
+          "fats",
+          "proteins",
+          "amino acids",
+          "phospholipids"
+        ],
+        "hint": "Identify the two primary energy substrates that contribute almost equally to resting metabolism."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why dietary carbohydrates, fats, and proteins cannot be used directly to power muscular contraction, and describe how cellular bioenergetics overcomes this limitation.",
+        "model": "Substrates from food are composed of carbon, hydrogen, oxygen, and nitrogen held together by relatively weak chemical bonds that release modest energy when broken individually. Because of this, food cannot be used directly for cellular operations or muscular contraction. Instead, cells enzymatically release the chemical energy within food bonds and capture it to synthesize adenosine triphosphate (ATP). ATP then serves as the immediate high-energy phosphate compound that directly fuels cross-bridge cycling and cellular work.",
+        "criteria": [
+          "State that food molecular bonds are relatively weak and cannot be used directly for cellular work.",
+          "Explain that energy from cleaved bonds is captured to synthesize adenosine triphosphate (ATP).",
+          "Identify ATP as the high-energy compound that directly fuels cellular operations."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the functional role and metabolic fate of muscle glycogen versus liver glycogen during exercise, and explain why carbohydrate depletion causes cognitive decline.",
+        "model": "Carbohydrates are stored as glycogen in both skeletal muscle and the liver. Muscle glycogen is stored in the cytoplasm of muscle cells and is metabolized locally to generate ATP for muscular contractions; it cannot be released into the blood. In contrast, liver glycogen is broken down into glucose and transported via the bloodstream to maintain blood glucose levels and supply active tissues. Glycogen stores are strictly limited. Because carbohydrates are the exclusive energy source utilized by brain tissue under normal conditions, severe carbohydrate depletion deprives neurons of fuel, resulting in negative cognitive effects and central fatigue.",
+        "criteria": [
+          "Differentiate muscle glycogen (used locally within muscle cells for ATP) from liver glycogen (converted to glucose and released into blood).",
+          "Identify that muscle and liver glycogen stores are finite and can be depleted during prolonged exercise.",
+          "Explain that the brain relies exclusively on carbohydrate, so severe depletion causes negative cognitive symptoms."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What must occur before a stored triglyceride can be utilized by muscle cells to synthesize ATP?",
+        "opts": [
+          "It must be broken down into its basic components: glycerol and free fatty acids (FFAs)",
+          "It must be converted into glycogen within the liver",
+          "It must bind directly to nitrogen to form structural amino acids",
+          "It must be converted into cholesterol inside red blood cells"
+        ],
+        "correct": 0,
+        "rationale": "Fat is stored as complex triglycerides. Before it can be used for cellular metabolism to form ATP, it must be reduced to its basic components: glycerol and free fatty acids (FFAs). Only FFAs are used to form ATP."
+      },
+      {
+        "id": 2,
+        "q": "How does the caloric energy yield per gram of fat compare to that of carbohydrate?",
+        "opts": [
+          "Fat yields substantially more energy (9.4 kcal/g) than carbohydrate (4.1 kcal/g)",
+          "Carbohydrate yields substantially more energy (9.4 kcal/g) than fat (4.1 kcal/g)",
+          "Fat and carbohydrate yield identical caloric energy (4.1 kcal/g each)",
+          "Fat yields 15.0 kcal/g while carbohydrate yields 0.5 kcal/g"
+        ],
+        "correct": 0,
+        "rationale": "Substantially more energy is derived from breaking down a gram of fat (9.4 kcal/g) than from the same amount of carbohydrate (4.1 kcal/g)."
+      },
+      {
+        "id": 3,
+        "q": "Despite fat possessing more than twice the caloric density of carbohydrate, why can it not support high-intensity muscular activity?",
+        "opts": [
+          "The rate of energy release from fat is too slow to meet the heavy energy demands of intense exercise",
+          "Fat oxidation produces toxic ammonia that shuts down actin-myosin cross-bridges",
+          "Fat cannot cross cellular membranes under any physiological conditions",
+          "Fat breakdown requires zero oxygen and therefore cannot produce ATP"
+        ],
+        "correct": 0,
+        "rationale": "Nonetheless, the rate of energy release from fat is too slow to meet all of the energy demands of intense muscular activity."
+      },
+      {
+        "id": 4,
+        "q": "How do whole-body fat stores compare between a lean person (12% body fat) and an average middle-aged adult with more adiposity?",
+        "opts": [
+          "Fat stores in the middle-aged adult are approximately twice as large, whereas carbohydrate stores are about the same",
+          "Both individuals possess identical fat and carbohydrate stores",
+          "The middle-aged adult has twice the carbohydrate stores and half the fat stores",
+          "Carbohydrate stores expand five-fold with age while fat stores disappear"
+        ],
+        "correct": 0,
+        "rationale": "For the average middle-aged adult with more body fat (adipose tissue), fat stores are approximately twice as large as in a lean person (12% body fat), whereas carbohydrate stores remain about the same."
+      },
+      {
+        "id": 5,
+        "q": "Which class of non-energy-producing lipids serves as a key structural component of all cell membranes and forms protective sheaths around large nerves?",
+        "opts": [
+          "Phospholipids",
+          "Triglycerides",
+          "Free fatty acids",
+          "Amino acids"
+        ],
+        "correct": 0,
+        "rationale": "Phospholipids are a key structural component of all cell membranes and form protective sheaths around some large nerves."
+      },
+      {
+        "id": 6,
+        "q": "Which non-energy lipids are found in cell membranes and function as biological hormones or hormone precursors, such as estrogen and testosterone?",
+        "opts": [
+          "Steroids",
+          "Triglycerides",
+          "Polysaccharides",
+          "Free fatty acids"
+        ],
+        "correct": 0,
+        "rationale": "Steroids are found in cell membranes and also function as hormones or as building blocks of hormones such as estrogen and testosterone."
+      },
+      {
+        "id": 7,
+        "q": "What is the term for the biochemical process by which protein or fat is converted into glucose?",
+        "opts": [
+          "Gluconeogenesis",
+          "Lipogenesis",
+          "Glycogenolysis",
+          "Beta-oxidation"
+        ],
+        "correct": 0,
+        "rationale": "The process by which protein or fat is converted into glucose is called gluconeogenesis."
+      },
+      {
+        "id": 8,
+        "q": "How much energy can protein supply during prolonged endurance exercise, and what is its caloric yield per gram?",
+        "opts": [
+          "Up to 5% to 10% of energy; yields about 4.1 kcal/g",
+          "Over 50% of energy; yields 9.4 kcal/g",
+          "0% of energy under all conditions; yields 0 kcal/g",
+          "Exactly 100% of energy; yields 20.0 kcal/g"
+        ],
+        "correct": 0,
+        "rationale": "Protein can supply up to 5% or 10% of the energy needed to sustain prolonged exercise. A gram of protein yields about 4.1 kcal."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements regarding fat as an energy substrate are accurate according to textbook section 2.1? (Select all that apply)",
+        "opts": [
+          "Fats provide a large portion of energy during prolonged, less intense exercise",
+          "Body stores of potential energy in fat are substantially larger than carbohydrate reserves",
+          "A gram of fat yields 9.4 kcal, compared to 4.1 kcal for carbohydrate",
+          "Only free fatty acids (FFAs) cleaved from triglycerides are used to form ATP"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements are explicitly stated in section 2.1: fat provides energy during prolonged less intense exercise; fat reserves are much larger; fat yields 9.4 kcal/g vs 4.1 kcal/g; and only FFAs form ATP."
+      },
+      {
+        "id": 2,
+        "q": "Which non-energy-producing functions of lipids are highlighted in the textbook? (Select all that apply)",
+        "opts": [
+          "Phospholipids form structural components of all cell membranes",
+          "Phospholipids form protective insulating sheaths around large nerves",
+          "Steroids function as hormones such as estrogen and testosterone",
+          "Steroids serve as structural building blocks of cell membranes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Phospholipids form cell membranes and protective nerve sheaths; steroids are found in cell membranes and function as hormones or hormone precursors like estrogen and testosterone."
+      },
+      {
+        "id": 3,
+        "q": "Which metabolic processes describe the conversion of protein into alternative fuel substrates? (Select all that apply)",
+        "opts": [
+          "Gluconeogenesis converts protein (amino acids) or fat into glucose",
+          "Lipogenesis converts protein into fatty acids",
+          "In severe energy depletion or starvation, protein may be used to generate FFAs",
+          "Protein is converted directly into glycogen without undergoing any chemical breakdown"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Gluconeogenesis converts protein/fat to glucose; lipogenesis converts protein into fatty acids; in severe depletion/starvation protein can generate FFAs. Protein must be broken down to amino acids and cannot convert directly to glycogen."
+      },
+      {
+        "id": 4,
+        "q": "Which characteristics correctly describe protein utilization in human bioenergetics? (Select all that apply)",
+        "opts": [
+          "Only the most basic units\u2014amino acids\u2014can be used for energy",
+          "A gram of protein yields approximately 4.1 kcal",
+          "Protein supplies up to 5% to 10% of energy during prolonged exercise",
+          "Proteins normally serve vital functions as enzymes and structural building blocks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 2.1 confirms that amino acids are the basic units used for energy; 1 g yields 4.1 kcal; protein supplies up to 5% to 10% in prolonged exercise; and proteins normally serve as enzymes and structural building blocks."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A gram of dietary fat yields substantially more energy (9.4 kcal/g) than a gram of carbohydrate (4.1 kcal/g).",
+        "ans": true,
+        "feedback": "True. Fat yields 9.4 kcal per gram, more than double the 4.1 kcal per gram derived from carbohydrate."
+      },
+      {
+        "id": 2,
+        "q": "The rate of energy release from fat is fast enough to easily meet all the energy demands of near-maximal sprint activity.",
+        "ans": false,
+        "feedback": "False. The textbook explicitly states that the rate of energy release from fat is too slow to meet all the energy demands of intense muscular activity."
+      },
+      {
+        "id": 3,
+        "q": "Gluconeogenesis is the biological process by which protein or fat is converted into glucose.",
+        "ans": true,
+        "feedback": "True. Gluconeogenesis is defined as the process by which protein or fat is converted into glucose."
+      },
+      {
+        "id": 4,
+        "q": "Proteins normally serve as the primary source of metabolic energy at rest and during light exercise.",
+        "ans": false,
+        "feedback": "False. Proteins usually provide little energy for metabolism, serving primarily as enzymes and structural building blocks; at rest, energy is derived almost equally from carbohydrates and fats."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Before fat can form ATP, complex triglycerides must be broken down into glycerol and **free fatty acids**, yielding **9.4 kcal/g** of energy.",
+        "targets": [
+          "free fatty acids",
+          "9.4 kcal/g"
+        ],
+        "optionsBank": [
+          "free fatty acids",
+          "9.4 kcal/g",
+          "amino acids",
+          "4.1 kcal/g",
+          "phospholipids"
+        ],
+        "hint": "Identify the basic fat components used to synthesize ATP and fat's caloric density."
+      },
+      {
+        "id": 2,
+        "statement": "The process of converting protein or fat into glucose is called **gluconeogenesis**, whereas converting protein into fatty acids is termed **lipogenesis**.",
+        "targets": [
+          "gluconeogenesis",
+          "lipogenesis"
+        ],
+        "optionsBank": [
+          "gluconeogenesis",
+          "lipogenesis",
+          "glycogenolysis",
+          "glycolysis",
+          "beta-oxidation"
+        ],
+        "hint": "Identify the term for glucose creation from non-carbohydrates and fatty acid creation from protein."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the fat paradox: why do human fat stores provide an almost limitless source of potential energy, yet fail to support high-intensity athletic performance?",
+        "model": "Fat provides 9.4 kcal/g, more than twice the energy density of carbohydrate (4.1 kcal/g), and total body adipose stores are substantially larger than carbohydrate reserves in terms of weight and potential energy. In a lean person (12% body fat), fat reserves represent tens of thousands of kilocalories, and in middle-aged adults with more adiposity, fat stores are twice as large. However, before fat can be used, triglycerides must be cleaved into glycerol and free fatty acids (FFAs). The rate of energy release from fat oxidation is too slow to match the rapid ATP resynthesis demanded during intense muscular effort, forcing active muscle fibers to rely on carbohydrates.",
+        "criteria": [
+          "Cite caloric densities (9.4 kcal/g for fat vs. 4.1 kcal/g for carbohydrate).",
+          "Contrast whole-body fat storage capacity (substantially larger than limited carbohydrate reserves).",
+          "Explain that the rate of energy release from fat is too slow to meet the demands of intense muscular activity."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Identify two classes of non-energy-producing lipids and explain the metabolic conditions under which protein is utilized as a fuel substrate.",
+        "model": "The two classes of non-energy lipids are phospholipids (which form structural cell membranes and protective sheaths around large nerves) and steroids (which reside in cell membranes and function as hormones like estrogen and testosterone). Protein normally provides little metabolic energy, serving primarily as enzymes and structural tissue. However, during prolonged exercise, protein oxidation can increase to supply up to 5% to 10% of total energy. In severe energy depletion or starvation, protein is converted into glucose via gluconeogenesis or into fatty acids via lipogenesis. A gram of protein yields about 4.1 kcal.",
+        "criteria": [
+          "Identify phospholipids (cell membranes and nerve sheaths) and steroids (cell membranes and hormones like estrogen/testosterone).",
+          "Define gluconeogenesis (protein/fat to glucose) and lipogenesis (protein to fatty acids).",
+          "State that protein yields ~4.1 kcal/g and supplies up to 5% to 10% of energy during prolonged exercise or starvation."
+        ]
+      }
+    ]
+  }
+}

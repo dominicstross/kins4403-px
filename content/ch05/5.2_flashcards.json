@@ -1,0 +1,76 @@
+{
+  "chapterId": "5.2",
+  "title": "5.2 Energy Expenditure at Rest and During Exercise",
+  "cards": [
+    {
+      "id": "5.2-01",
+      "tag": "Resting Metabolism",
+      "reference": "Section 5.2",
+      "front": "What is the baseline <strong>resting oxygen consumption (VO<sub>2</sub>)</strong> of an average adult, and how is 24-hour resting caloric expenditure calculated?",
+      "back": "Under quiet resting conditions, an average healthy adult consumes approximately <strong>0.3 L of O<sub>2</sub>/min</strong> (300 mL/min). Assuming a mixed diet with an RER of 0.80 (4.80 kcal/L O<sub>2</sub>), 24-hour resting expenditure is calculated as:<ul><li>432 L O<sub>2</sub>/day x 4.80 kcal/L O<sub>2</sub> = <strong>2,074 kcal/day</strong>.</li></ul>This value reflects the resting energy demand of a standard 70 kg individual, excluding daily physical activity or exercise."
+    },
+    {
+      "id": "5.2-02",
+      "tag": "Basal vs. Resting Metabolism",
+      "reference": "Section 5.2",
+      "front": "What clinical laboratory conditions are required to determine a true <strong>Basal Metabolic Rate (BMR)</strong>, and how does it compare to <strong>Resting Metabolic Rate (RMR)</strong>?",
+      "back": "True <strong>BMR</strong> reflects the absolute minimum energy needed for vegetative physiological functions, measured under strict criteria:<ul><li>In a supine position in a <strong>thermoneutral environment</strong>.</li><li>Immediately upon waking following at least <strong>8 hours of sleep</strong>.</li><li>After at least <strong>12 hours of fasting</strong>.</li></ul><strong>RMR</strong> is evaluated after 4 to 6 hours of fasting without overnight laboratory sleep. RMR is typically <strong>5% to 10% higher than BMR</strong>, with values ranging between 1,200 and 2,400 kcal/day."
+    },
+    {
+      "id": "5.2-03",
+      "tag": "Metabolic Determinants",
+      "reference": "Section 5.2",
+      "front": "What is the single most powerful biological determinant of resting metabolism, and what additional factors modulate <strong>BMR and RMR</strong>?",
+      "back": "The primary biological determinant is <strong>fat-free mass (FFM)</strong>, because skeletal muscle and visceral organs are far more metabolically active than adipose tissue. Additional modulators include:<ul><li><strong>Body Surface Area:</strong> Greater surface area increases environmental heat dissipation, elevating BMR.</li><li><strong>Age:</strong> BMR decreases with age due to progressive sarcopenic loss of FFM.</li><li><strong>Core Temperature:</strong> Metabolic rate increases ~13% per 1\u00b0C elevation in body temperature (Q<sub>10</sub> effect).</li><li><strong>Hormones:</strong> Thyroxine from the thyroid and epinephrine from the adrenal medulla significantly elevate BMR.</li></ul>"
+    },
+    {
+      "id": "5.2-04",
+      "tag": "Submaximal Kinetics",
+      "reference": "Section 5.2",
+      "front": "What oxygen uptake response occurs during constant-power submaximal exercise performed <strong>below the lactate threshold</strong>?",
+      "back": "During submaximal exercise below the lactate threshold, oxygen uptake (VO<sub>2</sub>) increases rapidly from rest and attains a stable <strong>steady-state within 1 to 2 minutes</strong>. At power outputs below the lactate threshold, this steady-state VO<sub>2</sub> maintains an exact <strong>linear relationship with mechanical power output</strong> and work rate."
+    },
+    {
+      "id": "5.2-05",
+      "tag": "Non-Steady-State Kinetics",
+      "reference": "Section 5.2",
+      "front": "What is the <strong>slow component of oxygen uptake kinetics</strong>, and what physiological mechanism causes it?",
+      "back": "The slow component is a progressive upward drift in oxygen consumption over time during constant-power exercise performed <strong>above the lactate threshold</strong>, preventing a clean steady-state VO<sub>2</sub>. The primary physiological mechanism is an altered motor unit recruitment pattern: as oxidative Type I fibers fatigue, the central nervous system progressively recruits less metabolically efficient <strong>Type II (fast-twitch) muscle fibers</strong>, which require more oxygen per unit of power output."
+    },
+    {
+      "id": "5.2-06",
+      "tag": "Non-Steady-State Kinetics",
+      "reference": "Section 5.2",
+      "front": "How does <strong>oxygen drift (VO<sub>2</sub> drift)</strong> differ physiologically from the slow component of VO<sub>2</sub> kinetics?",
+      "back": "Unlike the slow component (which occurs rapidly above lactate threshold), <strong>VO<sub>2</sub> drift</strong> is a subtle, gradual increase in oxygen uptake during prolonged constant-power exercise performed <strong>well below the lactate threshold</strong> (e.g., exercise > 60 min). It is primarily driven by progressive elevations in <strong>core body temperature</strong>, the increased energetic cost of <strong>pulmonary ventilation</strong>, and rising concentrations of <strong>circulating catecholamines</strong>."
+    },
+    {
+      "id": "5.2-07",
+      "tag": "Maximal Aerobic Capacity",
+      "reference": "Section 5.2",
+      "front": "What is the definitive laboratory criterion for confirming <strong>maximal oxygen uptake (VO<sub>2max</sub>)</strong>, and how does it differ from <strong>peak oxygen uptake (VO<sub>2peak</sub>)</strong>?",
+      "back": "The definitive criterion for a true VO<sub>2max</sub> is an <strong>oxygen consumption plateau</strong> (an increase in VO<sub>2</sub> of &le; 150 mL/min) despite an increase in exercise workload. <strong>VO<sub>2peak</sub></strong> is the highest oxygen uptake achieved during a test when volitional fatigue, acute dyspnea, or localized muscle fatigue terminates the test before a plateau occurs (e.g., a marathon runner halting on a cycle ergometer due to localized quadriceps fatigue)."
+    },
+    {
+      "id": "5.2-08",
+      "tag": "Anaerobic Energy Dynamics",
+      "reference": "Section 5.2",
+      "front": "What is the <strong>oxygen deficit</strong> incurred at exercise onset, and how do active muscle fibers regenerate ATP during this transition?",
+      "back": "The oxygen deficit is the difference between the total oxygen required for a given exercise intensity and the actual oxygen delivered during the initial lag phase before steady state is achieved (1 to 2 minutes). During this transition, contracting muscles regenerate ATP anaerobically by cleaving <strong>phosphocreatine (PCr)</strong> via creatine kinase and accelerating <strong>anaerobic glycolysis</strong>."
+    },
+    {
+      "id": "5.2-09",
+      "tag": "Recovery Metabolism",
+      "reference": "Section 5.2",
+      "front": "What is <strong>Excess Postexercise Oxygen Consumption (EPOC)</strong>, and why is the classical 'oxygen debt' theory considered overly simplistic?",
+      "back": "<strong>EPOC</strong> is the elevated volume of oxygen consumed during recovery above resting baseline. The classical theory attributed recovery solely to rebuilding ATP/PCr (fast component) and clearing lactate (slow component). Modern exercise science shows EPOC is multi-factorial, driven by:<ul><li>Replenishing oxygen bound to <strong>hemoglobin and myoglobin</strong>.</li><li>Elevated <strong>core body temperature</strong> accelerating mitochondrial enzyme kinetics (Q<sub>10</sub> effect).</li><li>Elevated <strong>cardiorespiratory work</strong> of the heart and respiratory muscles clearing CO<sub>2</sub>.</li><li>Sustained elevations in <strong>circulating catecholamines</strong>.</li><li>Active calcium pumping by sarcoplasmic reticulum Ca<sup>2+</sup>-ATPase.</li></ul>"
+    },
+    {
+      "id": "5.2-10",
+      "tag": "Endurance Performance",
+      "reference": "Section 5.2",
+      "front": "What is the <strong>lactate threshold (LT)</strong>, and what are the four primary characteristics of successful endurance athletes ranked in order of importance?",
+      "back": "<strong>Lactate threshold</strong> is the exercise intensity where the rate of lactate production exceeds the rate of systemic lactate clearance, occurring at 50% to 60% of VO<sub>2max</sub> in untrained adults and 70% to 80% in elite athletes. The four primary characteristics of successful endurance athletes, in hierarchical order, are:<ul><li><strong>1. High VO<sub>2max</sub>:</strong> Establishes the prerequisite aerobic ceiling.</li><li><strong>2. High Lactate Threshold (% VO<sub>2max</sub>):</strong> Dictates sustainable fractional utilization at race pace.</li><li><strong>3. High Economy of Effort:</strong> Minimizes oxygen and caloric cost per unit distance.</li><li><strong>4. High Percentage of Type I Muscle Fibers:</strong> Enhances mitochondrial enzyme density and fatigue resistance.</li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="figure">
+  <title>Glucose vs. Palmitic Acid Oxidation — Energy Expenditure &amp; RER Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Roboto+Mono:wght@100..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces */
+      --background: #ffffff;
+      --surface-container-low: #f7f7f7;
+      --surface-container: #f2f2f2;
+      --surface-container-high: #ececec;
+
+      /* Ink */
+      --on-surface: #121212;
+      --on-surface-variant: #5f5f5f;
+
+      /* Rules */
+      --outline: #8a8a8a;
+      --outline-variant: #e3e3e3;
+
+      /* Accents */
+      --primary: #121212;
+      --on-primary: #ffffff;
+      --primary-container: #e8e8e8;
+      --on-primary-container: #121212;
+      --secondary: #1f5fa8;
+      --tertiary: #b43c0b;
+      --error: #b42318;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #e8590c;
+      --data-2: #2f6db5;
+      --data-3: #1b8a6b;
+      --data-4: #8e5bb5;
+      --data-context: #c4c4c4;
+
+      /* Fonts */
+      --font-headline: 'Schibsted Grotesk', sans-serif;
+      --font-body: 'Newsreader', serif;
+      --font-label: 'Roboto Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --ink-rule: 1px solid var(--on-surface);
+      --hairline: 1px solid var(--outline-variant);
+      --grid-dash: 2 3;
+      --story-stroke: 3px;
+      --compare-stroke: 2px;
+      --context-stroke: 1.4px;
+      --bar-height: 6px;
+      --highlight-1: linear-gradient(transparent 60%, color-mix(in srgb, var(--data-1) 15%, var(--background)) 60%);
+      --highlight-2: linear-gradient(transparent 60%, color-mix(in srgb, var(--data-2) 15%, var(--background)) 60%);
+
+      /* Semantic */
+      --positive: #1b6e53;
+      --warning: #9a5b00;
+      --focus: #1f5fa8;
+
+      /* Narrative Type Scale */
+      --display-size: clamp(2.35rem, 1.4rem + 3.6vw, 4.1rem);
+      --headline-size: clamp(1.65rem, 1.2rem + 1.8vw, 2.35rem);
+      --subhead-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.45rem);
+      --body-size: clamp(1.0625rem, 1rem + 0.22vw, 1.1875rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Reading column & figure breakout */
+    .prose-col {
+      max-width: 66ch;
+    }
+
+    .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--tertiary);
+      margin: 0 0 var(--space-sm);
+    }
+
+    h1 {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--display-size);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface);
+    }
+
+    .deck {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.35rem);
+      line-height: 1.48;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-lg);
+      max-width: 62ch;
+    }
+
+    h2 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--headline-size);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface);
+    }
+
+    h3 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      margin: 0 0 var(--space-xs);
+      color: var(--on-surface);
+    }
+
+    p {
+      margin: 0 0 var(--space-md);
+    }
+
+    /* Figure color-keyed prose highlights */
+    .hl-1 {
+      background: var(--highlight-1);
+      color: var(--tertiary);
+      font-weight: 500;
+      padding: 0 0.12em;
+    }
+    .hl-2 {
+      background: var(--highlight-2);
+      color: var(--secondary);
+      font-weight: 500;
+      padding: 0 0.12em;
+    }
+
+    /* Section framing */
+    .section-block {
+      border-top: var(--hairline);
+      padding-top: var(--space-xl);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .masthead {
+      padding-bottom: var(--space-sm);
+    }
+
+    /* Ink-ruled stat blocks */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin-top: var(--space-sm);
+    }
+
+    .stat {
+      border-top: var(--ink-rule);
+      padding-top: var(--space-sm);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .stat-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+
+    .figure-value {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      font-size: clamp(1.5rem, 1.25rem + 0.9vw, 2rem);
+      line-height: 1.15;
+      color: var(--on-surface);
+    }
+
+    .stat-pair {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .val-story { color: var(--tertiary); }
+    .val-compare { color: var(--secondary); }
+    .val-vs {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .stat-delta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--tertiary);
+    }
+    .stat-delta.compare { color: var(--secondary); }
+    .stat-delta.neutral { color: var(--on-surface-variant); }
+
+    .stat-bar {
+      height: var(--bar-height);
+      background: var(--surface-container-high);
+      margin-top: var(--space-xs);
+      display: flex;
+      overflow: hidden;
+    }
+    .stat-bar-story {
+      display: block;
+      height: 100%;
+      background: var(--data-1);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .stat-bar-compare {
+      display: block;
+      height: 100%;
+      background: var(--data-2);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Buttons & Segmented controls */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    button {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 0.9rem;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background: var(--background);
+      color: var(--on-surface);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    button:hover {
+      background: var(--surface-container);
+      border-color: var(--on-surface);
+    }
+    button:active {
+      background: var(--primary-container);
+    }
+    button.btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    button.btn-primary:hover {
+      background: color-mix(in srgb, var(--primary) 85%, var(--background));
+    }
+    button[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .chip-btn {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: var(--label-size);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      border: 1px solid var(--outline-variant);
+    }
+    .chip-btn:hover {
+      background: var(--surface-container-high);
+      color: var(--on-surface);
+      border-color: var(--outline);
+    }
+    .chip-btn[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Stoichiometric Explorer */
+    .stoich-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .substrate-col {
+      border-top: 2px solid var(--data-1);
+      padding-top: var(--space-md);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .substrate-col.fat {
+      border-top-color: var(--data-2);
+    }
+
+    .substrate-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .tag-mono {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      padding: 0.2rem 0.45rem;
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      border-radius: var(--rounded-full);
+    }
+
+    .equation-box {
+      font-family: var(--font-label);
+      font-size: clamp(0.82rem, 0.78rem + 0.18vw, 0.94rem);
+      line-height: 1.55;
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border-left: 3px solid var(--data-1);
+      font-variant-numeric: tabular-nums;
+      overflow-x: auto;
+    }
+    .substrate-col.fat .equation-box {
+      border-left-color: var(--data-2);
+    }
+
+    .ledger-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: var(--hairline);
+    }
+    .ledger-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      padding: var(--space-sm) 0;
+      border-bottom: var(--hairline);
+      font-size: 0.96rem;
+    }
+    .ledger-key {
+      color: var(--on-surface-variant);
+    }
+    .ledger-val {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    /* Interactive Workbench Panel (Surface Container Low) */
+    .workbench {
+      background: var(--surface-container-low);
+      border-top: var(--ink-rule);
+      border-bottom: var(--ink-rule);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+      align-items: end;
+    }
+
+    .input-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .input-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+
+    label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface);
+    }
+
+    .input-hint {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .dual-input-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 104px;
+      gap: var(--space-md);
+      align-items: center;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--on-surface);
+      cursor: pointer;
+      margin: 0;
+    }
+
+    input[type="number"] {
+      font-family: var(--font-label);
+      font-size: 1rem;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      background: var(--background);
+      color: var(--on-surface);
+      width: 100%;
+    }
+    input[type="number"]:focus-visible {
+      border-color: var(--on-surface);
+    }
+
+    /* Fuel mix proportional strip */
+    .mix-bar-wrap {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .mix-bar-labels {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-variant-numeric: tabular-nums;
+    }
+    .mix-track {
+      height: 20px;
+      width: 100%;
+      background: var(--surface-container-high);
+      display: flex;
+      overflow: hidden;
+    }
+    .mix-seg-cho {
+      height: 100%;
+      background: var(--data-1);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .mix-seg-fat {
+      height: 100%;
+      background: var(--data-2);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Validity Banner */
+    .status-note {
+      border-left: 3px solid var(--on-surface);
+      background: var(--background);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.95rem;
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .status-note[data-state="warning"] {
+      border-left-color: var(--warning);
+    }
+    .status-note[data-state="alert"] {
+      border-left-color: var(--error);
+    }
+    .status-note[data-state="valid"] {
+      border-left-color: var(--positive);
+    }
+    .status-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface);
+    }
+    .status-note[data-state="alert"] .status-kicker { color: var(--error); }
+    .status-note[data-state="warning"] .status-kicker { color: var(--warning); }
+    .status-note[data-state="valid"] .status-kicker { color: var(--positive); }
+
+    /* Charts — Newsroom chart furniture */
+    .chart {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .chart-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      margin: 0;
+    }
+    .chart-sub, .source {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    .chart .source {
+      margin-top: var(--space-xs);
+    }
+
+    .chart-stage {
+      width: 100%;
+      min-height: 320px;
+      position: relative;
+      margin-top: var(--space-sm);
+    }
+    .chart-stage svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    .gridline {
+      stroke: var(--outline-variant);
+      stroke-width: 1;
+      stroke-dasharray: var(--grid-dash);
+    }
+    .baseline {
+      stroke: var(--on-surface);
+      stroke-width: 1;
+    }
+    .series-context {
+      stroke: var(--data-context);
+      stroke-width: var(--context-stroke);
+      fill: none;
+    }
+    .series-compare {
+      stroke: var(--data-2);
+      stroke-width: var(--compare-stroke);
+      fill: none;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+    .series-story {
+      stroke: var(--data-1);
+      stroke-width: var(--story-stroke);
+      fill: none;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+    .series-story-end { fill: var(--data-1); }
+    .series-compare-end { fill: var(--data-2); }
+
+    .label-story {
+      fill: var(--tertiary);
+      font-family: var(--font-label);
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .label-compare {
+      fill: var(--secondary);
+      font-family: var(--font-label);
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .axis-tick {
+      fill: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+    .anno-text {
+      fill: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 11px;
+    }
+    .anno-leader {
+      stroke: var(--on-surface);
+      stroke-width: 1;
+      fill: none;
+    }
+    .zone-band {
+      fill: var(--surface-container);
+    }
+    .chart-readout {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface);
+      background: var(--surface-container-low);
+      border-top: var(--hairline);
+      border-bottom: var(--hairline);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-md);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Interactive SVG point targets */
+    .vo2-hit {
+      fill: transparent;
+      cursor: pointer;
+    }
+    .vo2-hit:focus-visible {
+      outline: 2px solid var(--focus);
+    }
+
+    /* Comparison Bars SVG / HTML */
+    .metric-bars {
+      display: grid;
+      gap: var(--space-md);
+      margin-top: var(--space-sm);
+    }
+    .metric-row {
+      display: grid;
+      grid-template-columns: minmax(170px, 240px) minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: center;
+      padding: var(--space-sm) 0;
+      border-bottom: var(--hairline);
+    }
+    .metric-meta {
+      display: grid;
+      gap: 2px;
+    }
+    .metric-name {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+    .metric-unit {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .dual-bars {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .bar-line {
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr) 92px;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .bar-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .bar-track {
+      height: 10px;
+      background: var(--surface-container-high);
+      position: relative;
+    }
+    .bar-fill-story {
+      height: 100%;
+      background: var(--data-1);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+    .bar-fill-compare {
+      height: 100%;
+      background: var(--data-2);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+    .bar-num {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    /* Tables — Figure style: no vertical lines, no zebra fills */
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    thead th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      text-align: left;
+      padding: var(--space-sm) var(--space-md) var(--space-sm) 0;
+      border-bottom: var(--ink-rule);
+    }
+    tbody td {
+      padding: var(--space-md) var(--space-md) var(--space-md) 0;
+      border-bottom: var(--hairline);
+      vertical-align: top;
+    }
+    .num-col {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Collapsible Methodological Appendix */
+    details {
+      border-top: var(--hairline);
+      border-bottom: var(--hairline);
+      padding: var(--space-md) 0;
+    }
+    summary {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: '+';
+      font-family: var(--font-label);
+      font-size: 1.15rem;
+      color: var(--on-surface-variant);
+    }
+    details[open] summary::after {
+      content: '−';
+    }
+    .details-body {
+      padding-top: var(--space-md);
+      max-width: 68ch;
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .mono-formula {
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      border-left: var(--ink-rule);
+      overflow-x: auto;
+    }
+
+    /* Container queries for component density */
+    .workbench-wrap { container-type: inline-size; }
+    @container (max-width: 620px) {
+      .controls-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-lg) var(--space-md) var(--space-2xl);
+        gap: var(--space-lg);
+      }
+      .stoich-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+      }
+      .controls-grid {
+        grid-template-columns: 1fr;
+      }
+      .metric-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+      }
+      .dual-input-row {
+        grid-template-columns: minmax(0, 1fr) 88px;
+      }
+      .chart-stage {
+        min-height: 230px;
+      }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- MASTHEAD & THESIS -->
+    <header class="masthead">
+      <p class="kicker">Textbook 5.1 · Measuring Energy Expenditure</p>
+      <h1>Why Exercising Muscles Prefer Glucose When Oxygen Runs Tight</h1>
+      <p class="deck">
+        A single molecule of palmitic acid yields four times more ATP than glucose—yet carbohydrate delivers ~12.5% more ATP and 7.7% more kilocalories for every liter of oxygen inhaled.
+      </p>
+      <div class="prose-col">
+        <p>
+          Exercise physiologists measure whole-body energy expenditure indirectly by tracking pulmonary oxygen uptake (VO₂) and carbon dioxide release (VCO₂). Comparing the oxidation of <span class="hl-1">glucose (C₆H₁₂O₆)</span> against a representative free fatty acid, <span class="hl-2">palmitic acid (C₁₆H₃₂O₂)</span>, reveals a central metabolic trade-off: fat is unmatched for dense fuel storage, but carbohydrate is the superior fuel per unit of oxygen delivered to working mitochondria.
+        </p>
+      </div>
+
+      <div class="stat-grid" aria-label="Headline Substrate Comparison">
+        <div class="stat">
+          <span class="stat-label">ATP per O₂ Molecule (Text)</span>
+          <div class="stat-pair">
+            <span class="figure-value val-story">~6.3</span>
+            <span class="val-vs">vs</span>
+            <span class="figure-value val-compare">5.6</span>
+          </div>
+          <span class="stat-delta">+12.5% O₂ efficiency for glucose</span>
+          <div class="stat-bar" aria-hidden="true">
+            <span class="stat-bar-story" style="width: 53%;"></span>
+            <span class="stat-bar-compare" style="width: 47%;"></span>
+          </div>
+        </div>
+
+        <div class="stat">
+          <span class="stat-label">Caloric Equivalent</span>
+          <div class="stat-pair">
+            <span class="figure-value val-story">5.05</span>
+            <span class="val-vs">vs</span>
+            <span class="figure-value val-compare">4.69</span>
+          </div>
+          <span class="stat-delta">kcal/L O₂ (+7.7% for carbohydrate)</span>
+          <div class="stat-bar" aria-hidden="true">
+            <span class="stat-bar-story" style="width: 51.8%;"></span>
+            <span class="stat-bar-compare" style="width: 48.2%;"></span>
+          </div>
+        </div>
+
+        <div class="stat">
+          <span class="stat-label">Respiratory Exchange Ratio</span>
+          <div class="stat-pair">
+            <span class="figure-value val-story">1.00</span>
+            <span class="val-vs">vs</span>
+            <span class="figure-value val-compare">0.70</span>
+          </div>
+          <span class="stat-delta neutral">VCO₂ / VO₂ gas signature</span>
+          <div class="stat-bar" aria-hidden="true">
+            <span class="stat-bar-story" style="width: 58.8%;"></span>
+            <span class="stat-bar-compare" style="width: 41.2%;"></span>
+          </div>
+        </div>
+
+        <div class="stat">
+          <span class="stat-label">Net ATP per Molecule</span>
+          <div class="stat-pair">
+            <span class="figure-value val-story">32</span>
+            <span class="val-vs">vs</span>
+            <span class="figure-value val-compare">129</span>
+          </div>
+          <span class="stat-delta compare">4.03× total yield in palmitate</span>
+          <div class="stat-bar" aria-hidden="true">
+            <span class="stat-bar-story" style="width: 19.9%;"></span>
+            <span class="stat-bar-compare" style="width: 80.1%;"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 1: STOICHIOMETRY -->
+    <section class="section-block" aria-labelledby="sec-stoich">
+      <div class="prose-col">
+        <h2 id="sec-stoich">Palmitic acid carries little internal oxygen, creating a 23-to-6 oxygen demand</h2>
+        <p>
+          The oxygen required to completely oxidize a fuel is governed by its carbon-to-oxygen balance. <span class="hl-1">Glucose (C₆H₁₂O₆)</span> brings six oxygen atoms of its own—enough to balance its hydrogen atoms into water, leaving only six external O₂ molecules to oxidize its six carbons. <span class="hl-2">Palmitic acid (C₁₆H₃₂O₂)</span> packs sixteen carbons and thirty-two hydrogens behind just two internal oxygen atoms, requiring 23 external O₂ molecules per molecule burned.
+        </p>
+      </div>
+
+      <div class="btn-row" role="group" aria-label="Stoichiometric Comparison Basis">
+        <button type="button" id="btn-basis-molecule" aria-pressed="true" onclick="setBasis('molecule')">1 Molecule Oxidized</button>
+        <button type="button" id="btn-basis-liter" aria-pressed="false" onclick="setBasis('liter')">Equal Oxygen (1 L O₂)</button>
+        <button type="button" id="btn-basis-exercise" aria-pressed="false" onclick="setBasis('exercise')">Textbook Benchmark (2.0 L O₂/min)</button>
+      </div>
+
+      <div class="stoich-grid">
+        <article class="substrate-col">
+          <div class="substrate-head">
+            <h3>Carbohydrate — Glucose</h3>
+            <span class="tag-mono">C₆H₁₂O₆ · RER 1.00</span>
+          </div>
+          <div class="equation-box" id="eq-glucose">
+            6 O₂ + C₆H₁₂O₆ → 6 CO₂ + 6 H₂O + 32 ATP
+          </div>
+          <ul class="ledger-list" id="ledger-glucose"></ul>
+        </article>
+
+        <article class="substrate-col fat">
+          <div class="substrate-head">
+            <h3>Fatty Acid — Palmitic Acid</h3>
+            <span class="tag-mono">C₁₆H₃₂O₂ · RER 0.70</span>
+          </div>
+          <div class="equation-box" id="eq-palmitate">
+            C₁₆H₃₂O₂ + 23 O₂ → 16 CO₂ + 16 H₂O + 129 ATP
+          </div>
+          <ul class="ledger-list" id="ledger-palmitate"></ul>
+        </article>
+      </div>
+
+      <p class="source" id="stoich-note">
+        Note on Textbook 5.1 ATP accounting: the net equation reports 32 ATP per 6 O₂ for glucose while the text cites the classical ~6.3 ATP/O₂ benchmark (vs. 5.6 ATP/O₂ from 129 ATP per 23 O₂ in palmitate). Protein yields 4.46 kcal/L O₂ and is omitted from nonprotein RER.
+      </p>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE RER & FUEL-MIX CALCULATOR -->
+    <section class="section-block workbench-wrap" aria-labelledby="sec-rer">
+      <div class="prose-col">
+        <h2 id="sec-rer">Every RER between 0.70 and 1.00 maps a live carbohydrate–fat blend</h2>
+        <p>
+          Because carbohydrate yields an RER of 1.00 and pure fat yields 0.70, any steady-state measurement between those bounds tells physiologists the nonprotein fuel mix and caloric cost per liter of O₂. Adjust the sliders below—or load a physiological state—to calculate energy expenditure, fuel shares, and the extra oxygen fat would require to match the same caloric rate.
+        </p>
+      </div>
+
+      <div class="workbench">
+        <div class="btn-row" role="group" aria-label="Physiological RER Presets">
+          <button type="button" class="chip-btn" id="preset-gluco" aria-pressed="false" onclick="applyPreset('gluco')">Gluconeogenesis (0.67)</button>
+          <button type="button" class="chip-btn" id="preset-fat" aria-pressed="false" onclick="applyPreset('fat')">100% Fat (0.70)</button>
+          <button type="button" class="chip-btn" id="preset-rest" aria-pressed="true" onclick="applyPreset('rest')">Rest (0.79 · 0.30 L/min)</button>
+          <button type="button" class="chip-btn" id="preset-tempo" aria-pressed="false" onclick="applyPreset('tempo')">Moderate Exercise (0.88 · 2.20 L/min)</button>
+          <button type="button" class="chip-btn" id="preset-textbook" aria-pressed="false" onclick="applyPreset('textbook')">Textbook 5.1 Example (1.00 · 2.00 L/min)</button>
+          <button type="button" class="chip-btn" id="preset-exhaust" aria-pressed="false" onclick="applyPreset('exhaust')">Near Exhaustion (1.05 · 3.60 L/min)</button>
+        </div>
+
+        <div class="controls-grid">
+          <div class="input-group">
+            <div class="input-label-row">
+              <label for="input-rer">Respiratory Exchange Ratio (RER)</label>
+              <span class="input-hint">Valid nonprotein: 0.70–1.00</span>
+            </div>
+            <div class="dual-input-row">
+              <input type="range" id="slider-rer" min="0.65" max="1.10" step="0.01" value="0.79" oninput="syncRerFromSlider(this.value)" aria-label="RER slider">
+              <input type="number" id="input-rer" min="0.65" max="1.10" step="0.01" value="0.79" oninput="syncRerFromNumber(this.value)" aria-label="RER numeric value">
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-label-row">
+              <label for="input-vo2">Oxygen Uptake (VO₂, L/min STPD)</label>
+              <span class="input-hint">Range: 0.20–4.50 L/min</span>
+            </div>
+            <div class="dual-input-row">
+              <input type="range" id="slider-vo2" min="0.20" max="4.50" step="0.05" value="0.30" oninput="syncVo2FromSlider(this.value)" aria-label="VO2 slider">
+              <input type="number" id="input-vo2" min="0.20" max="4.50" step="0.05" value="0.30" oninput="syncVo2FromNumber(this.value)" aria-label="VO2 numeric value">
+            </div>
+          </div>
+        </div>
+
+        <!-- Fuel Share Bar -->
+        <div class="mix-bar-wrap">
+          <div class="mix-bar-labels">
+            <span class="val-story" id="mix-cho-label">Carbohydrate: 28.1% kcal (26.7% O₂)</span>
+            <span class="val-compare" id="mix-fat-label">Fat: 71.9% kcal (73.3% O₂)</span>
+          </div>
+          <div class="mix-track" aria-hidden="true">
+            <div class="mix-seg-cho" id="mix-seg-cho" style="width: 28.1%;"></div>
+            <div class="mix-seg-fat" id="mix-seg-fat" style="width: 71.9%;"></div>
+          </div>
+        </div>
+
+        <!-- Live Outputs Grid -->
+        <div class="stat-grid">
+          <div class="stat">
+            <span class="stat-label">Energy Expenditure</span>
+            <span class="figure-value" id="out-kcal-min">1.44 kcal/min</span>
+            <span class="stat-delta neutral" id="out-kcal-hr">86.2 kcal/hr</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Caloric Equivalent</span>
+            <span class="figure-value" id="out-kcal-l">4.80 kcal/L O₂</span>
+            <span class="stat-delta neutral" id="out-atp-o2">~5.8 ATP / O₂ (blended)</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">CO₂ Exhaled (VCO₂)</span>
+            <span class="figure-value" id="out-vco2">0.24 L/min</span>
+            <span class="stat-delta neutral" id="out-cho-fat-kcal">0.40 CHO / 1.03 Fat kcal/min</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">If Fueled 100% by Fat</span>
+            <span class="figure-value val-compare" id="out-fat-o2-penalty">0.31 L O₂/min</span>
+            <span class="stat-delta compare" id="out-fat-o2-delta">+2.3% extra O₂ needed</span>
+          </div>
+        </div>
+
+        <div class="status-note" id="rer-validity-banner" data-state="valid" role="status" aria-live="polite">
+          <span class="status-kicker" id="rer-validity-title">Steady-state resting range (0.78–0.80)</span>
+          <span id="rer-validity-desc">Within the valid 0.70–1.00 nonprotein RER window. Fat supplies the majority of resting aerobic energy while glucose supplies roughly a quarter.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: VISUAL CHARTS — EXERCISE TRADE-OFFS -->
+    <section class="section-block" aria-labelledby="sec-charts">
+      <div class="prose-col">
+        <h2 id="sec-charts">As exercise VO₂ climbs, the oxygen–energy gap between glucose and fat widens</h2>
+        <p>
+          Every extra liter of oxygen consumed per minute amplifies the 0.36 kcal/L difference between <span class="hl-1">pure carbohydrate (5.05 kcal/L)</span> and <span class="hl-2">pure fat (4.69 kcal/L)</span>. At Textbook 5.1's 2.0 L/min example, oxidizing glucose yields 10.10 kcal/min versus 9.38 kcal/min on palmitate—a 0.72 kcal/min bonus without inhaling a single extra milliliter of air. Click or focus any VO₂ point along the chart below to inspect the exact trade-off.
+        </p>
+      </div>
+
+      <!-- CHART 1: VO2 vs Caloric Output SVG -->
+      <figure class="chart" style="margin: 0;">
+        <figcaption>
+          <h3 class="chart-title">Caloric output across aerobic oxygen uptake (VO₂)</h3>
+          <p class="chart-sub">Energy expenditure in kcal/min (y-axis) vs. oxygen consumption in L/min STPD (x-axis); dot marks your active workbench setting</p>
+        </figcaption>
+
+        <div class="chart-stage" id="chart-vo2-stage">
+          <svg id="chart-vo2-svg" viewBox="0 0 820 340" role="img" aria-label="Line chart comparing carbohydrate 5.05 kcal per liter O2 against fat 4.69 kcal per liter O2 across VO2 from 0 to 4.5 liters per minute"></svg>
+        </div>
+
+        <div class="chart-readout" id="vo2-chart-readout">
+          <span id="readout-vo2">Inspected VO₂: 2.00 L/min</span>
+          <span class="val-story" id="readout-cho">100% Glucose: 10.10 kcal/min</span>
+          <span class="val-compare" id="readout-fat">100% Palmitate: 9.38 kcal/min</span>
+          <span id="readout-gap">Gap: +0.72 kcal/min (+7.7% energy for equal O₂)</span>
+        </div>
+        <p class="source">Source: Textbook 5.1 Measuring Energy Expenditure (5.05 kcal/L O₂ for glucose vs. 4.69 kcal/L O₂ for fat).</p>
+      </figure>
+
+      <!-- CHART 2: Multi-Metric Bar Comparison & RER Intensity Curve -->
+      <div class="prose-col" style="margin-top: var(--space-lg);">
+        <h3>Why intensity pushes RER toward 1.00—and where lactate breaks the rule</h3>
+        <p>
+          At rest, typical RER sits near 0.78–0.80. As exercise intensity increases, muscle fibers recruit more glycogen and blood glucose, pushing RER toward 1.00. Near exhaustion, however, lactic acid accumulation forces blood bicarbonate to convert carbonic acid into extra CO₂ exhaled at the lungs—driving RER to 1.00 or higher even beyond true substrate oxidation.
+        </p>
+      </div>
+
+      <figure class="chart" style="margin: 0;">
+        <figcaption>
+          <h3 class="chart-title">Respiratory exchange ratio across metabolic states and validity boundaries</h3>
+          <p class="chart-sub">RER (VCO₂ / VO₂) across physiological states; shaded band marks valid 0.70–1.00 steady-state nonprotein window. Click any stage to load it.</p>
+        </figcaption>
+
+        <div class="chart-stage" id="chart-rer-stage">
+          <svg id="chart-rer-svg" viewBox="0 0 820 300" role="img" aria-label="Chart of RER from 0.65 to 1.10 showing gluconeogenesis below 0.70, fat to carbohydrate steady-state window 0.70 to 1.00, and lactate CO2 buffering above 1.00"></svg>
+        </div>
+        <p class="source">Source: Textbook 5.1 (Nonprotein RER table boundaries, resting 0.78–0.80 range, gluconeogenesis &lt; 0.70, lactate buffering near exhaustion).</p>
+      </figure>
+
+      <!-- Side-by-Side Proportional Metric Bars -->
+      <div style="margin-top: var(--space-md);">
+        <h3 class="chart-title">Head-to-head substrate efficiency profile</h3>
+        <p class="chart-sub">Direct comparison of <span class="val-story">glucose</span> vs. <span class="val-compare">palmitic acid</span> across storage and rate metrics</p>
+        <div class="metric-bars" id="metric-bars"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MEASUREMENT CONTEXT & LIMITATIONS -->
+    <section class="section-block" aria-labelledby="sec-methods">
+      <div class="prose-col">
+        <h2 id="sec-methods">Why indirect calorimetry replaced chambers—and its key blind spots</h2>
+        <p>
+          Direct calorimetry captures heat directly because roughly 60% of liberated metabolic energy becomes heat while only ~40% forms ATP. Yet insulated water-jacketed chambers respond too slowly for dynamic exercise and are confounded by treadmill motor heat, stored body heat, and sweating. Indirect respiratory gas exchange solves the speed problem during steady-state aerobic exercise—provided its assumptions hold.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>What It Measures</th>
+              <th class="num-col">Accuracy / Time Scale</th>
+              <th>Exercise Physiology Constraint</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Direct Calorimetry</strong></td>
+              <td>Radiated body heat warming chamber water &amp; air</td>
+              <td class="num-col">Slow · prolonged steady state</td>
+              <td>Cannot track rapid intensity shifts; confounded by ergometer heat, body heat storage, and sweating.</td>
+            </tr>
+            <tr>
+              <td><strong>Indirect Calorimetry</strong></td>
+              <td>Pulmonary VO₂ &amp; VCO₂ (Douglas bag or mixing chamber)</td>
+              <td class="num-col">Rapid · breath to few min</td>
+              <td>Requires steady-state aerobic work; underestimates anaerobic ATP; ignores ~5% multi-hour protein; distorted by lactate CO₂ or gluconeogenesis.</td>
+            </tr>
+            <tr>
+              <td><strong>Doubly Labeled Water (²H₂¹⁸O)</strong></td>
+              <td>²H &amp; ¹⁸O isotope turnover in urine, saliva, or blood</td>
+              <td class="num-col">&gt;98% · several weeks</td>
+              <td>Turnover is too slow for acute exercise bouts; suited for multi-week free-living daily expenditure.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details>
+        <summary>Haldane Transformation &amp; STPD Gas Correction Equations (Textbook 5.1)</summary>
+        <div class="details-body">
+          <p>
+            Inspired air has fixed dry fractions: <strong>20.93% O₂</strong> (0.2093), <strong>0.03% CO₂</strong> (0.0003), and <strong>79.03% N₂</strong> (0.7903). Inspired volume (V_I) equals expired volume (V_E) only when VO₂ equals VCO₂ (RER = 1.0). Because nitrogen is neither produced nor consumed, V_I × F_I N₂ = V_E × F_E N₂, allowing physiologists to compute VO₂ from expired measurements alone:
+          </p>
+          <div class="mono-formula">
+            F_E N₂ = 1 − (F_E O₂ + F_E CO₂)<br>
+            V_I = (V_E × F_E N₂) / 0.7903<br>
+            VO₂ = V_E × {[1 − (F_E O₂ + F_E CO₂)] × 0.265} − F_E O₂
+          </div>
+          <p>
+            Because expired air leaves the lungs at body temperature, ambient pressure, and saturated with water vapor (BTPS), gas volumes are routinely converted to standard temperature (0 °C / 273 K), standard pressure (760 mmHg), and dry conditions (STPD) so measurements remain comparable across altitudes and laboratories.
+          </p>
+        </div>
+      </details>
+
+      <p class="source">
+        Source: Textbook 5.1 Measuring Energy Expenditure (Zuntz &amp; Hagemann calorimeter; Haldane transformation; nonprotein RER and substrate stoichiometry; doubly labeled water).
+      </p>
+    </section>
+
+  </main>
+
+  <api-shim></api-shim>
+
+  <script>
+    const CONSTANTS = {
+      cho: {
+        name: `Glucose`,
+        formula: `C₆H₁₂O₆`,
+        o2PerMol: 6,
+        co2PerMol: 6,
+        atpPerMol: 32,
+        atpPerO2Text: 6.3,
+        kcalPerL: 5.05,
+        rer: 1.00
+      },
+      fat: {
+        name: `Palmitic acid`,
+        formula: `C₁₆H₃₂O₂`,
+        o2PerMol: 23,
+        co2PerMol: 16,
+        atpPerMol: 129,
+        atpPerO2Text: 5.6,
+        kcalPerL: 4.69,
+        rer: 0.70
+      }
+    };
+
+    const PRESETS = {
+      gluco:    { rer: 0.67, vo2: 0.30, label: `Gluconeogenesis` },
+      fat:      { rer: 0.70, vo2: 1.50, label: `100% Fat` },
+      rest:     { rer: 0.79, vo2: 0.30, label: `Rest` },
+      tempo:    { rer: 0.88, vo2: 2.20, label: `Moderate Exercise` },
+      textbook: { rer: 1.00, vo2: 2.00, label: `Textbook 5.1 Example` },
+      exhaust:  { rer: 1.05, vo2: 3.60, label: `Near Exhaustion` }
+    };
+
+    let appState = {
+      rer: 0.79,
+      vo2: 0.30,
+      basis: `molecule`,
+      activePreset: `rest`,
+      inspectedVo2: 2.00
+    };
+
+    let persistTimer = null;
+
+    function clamp(val, min, max) {
+      return Math.min(max, Math.max(min, val));
+    }
+
+    function schedulePersist() {
+      if (persistTimer) clearTimeout(persistTimer);
+      persistTimer = setTimeout(async function () {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          try {
+            await window.notebookAppApi.setAppState({
+              rer: appState.rer,
+              vo2: appState.vo2,
+              basis: appState.basis,
+              activePreset: appState.activePreset,
+              inspectedVo2: appState.inspectedVo2
+            });
+          } catch (e) {
+            /* Ignore persistence errors in non-hosted preview */
+          }
+        }
+      }, 150);
+    }
+
+    /* Section 1: Stoichiometric Basis Rendering */
+    function setBasis(basis) {
+      appState.basis = basis;
+      const buttons = [
+        { id: `btn-basis-molecule`, key: `molecule` },
+        { id: `btn-basis-liter`, key: `liter` },
+        { id: `btn-basis-exercise`, key: `exercise` }
+      ];
+      buttons.forEach(function (b) {
+        const el = document.getElementById(b.id);
+        if (el) el.setAttribute(`aria-pressed`, String(b.key === basis));
+      });
+      renderStoichiometry();
+      schedulePersist();
+    }
+
+    function renderStoichiometry() {
+      const eqG = document.getElementById(`eq-glucose`);
+      const eqF = document.getElementById(`eq-palmitate`);
+      const ledG = document.getElementById(`ledger-glucose`);
+      const ledF = document.getElementById(`ledger-palmitate`);
+      if (!eqG || !eqF || !ledG || !ledF) return;
+
+      let gRows = [];
+      let fRows = [];
+
+      if (appState.basis === `molecule`) {
+        eqG.textContent = `6 O₂ + C₆H₁₂O₆ → 6 CO₂ + 6 H₂O + 32 ATP`;
+        eqF.textContent = `C₁₆H₃₂O₂ + 23 O₂ → 16 CO₂ + 16 H₂O + 129 ATP`;
+        gRows = [
+          [`Oxygen added per molecule`, `6 O₂ (6 internal O atoms cover H)`],
+          [`CO₂ produced per molecule`, `6 CO₂`],
+          [`Net ATP yield`, `32 ATP`],
+          [`Textbook ATP / O₂ efficiency`, `~6.3 ATP per O₂`],
+          [`RER (VCO₂ / VO₂)`, `6 / 6 = 1.00`]
+        ];
+        fRows = [
+          [`Oxygen accounting`, `16 O₂ (C) + 8 O₂ (H) − 1 O₂ internal = 23 O₂`],
+          [`CO₂ produced per molecule`, `16 CO₂`],
+          [`Net ATP yield`, `129 ATP (4.03× glucose)`],
+          [`Textbook ATP / O₂ efficiency`, `5.6 ATP per O₂ (129 / 23)`],
+          [`RER (VCO₂ / VO₂)`, `16 / 23 = 0.70`]
+        ];
+      } else if (appState.basis === `liter`) {
+        eqG.textContent = `1.00 L O₂ (Glucose) → 1.00 L CO₂ + 5.05 kcal`;
+        eqF.textContent = `1.00 L O₂ (Palmitate) → 0.70 L CO₂ + 4.69 kcal`;
+        gRows = [
+          [`Oxygen consumed`, `1.00 L O₂ STPD`],
+          [`Carbon dioxide exhaled`, `1.00 L CO₂`],
+          [`Caloric yield per L O₂`, `5.05 kcal (+7.7% vs. fat)`],
+          [`Textbook ATP / O₂ efficiency`, `~6.3 ATP per O₂ (+12.5%)`],
+          [`Relative O₂ needed for 5.05 kcal`, `1.000 L O₂ (baseline)`]
+        ];
+        fRows = [
+          [`Oxygen consumed`, `1.00 L O₂ STPD`],
+          [`Carbon dioxide exhaled`, `0.70 L CO₂`],
+          [`Caloric yield per L O₂`, `4.69 kcal`],
+          [`Textbook ATP / O₂ efficiency`, `5.6 ATP per O₂`],
+          [`Extra O₂ needed to match 5.05 kcal`, `1.077 L O₂ (+7.7% O₂)`]
+        ];
+      } else {
+        eqG.textContent = `2.00 L O₂/min × 5.05 kcal/L = 10.10 kcal/min`;
+        eqF.textContent = `2.00 L O₂/min × 4.69 kcal/L = 9.38 kcal/min`;
+        gRows = [
+          [`Steady-state VO₂`, `2.00 L O₂/min`],
+          [`Steady-state VCO₂`, `2.00 L CO₂/min (RER 1.00)`],
+          [`Energy production rate`, `10.10 kcal/min (606 kcal/hr)`],
+          [`Caloric advantage at 2.0 L/min`, `+0.72 kcal/min (+43.2 kcal/hr)`],
+          [`O₂ needed for 10.10 kcal/min`, `2.00 L O₂/min`]
+        ];
+        fRows = [
+          [`Steady-state VO₂`, `2.00 L O₂/min`],
+          [`Steady-state VCO₂`, `1.40 L CO₂/min (RER 0.70)`],
+          [`Energy production rate`, `9.38 kcal/min (563 kcal/hr)`],
+          [`Caloric deficit at equal O₂`, `−0.72 kcal/min (−7.1%)`],
+          [`O₂ needed to reach 10.10 kcal/min`, `2.15 L O₂/min (+0.15 L/min)`]
+        ];
+      }
+
+      ledG.innerHTML = gRows.map(function (r) {
+        return `<li><span class="ledger-key">${r[0]}</span><span class="ledger-val val-story">${r[1]}</span></li>`;
+      }).join(``);
+
+      ledF.innerHTML = fRows.map(function (r) {
+        return `<li><span class="ledger-key">${r[0]}</span><span class="ledger-val val-compare">${r[1]}</span></li>`;
+      }).join(``);
+    }
+
+    /* Section 2: Dual-input sync & RER calculations */
+    function syncRerFromSlider(val) {
+      const parsed = parseFloat(val);
+      if (isNaN(parsed)) return;
+      appState.rer = clamp(parsed, 0.65, 1.10);
+      const numEl = document.getElementById(`input-rer`);
+      if (numEl) numEl.value = appState.rer.toFixed(2);
+      clearPresetHighlight();
+      updateWorkbench();
+      schedulePersist();
+    }
+
+    function syncRerFromNumber(val) {
+      const parsed = parseFloat(val);
+      if (isNaN(parsed)) return;
+      appState.rer = clamp(parsed, 0.65, 1.10);
+      const sliderEl = document.getElementById(`slider-rer`);
+      if (sliderEl) sliderEl.value = appState.rer.toFixed(2);
+      clearPresetHighlight();
+      updateWorkbench();
+      schedulePersist();
+    }
+
+    function syncVo2FromSlider(val) {
+      const parsed = parseFloat(val);
+      if (isNaN(parsed)) return;
+      appState.vo2 = clamp(parsed, 0.20, 4.50);
+      const numEl = document.getElementById(`input-vo2`);
+      if (numEl) numEl.value = appState.vo2.toFixed(2);
+      clearPresetHighlight();
+      updateWorkbench();
+      schedulePersist();
+    }
+
+    function syncVo2FromNumber(val) {
+      const parsed = parseFloat(val);
+      if (isNaN(parsed)) return;
+      appState.vo2 = clamp(parsed, 0.20, 4.50);
+      const sliderEl = document.getElementById(`slider-vo2`);
+      if (sliderEl) sliderEl.value = appState.vo2.toFixed(2);
+      clearPresetHighlight();
+      updateWorkbench();
+      schedulePersist();
+    }
+
+    function clearPresetHighlight() {
+      appState.activePreset = null;
+      Object.keys(PRESETS).forEach(function (k) {
+        const btn = document.getElementById(`preset-${k}`);
+        if (btn) btn.setAttribute(`aria-pressed`, `false`);
+      });
+    }
+
+    function applyPreset(key) {
+      const p = PRESETS[key];
+      if (!p) return;
+      appState.rer = p.rer;
+      appState.vo2 = p.vo2;
+      appState.activePreset = key;
+
+      const sRer = document.getElementById(`slider-rer`);
+      const nRer = document.getElementById(`input-rer`);
+      const sVo2 = document.getElementById(`slider-vo2`);
+      const nVo2 = document.getElementById(`input-vo2`);
+
+      if (sRer) sRer.value = p.rer.toFixed(2);
+      if (nRer) nRer.value = p.rer.toFixed(2);
+      if (sVo2) sVo2.value = p.vo2.toFixed(2);
+      if (nVo2) nVo2.value = p.vo2.toFixed(2);
+
+      Object.keys(PRESETS).forEach(function (k) {
+        const btn = document.getElementById(`preset-${k}`);
+        if (btn) btn.setAttribute(`aria-pressed`, String(k === key));
+      });
+
+      updateWorkbench();
+      schedulePersist();
+    }
+
+    function computeMetrics(rer, vo2) {
+      const clampedRer = clamp(rer, 0.70, 1.00);
+      const o2ShareCho = (clampedRer - 0.70) / 0.30;
+      const o2ShareFat = 1 - o2ShareCho;
+
+      const kcalPerL = o2ShareCho * CONSTANTS.cho.kcalPerL + o2ShareFat * CONSTANTS.fat.kcalPerL;
+      const atpPerO2 = o2ShareCho * CONSTANTS.cho.atpPerO2Text + o2ShareFat * CONSTANTS.fat.atpPerO2Text;
+
+      const choKcalPerL = o2ShareCho * CONSTANTS.cho.kcalPerL;
+      const fatKcalPerL = o2ShareFat * CONSTANTS.fat.kcalPerL;
+      const kcalShareCho = (choKcalPerL / kcalPerL) * 100;
+      const kcalShareFat = 100 - kcalShareCho;
+
+      const kcalMin = vo2 * kcalPerL;
+      const kcalHr = kcalMin * 60;
+      const vco2 = vo2 * rer;
+
+      const choKcalMin = vo2 * choKcalPerL;
+      const fatKcalMin = vo2 * fatKcalPerL;
+
+      const fatEquivalentVo2 = kcalMin / CONSTANTS.fat.kcalPerL;
+      const fatPenaltyPct = ((fatEquivalentVo2 - vo2) / vo2) * 100;
+
+      return {
+        rer: rer,
+        vo2: vo2,
+        o2ShareChoPct: o2ShareCho * 100,
+        o2ShareFatPct: o2ShareFat * 100,
+        kcalShareChoPct: kcalShareCho,
+        kcalShareFatPct: kcalShareFat,
+        kcalPerL: kcalPerL,
+        atpPerO2: atpPerO2,
+        kcalMin: kcalMin,
+        kcalHr: kcalHr,
+        vco2: vco2,
+        choKcalMin: choKcalMin,
+        fatKcalMin: fatKcalMin,
+        fatEquivalentVo2: fatEquivalentVo2,
+        fatPenaltyPct: fatPenaltyPct
+      };
+    }
+
+    function updateWorkbench() {
+      const m = computeMetrics(appState.rer, appState.vo2);
+
+      const choLbl = document.getElementById(`mix-cho-label`);
+      const fatLbl = document.getElementById(`mix-fat-label`);
+      const segCho = document.getElementById(`mix-seg-cho`);
+      const segFat = document.getElementById(`mix-seg-fat`);
+
+      if (choLbl) choLbl.textContent = `Carbohydrate: ${m.kcalShareChoPct.toFixed(1)}% kcal (${m.o2ShareChoPct.toFixed(1)}% O₂)`;
+      if (fatLbl) fatLbl.textContent = `Fat: ${m.kcalShareFatPct.toFixed(1)}% kcal (${m.o2ShareFatPct.toFixed(1)}% O₂)`;
+      if (segCho) segCho.style.width = `${m.kcalShareChoPct.toFixed(2)}%`;
+      if (segFat) segFat.style.width = `${m.kcalShareFatPct.toFixed(2)}%`;
+
+      const outKcalMin = document.getElementById(`out-kcal-min`);
+      const outKcalHr = document.getElementById(`out-kcal-hr`);
+      const outKcalL = document.getElementById(`out-kcal-l`);
+      const outAtpO2 = document.getElementById(`out-atp-o2`);
+      const outVco2 = document.getElementById(`out-vco2`);
+      const outSplit = document.getElementById(`out-cho-fat-kcal`);
+      const outFatO2 = document.getElementById(`out-fat-o2-penalty`);
+      const outFatDelta = document.getElementById(`out-fat-o2-delta`);
+
+      if (outKcalMin) outKcalMin.textContent = `${m.kcalMin.toFixed(2)} kcal/min`;
+      if (outKcalHr) outKcalHr.textContent = `${m.kcalHr.toFixed(0)} kcal/hr`;
+      if (outKcalL) outKcalL.textContent = `${m.kcalPerL.toFixed(2)} kcal/L O₂`;
+      if (outAtpO2) outAtpO2.textContent = `~${m.atpPerO2.toFixed(2)} ATP / O₂ (textbook blend)`;
+      if (outVco2) outVco2.textContent = `${m.vco2.toFixed(2)} L/min`;
+      if (outSplit) outSplit.textContent = `${m.choKcalMin.toFixed(2)} CHO / ${m.fatKcalMin.toFixed(2)} Fat kcal/min`;
+      if (outFatO2) outFatO2.textContent = `${m.fatEquivalentVo2.toFixed(2)} L O₂/min`;
+      if (outFatDelta) outFatDelta.textContent = `+${m.fatPenaltyPct.toFixed(1)}% extra O₂ vs. current mix`;
+
+      const banner = document.getElementById(`rer-validity-banner`);
+      const bTitle = document.getElementById(`rer-validity-title`);
+      const bDesc = document.getElementById(`rer-validity-desc`);
+      if (banner && bTitle && bDesc) {
+        if (appState.rer < 0.70) {
+          banner.setAttribute(`data-state`, `alert`);
+          bTitle.textContent = `Below 0.70 — Gluconeogenesis / underestimation caution`;
+          bDesc.textContent = `Textbook 5.1 notes that glucose production from amino acids and fats in the liver lowers RER below 0.70. Standard nonprotein fuel tables clamp at 0.70 and underestimate carbohydrate oxidation here.`;
+        } else if (appState.rer > 1.00) {
+          banner.setAttribute(`data-state`, `alert`);
+          bTitle.textContent = `Above 1.00 — Non-metabolic CO₂ unloading (lactate buffering)`;
+          bDesc.textContent = `Near exhaustion, blood lactate acidifies blood and converts carbonic acid into excess CO₂ exhaled at the lungs. Fuel mix is clamped to 100% carbohydrate (5.05 kcal/L O₂) because extra CO₂ reflects buffering, not pure aerobic substrate oxidation.`;
+        } else if (appState.rer >= 0.96) {
+          banner.setAttribute(`data-state`, `warning`);
+          bTitle.textContent = `Approaching 1.00 — High carbohydrate demand & buffering watch`;
+          bDesc.textContent = `Muscles rely heavily on glycogen and blood glucose. Textbook 5.1 cautions that values near 1.00 may reflect early bicarbonate unloading of CO₂ alongside maximal carbohydrate oxidation.`;
+        } else if (appState.rer >= 0.78 && appState.rer <= 0.80) {
+          banner.setAttribute(`data-state`, `valid`);
+          bTitle.textContent = `Steady-state resting range (0.78–0.80)`;
+          bDesc.textContent = `Within the valid 0.70–1.00 nonprotein RER window. Fat supplies roughly 70–75% of resting aerobic energy; note that during exercise lasting several hours, protein may contribute up to ~5%.`;
+        } else {
+          banner.setAttribute(`data-state`, `valid`);
+          bTitle.textContent = `Valid steady-state nonprotein range (0.70–1.00)`;
+          bDesc.textContent = `At RER ${appState.rer.toFixed(2)}, pulmonary gas exchange accurately tracks aerobic substrate use under steady-state conditions (protein ignored in nonprotein RER).`;
+        }
+      }
+
+      renderVo2Chart();
+      renderRerChart();
+    }
+
+    /* Section 3: Interactive SVG Charts */
+    function inspectVo2(val) {
+      appState.inspectedVo2 = val;
+      renderVo2Chart();
+      schedulePersist();
+    }
+
+    function renderVo2Chart() {
+      const svg = document.getElementById(`chart-vo2-svg`);
+      if (!svg) return;
+
+      const W = 820;
+      const H = 340;
+      const pad = { top: 26, right: 168, bottom: 44, left: 56 };
+      const plotW = W - pad.left - pad.right;
+      const plotH = H - pad.top - pad.bottom;
+
+      const maxX = 4.5;
+      const maxY = 25;
+
+      function xPx(v) { return pad.left + (v / maxX) * plotW; }
+      function yPx(k) { return pad.top + plotH - (k / maxY) * plotH; }
+
+      const parts = [];
+
+      /* Horizontal dashed gridlines */
+      [5, 10, 15, 20, 25].forEach(function (tick) {
+        const y = yPx(tick);
+        parts.push(`<line class="gridline" x1="${pad.left}" y1="${y}" x2="${pad.left + plotW}" y2="${y}"></line>`);
+        parts.push(`<text class="axis-tick" x="${pad.left - 10}" y="${y + 4}" text-anchor="end">${tick}</text>`);
+      });
+
+      /* Solid ink baseline at 0 */
+      const y0 = yPx(0);
+      parts.push(`<line class="baseline" x1="${pad.left}" y1="${y0}" x2="${pad.left + plotW}" y2="${y0}"></line>`);
+      parts.push(`<text class="axis-tick" x="${pad.left - 10}" y="${y0 + 4}" text-anchor="end">0</text>`);
+      parts.push(`<text class="axis-tick" x="${pad.left}" y="${pad.top - 10}" text-anchor="start">kcal/min</text>`);
+
+      /* X-axis ticks */
+      [0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5].forEach(function (tick) {
+        const x = xPx(tick);
+        parts.push(`<line class="baseline" x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + 5}"></line>`);
+        parts.push(`<text class="axis-tick" x="${x}" y="${y0 + 20}" text-anchor="middle">${tick.toFixed(1)}</text>`);
+      });
+      parts.push(`<text class="axis-tick" x="${pad.left + plotW / 2}" y="${H - 4}" text-anchor="middle">Oxygen Uptake VO₂ (L/min STPD)</text>`);
+
+      /* Inspected VO2 vertical guide */
+      const ix = xPx(appState.inspectedVo2);
+      const iyCho = yPx(appState.inspectedVo2 * CONSTANTS.cho.kcalPerL);
+      const iyFat = yPx(appState.inspectedVo2 * CONSTANTS.fat.kcalPerL);
+      parts.push(`<line x1="${ix}" y1="${pad.top}" x2="${ix}" y2="${y0}" stroke="var(--outline)" stroke-width="1" stroke-dasharray="3 3"></line>`);
+
+      /* Lines: Fat comparison & Glucose story */
+      const xStart = xPx(0);
+      const yStart = yPx(0);
+      const xEnd = xPx(maxX);
+      const yEndCho = yPx(maxX * CONSTANTS.cho.kcalPerL);
+      const yEndFat = yPx(maxX * CONSTANTS.fat.kcalPerL);
+
+      parts.push(`<line class="series-compare" x1="${xStart}" y1="${yStart}" x2="${xEnd}" y2="${yEndFat}"></line>`);
+      parts.push(`<line class="series-story" x1="${xStart}" y1="${yStart}" x2="${xEnd}" y2="${yEndCho}"></line>`);
+
+      /* Direct end labels */
+      parts.push(`<circle class="series-story-end" cx="${xEnd}" cy="${yEndCho}" r="4.5"></circle>`);
+      parts.push(`<text class="label-story" x="${xEnd + 10}" y="${yEndCho + 4}">Glucose (5.05 kcal/L)</text>`);
+      parts.push(`<circle class="series-compare-end" cx="${xEnd}" cy="${yEndFat}" r="4"></circle>`);
+      parts.push(`<text class="label-compare" x="${xEnd + 10}" y="${yEndFat + 8}">Palmitate (4.69 kcal/L)</text>`);
+
+      /* Active workbench marker dot */
+      const m = computeMetrics(appState.rer, appState.vo2);
+      const wx = xPx(m.vo2);
+      const wy = yPx(m.kcalMin);
+      parts.push(`<circle cx="${wx}" cy="${wy}" r="6" fill="var(--background)" stroke="var(--on-surface)" stroke-width="2.5"></circle>`);
+      const labelAnchor = m.vo2 > 3.2 ? `end` : `start`;
+      const labelDx = m.vo2 > 3.2 ? -10 : 10;
+      parts.push(`<text class="anno-text" x="${wx + labelDx}" y="${wy - 10}" text-anchor="${labelAnchor}">Your mix: ${m.kcalMin.toFixed(2)} kcal/min</text>`);
+
+      /* Inspected point dots */
+      parts.push(`<circle cx="${ix}" cy="${iyCho}" r="4.5" fill="var(--data-1)"></circle>`);
+      parts.push(`<circle cx="${ix}" cy="${iyFat}" r="4.5" fill="var(--data-2)"></circle>`);
+
+      /* Interactive clickable hit strips along VO2 steps */
+      [0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5].forEach(function (v) {
+        const cx = xPx(v);
+        parts.push(`<rect class="vo2-hit" x="${cx - 20}" y="${pad.top}" width="40" height="${plotH}" tabindex="0" role="button" aria-label="Inspect VO2 ${v.toFixed(1)} L/min" onclick="inspectVo2(${v})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();inspectVo2(${v});}"></rect>`);
+      });
+
+      svg.innerHTML = parts.join(``);
+
+      /* Update readout strip */
+      const choVal = appState.inspectedVo2 * CONSTANTS.cho.kcalPerL;
+      const fatVal = appState.inspectedVo2 * CONSTANTS.fat.kcalPerL;
+      const gap = choVal - fatVal;
+      const rVo2 = document.getElementById(`readout-vo2`);
+      const rCho = document.getElementById(`readout-cho`);
+      const rFat = document.getElementById(`readout-fat`);
+      const rGap = document.getElementById(`readout-gap`);
+      if (rVo2) rVo2.textContent = `Inspected VO₂: ${appState.inspectedVo2.toFixed(2)} L/min`;
+      if (rCho) rCho.textContent = `100% Glucose: ${choVal.toFixed(2)} kcal/min`;
+      if (rFat) rFat.textContent = `100% Palmitate: ${fatVal.toFixed(2)} kcal/min`;
+      if (rGap) rGap.textContent = `Gap: +${gap.toFixed(2)} kcal/min (+7.7% energy for equal O₂)`;
+    }
+
+    function renderRerChart() {
+      const svg = document.getElementById(`chart-rer-svg`);
+      if (!svg) return;
+
+      const W = 820;
+      const H = 300;
+      const pad = { top: 28, right: 40, bottom: 50, left: 56 };
+      const plotW = W - pad.left - pad.right;
+      const plotH = H - pad.top - pad.bottom;
+
+      const stages = [
+        { key: `gluco`, label: `Gluconeogenesis`, rer: 0.67 },
+        { key: `fat`, label: `Pure Fat`, rer: 0.70 },
+        { key: `rest`, label: `Rest`, rer: 0.79 },
+        { key: `tempo`, label: `Moderate`, rer: 0.88 },
+        { key: `textbook`, label: `Pure CHO`, rer: 1.00 },
+        { key: `exhaust`, label: `Exhaustion`, rer: 1.05 }
+      ];
+
+      const minY = 0.60;
+      const maxY = 1.12;
+      function xPx(idx) { return pad.left + (idx / (stages.length - 1)) * plotW; }
+      function yPx(r) { return pad.top + plotH - ((r - minY) / (maxY - minY)) * plotH; }
+
+      const parts = [];
+
+      /* Valid nonprotein band: 0.70 to 1.00 */
+      const yTopValid = yPx(1.00);
+      const yBotValid = yPx(0.70);
+      parts.push(`<rect class="zone-band" x="${pad.left}" y="${yTopValid}" width="${plotW}" height="${yBotValid - yTopValid}"></rect>`);
+      parts.push(`<text class="axis-tick" x="${pad.left + 8}" y="${yTopValid + 16}">Valid steady-state nonprotein window (0.70–1.00)</text>`);
+
+      /* Dashed reference ticks */
+      [0.70, 0.80, 0.90, 1.00, 1.10].forEach(function (tick) {
+        const y = yPx(tick);
+        parts.push(`<line class="gridline" x1="${pad.left}" y1="${y}" x2="${pad.left + plotW}" y2="${y}"></line>`);
+        parts.push(`<text class="axis-tick" x="${pad.left - 10}" y="${y + 4}" text-anchor="end">${tick.toFixed(2)}</text>`);
+      });
+
+      /* Baseline at 0.60 */
+      const yBase = yPx(minY);
+      parts.push(`<line class="baseline" x1="${pad.left}" y1="${yBase}" x2="${pad.left + plotW}" y2="${yBase}"></line>`);
+      parts.push(`<text class="axis-tick" x="${pad.left - 10}" y="${yBase + 4}" text-anchor="end">0.60</text>`);
+      parts.push(`<text class="axis-tick" x="${pad.left}" y="${pad.top - 10}">RER (VCO₂ / VO₂)</text>`);
+
+      /* Horizontal reference line for user's live RER */
+      const yUser = yPx(clamp(appState.rer, minY, maxY));
+      parts.push(`<line x1="${pad.left}" y1="${yUser}" x2="${pad.left + plotW}" y2="${yUser}" stroke="var(--tertiary)" stroke-width="1.5" stroke-dasharray="4 3"></line>`);
+      parts.push(`<text class="label-story" x="${pad.left + plotW}" y="${yUser - 6}" text-anchor="end">Your RER: ${appState.rer.toFixed(2)}</text>`);
+
+      /* Polyline connecting physiological stages */
+      const pts = stages.map(function (s, i) { return `${xPx(i)},${yPx(s.rer)}`; }).join(` `);
+      parts.push(`<polyline class="series-story" points="${pts}"></polyline>`);
+
+      /* Stage nodes + clickable targets */
+      stages.forEach(function (s, i) {
+        const cx = xPx(i);
+        const cy = yPx(s.rer);
+        const isOut = s.rer < 0.70 || s.rer > 1.00;
+        const fill = isOut ? `var(--error)` : (s.rer === 0.70 ? `var(--data-2)` : `var(--data-1)`);
+        parts.push(`<circle cx="${cx}" cy="${cy}" r="5.5" fill="${fill}" stroke="var(--background)" stroke-width="1.5"></circle>`);
+        parts.push(`<text class="axis-tick" x="${cx}" y="${cy - 12}" text-anchor="middle">${s.rer.toFixed(2)}</text>`);
+        parts.push(`<text class="axis-tick" x="${cx}" y="${yBase + 20}" text-anchor="middle">${s.label}</text>`);
+        parts.push(`<circle class="vo2-hit" cx="${cx}" cy="${cy}" r="22" tabindex="0" role="button" aria-label="Load ${s.label} preset (RER ${s.rer.toFixed(2)})" onclick="applyPreset('${s.key}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();applyPreset('${s.key}');}"></circle>`);
+      });
+
+      svg.innerHTML = parts.join(``);
+    }
+
+    function renderMetricBars() {
+      const container = document.getElementById(`metric-bars`);
+      if (!container) return;
+
+      const metrics = [
+        {
+          name: `ATP Efficiency per O₂`,
+          unit: `Textbook 5.1 benchmark (ATP / O₂ molecule)`,
+          choVal: `~6.3 ATP/O₂`,
+          fatVal: `5.6 ATP/O₂`,
+          choPct: (6.3 / 6.5) * 100,
+          fatPct: (5.6 / 6.5) * 100
+        },
+        {
+          name: `Caloric Equivalent`,
+          unit: `Heat energy liberated per liter O₂`,
+          choVal: `5.05 kcal/L`,
+          fatVal: `4.69 kcal/L`,
+          choPct: (5.05 / 5.2) * 100,
+          fatPct: (4.69 / 5.2) * 100
+        },
+        {
+          name: `Respiratory Exchange Ratio`,
+          unit: `CO₂ released per O₂ consumed`,
+          choVal: `1.00 RER`,
+          fatVal: `0.70 RER`,
+          choPct: 100,
+          fatPct: 70
+        },
+        {
+          name: `Net ATP per Molecule`,
+          unit: `Total storage yield (1 molecule oxidized)`,
+          choVal: `32 ATP`,
+          fatVal: `129 ATP`,
+          choPct: (32 / 129) * 100,
+          fatPct: 100
+        }
+      ];
+
+      container.innerHTML = metrics.map(function (row) {
+        return `
+          <div class="metric-row">
+            <div class="metric-meta">
+              <span class="metric-name">${row.name}</span>
+              <span class="metric-unit">${row.unit}</span>
+            </div>
+            <div class="dual-bars">
+              <div class="bar-line">
+                <span class="bar-tag val-story">Glucose</span>
+                <div class="bar-track"><div class="bar-fill-story" style="width: ${row.choPct.toFixed(1)}%;"></div></div>
+                <span class="bar-num val-story">${row.choVal}</span>
+              </div>
+              <div class="bar-line">
+                <span class="bar-tag val-compare">Palmitate</span>
+                <div class="bar-track"><div class="bar-fill-compare" style="width: ${row.fatPct.toFixed(1)}%;"></div></div>
+                <span class="bar-num val-compare">${row.fatVal}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join(``);
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (typeof saved.rer === `number`) appState.rer = clamp(saved.rer, 0.65, 1.10);
+            if (typeof saved.vo2 === `number`) appState.vo2 = clamp(saved.vo2, 0.20, 4.50);
+            if (typeof saved.basis === `string`) appState.basis = saved.basis;
+            if (typeof saved.activePreset === `string` || saved.activePreset === null) appState.activePreset = saved.activePreset;
+            if (typeof saved.inspectedVo2 === `number`) appState.inspectedVo2 = clamp(saved.inspectedVo2, 0.5, 4.5);
+          }
+        } catch (e) {
+          /* Fallback to default resting reference state */
+        }
+      }
+
+      const sRer = document.getElementById(`slider-rer`);
+      const nRer = document.getElementById(`input-rer`);
+      const sVo2 = document.getElementById(`slider-vo2`);
+      const nVo2 = document.getElementById(`input-vo2`);
+      if (sRer) sRer.value = appState.rer.toFixed(2);
+      if (nRer) nRer.value = appState.rer.toFixed(2);
+      if (sVo2) sVo2.value = appState.vo2.toFixed(2);
+      if (nVo2) nVo2.value = appState.vo2.toFixed(2);
+
+      Object.keys(PRESETS).forEach(function (k) {
+        const btn = document.getElementById(`preset-${k}`);
+        if (btn) btn.setAttribute(`aria-pressed`, String(k === appState.activePreset));
+      });
+
+      setBasis(appState.basis);
+      renderMetricBars();
+      updateWorkbench();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>

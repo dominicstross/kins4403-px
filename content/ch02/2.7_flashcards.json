@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "course": "PX - KINS 4403 Physiology of Exercise",
+    "chapter": "2",
+    "section": "2.7",
+    "title": "2.7 The Oxidative Capacity of Muscle - Flashcard Deck",
+    "cardCount": 10
+  },
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "What is the oxidative capacity of muscle, and how is it conventionally abbreviated?",
+      "back": "The <strong>oxidative capacity of muscle</strong>, abbreviated as <strong>Q.O2</strong>, is a measure of a muscle's <strong>maximal capacity to use oxygen</strong> to resynthesize ATP."
+    },
+    {
+      "id": 2,
+      "front": "How is muscle oxidative capacity (Q.O2) determined in exercise physiology laboratories?",
+      "back": "It is measured in the laboratory by taking a <strong>small biopsy sample of muscle tissue</strong> (e.g., from the vastus lateralis) and testing its capacity to <strong>consume oxygen when chemically stimulated</strong> to generate ATP."
+    },
+    {
+      "id": 3,
+      "front": "Why do exercise physiologists measure representative marker enzymes rather than all oxidative enzymes in muscle fibers?",
+      "back": "Because <strong>measuring all the enzymes in muscles is impossible</strong> due to the vast complexity of oxidative pathways.<br><br>Therefore, a few <strong>representative mitochondrial enzymes</strong> (most frequently <strong>succinate dehydrogenase</strong> and <strong>citrate synthase</strong>) are selected to reflect the overall aerobic capacity of the fibers."
+    },
+    {
+      "id": 4,
+      "front": "What key relationship is illustrated in Figure 2.14 regarding succinate dehydrogenase (SDH)?",
+      "back": "Figure 2.14 demonstrates a <strong>close, positive correlation</strong> between <strong>succinate dehydrogenase (SDH) activity</strong> in the vastus lateralis muscle and that muscle's <strong>oxidative capacity (Q.O2)</strong>."
+    },
+    {
+      "id": 5,
+      "front": "How do skeletal muscle oxidative enzyme activities compare between endurance athletes and untrained individuals?",
+      "back": "Endurance athletes' muscles possess oxidative enzyme activities that are <strong>nearly two to four times (200% to 400%) greater</strong> than those of untrained men and women."
+    },
+    {
+      "id": 6,
+      "front": "What primary structural factor dictates a muscle's baseline oxidative capacity, and why do Type I fibers excel aerobically?",
+      "back": "A muscle's <strong>fiber type composition</strong> primarily determines its oxidative capacity.<br><br><strong>Type I (slow-twitch) fibers</strong> have a superior aerobic capacity because they contain <strong>more mitochondria</strong> and <strong>higher concentrations of oxidative enzymes</strong> than Type II (fast-twitch) fibers, which are better suited for glycolytic energy production."
+    },
+    {
+      "id": 7,
+      "front": "What specific cellular mitochondrial adaptations are stimulated in skeletal muscle by chronic endurance training?",
+      "back": "Training that places demands on oxidative phosphorylation stimulates muscle fibers to develop:<ul><li><strong>More mitochondria</strong> (mitochondrial biogenesis)</li><li><strong>Larger mitochondria</strong> (mitochondrial hypertrophy)</li><li><strong>More oxidative enzymes per mitochondrion</strong></li></ul>"
+    },
+    {
+      "id": 8,
+      "front": "How does endurance training alter beta-oxidation enzymes and fuel selection during exercise?",
+      "back": "Endurance training increases the muscle fibers' <strong>enzymes for beta-oxidation (b-oxidation)</strong>, enabling active muscle to <strong>rely more on fat for aerobic ATP production</strong>, thereby sparing finite muscle and liver glycogen stores."
+    },
+    {
+      "id": 9,
+      "front": "What is the physiological ceiling of fast-twitch Type II fibers regarding endurance training adaptations?",
+      "back": "While endurance training enhances the oxidative capacity of all fibers (especially Type II), <strong>an endurance-trained Type II fiber will not develop the same high endurance capacity as a similarly trained Type I fiber</strong> due to intrinsic structural and physiological constraints."
+    },
+    {
+      "id": 10,
+      "front": "How is muscle oxidative metabolism linked to cardiorespiratory oxygen delivery and indirect calorimetry?",
+      "back": "Although cellular machinery sets oxidative capacity, metabolism strictly depends on <strong>cardiorespiratory oxygen delivery</strong> (increased breathing rate/depth, faster/forceful heart beats, and arteriole vasodilation).<br><br>Because the body <strong>stores very little oxygen</strong>, oxygen entering the blood at the lungs is directly proportional to tissue consumption, allowing <strong>accurate indirect calorimetry</strong> via lung gas analysis."
+    }
+  ]
+}

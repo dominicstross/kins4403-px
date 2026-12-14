@@ -1,0 +1,502 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What are the two primary factors that determine the rate at which free energy is released from chemical compounds in the human body?",
+        "opts": [
+          "Substrate availability and enzyme activity",
+          "Muscle fiber length and ambient barometric pressure",
+          "Blood hemoglobin concentration and lung volume",
+          "Water intake and bone mineral density"
+        ],
+        "correct": 0,
+        "rationale": "As stated in Textbook Section 2.2, the rate of free-energy release is primarily determined by two biological factors: the availability of the primary substrate and enzyme activity."
+      },
+      {
+        "id": 2,
+        "q": "Which metabolic principle describes how an abundance of a specific fuel source (such as carbohydrates) causes cells to rely more on that source than on alternative fuels?",
+        "opts": [
+          "The mass action effect",
+          "The sliding filament theory",
+          "The all-or-none principle",
+          "The size principle of motor unit recruitment"
+        ],
+        "correct": 0,
+        "rationale": "The mass action effect is the influence of substrate availability on metabolic rate, where large amounts of a substrate increase pathway activity and cause cells to rely more on that abundant fuel."
+      },
+      {
+        "id": 3,
+        "q": "What is the primary mechanism by which biological enzymes accelerate catabolic chemical reactions?",
+        "opts": [
+          "By lowering the activation energy required to begin the reaction",
+          "By forcing non-spontaneous reactions to occur through mechanical tension",
+          "By increasing the net free-energy yield (\u0394G) produced by substrate cleavage",
+          "By altering the chemical elements present in reactant molecules"
+        ],
+        "correct": 0,
+        "rationale": "Enzymes speed up chemical breakdown by lowering the activation energy barrier needed to initiate the reaction (Figure 2.2). They do not cause impossible reactions to occur or alter net usable energy."
+      },
+      {
+        "id": 4,
+        "q": "Which statement accurately describes what biological enzymes DO NOT do during cellular chemical reactions?",
+        "opts": [
+          "Enzymes do not cause chemical reactions to occur and do not determine the amount of usable energy produced",
+          "Enzymes do not lower the activation energy barrier of chemical substrates",
+          "Enzymes do not speed up the catabolic breakdown of complex nutrients",
+          "Enzymes do not bind to specific substrate molecules at active sites"
+        ],
+        "correct": 0,
+        "rationale": "The textbook explicitly emphasizes that enzymes do not cause reactions to occur and do not determine the total quantity of usable energy generated; they solely accelerate reaction kinetics by lowering activation energy."
+      },
+      {
+        "id": 5,
+        "q": "What standardized biochemical suffix is appended to the name of most biological enzymes?",
+        "opts": [
+          "-ase",
+          "-ose",
+          "-ide",
+          "-one"
+        ],
+        "correct": 0,
+        "rationale": "Most biological enzyme names are identified by the standardized biochemical suffix '-ase' (such as ATPase, kinase, or phosphorylase)."
+      },
+      {
+        "id": 6,
+        "q": "Which enzyme specifically catalyzes the breakdown of adenosine triphosphate (ATP) to release stored chemical free energy for muscular contraction?",
+        "opts": [
+          "Adenosine triphosphatase (ATPase)",
+          "Creatine kinase (CK)",
+          "Glycogen synthase",
+          "Lactate dehydrogenase (LDH)"
+        ],
+        "correct": 0,
+        "rationale": "An important enzyme that acts to break down ATP and release stored chemical free energy is adenosine triphosphatase (ATPase)."
+      },
+      {
+        "id": 7,
+        "q": "Why is food energy not utilized directly by cellular organelles to perform biological muscular work?",
+        "opts": [
+          "Molecular bonds in food are relatively weak and food must first be converted into ATP to provide concentrated, usable cellular energy",
+          "Food molecules are toxic to sarcomeric actin and myosin filaments",
+          "Dietary nutrients cannot cross the gastrointestinal mucosal lining into the blood",
+          "Food contains solely nitrogen and lacks carbon and hydrogen atoms"
+        ],
+        "correct": 0,
+        "rationale": "The molecular bonds holding elements together in food substrates are relatively weak and provide little immediate energy when broken individually. Energy in food bonds is chemically liberated and captured to form high-energy ATP."
+      },
+      {
+        "id": 8,
+        "q": "What term defines the initial energy input required to destabilize molecular bonds and begin a chemical reaction?",
+        "opts": [
+          "Activation energy",
+          "Kinetic energy of motion",
+          "Free-energy change (\u0394G)",
+          "Thermal dissipation constant"
+        ],
+        "correct": 0,
+        "rationale": "Chemical reactions occur only when reacting molecules possess sufficient initial energy to begin the reaction chain; this threshold requirement is the activation energy."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "According to Textbook Section 2.2, which statements regarding enzyme function and bioenergetics are true? (Select all that apply)",
+        "opts": [
+          "Enzymes speed up the breakdown (catabolism) of chemical compounds",
+          "Enzymes lower the activation energy required to begin chemical reactions",
+          "Enzymes determine the total amount of usable energy produced by chemical reactions",
+          "Enzymes do not cause a chemical reaction to occur that is thermodynamically impossible"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Enzymes accelerate catabolism by lowering activation energy without causing impossible reactions to occur. They do NOT determine the total amount of usable energy produced."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are primary characteristics of the mass action effect? (Select all that apply)",
+        "opts": [
+          "The availability of large amounts of a substrate increases the activity of that pathway",
+          "An abundance of one fuel (e.g., carbohydrate) causes cells to rely more on that source",
+          "Substrate availability influences the rate of cellular metabolism",
+          "It completely eliminates the need for enzymes in cellular catabolism"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The mass action effect reflects how substrate availability influences metabolic rate and fuel prioritization. It does not eliminate the need for enzymes."
+      },
+      {
+        "id": 3,
+        "q": "Which elements constitute the primary chemical composition of energy substrates (carbohydrates, fats, and proteins)? (Select all that apply)",
+        "opts": [
+          "Carbon",
+          "Hydrogen",
+          "Oxygen",
+          "Nitrogen (in proteins)",
+          "Uranium"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Substrates are composed primarily of carbon, hydrogen, oxygen, and, in the case of protein, nitrogen."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect the function and role of adenosine triphosphatase (ATPase)? (Select all that apply)",
+        "opts": [
+          "It is an enzyme that catalyzes the breakdown of ATP",
+          "It liberates stored chemical energy to power cellular work",
+          "It ends with the characteristic enzyme suffix '-ase'",
+          "It synthesizes glucose from glycogen in the liver"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "ATPase is the enzyme ending in '-ase' that cleaves ATP to release free energy for biological work. It does not synthesize glucose from glycogen."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Enzymes determine the exact amount of usable free energy (ATP) generated when a substrate is catabolized.",
+        "ans": false,
+        "feedback": "False. Enzymes do not determine the amount of usable energy produced by metabolic reactions; they only accelerate the reaction by lowering activation energy."
+      },
+      {
+        "id": 2,
+        "q": "The mass action effect explains why an abundance of carbohydrates causes cells to increase carbohydrate utilization relative to fats.",
+        "ans": true,
+        "feedback": "True. The mass action effect states that high availability of a specific substrate increases the metabolic flux of that pathway and increases cellular reliance on it."
+      },
+      {
+        "id": 3,
+        "q": "Chemical reactions occur only when colliding reactant molecules possess initial energy equal to or exceeding the activation energy.",
+        "ans": true,
+        "feedback": "True. Reacting molecules must possess sufficient initial energy to overcome the activation energy threshold for reactions to begin."
+      },
+      {
+        "id": 4,
+        "q": "Enzymes cause non-spontaneous chemical reactions to happen even when the reaction is thermodynamically impossible.",
+        "ans": false,
+        "feedback": "False. Enzymes do not cause chemical reactions to occur; they only accelerate reactions that are already thermodynamically feasible."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The influence of substrate availability on metabolic pathway velocity is termed the **mass action effect**, and enzymes speed reactions by lowering **activation energy**.",
+        "targets": [
+          "mass action effect",
+          "activation energy"
+        ],
+        "optionsBank": [
+          "mass action effect",
+          "activation energy",
+          "crossover concept",
+          "respiratory exchange ratio",
+          "oxygen deficit"
+        ],
+        "hint": "Identify the substrate concentration principle and the energy barrier that enzymes lower."
+      },
+      {
+        "id": 2,
+        "statement": "Enzymes typically end in the suffix **-ase**, and the enzyme responsible for cleaving ATP to liberate energy is **ATPase**.",
+        "targets": [
+          "-ase",
+          "ATPase"
+        ],
+        "optionsBank": [
+          "-ase",
+          "ATPase",
+          "-ose",
+          "amylase",
+          "-ide"
+        ],
+        "hint": "Identify the standard enzyme suffix and the specific enzyme that cleaves ATP."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain what enzymes do and what they do NOT do in cellular bioenergetics, focusing on activation energy and usable energy yield.",
+        "model": "Enzymes are specialized catalytic protein molecules that speed up chemical breakdown (catabolism) by binding substrate molecules and significantly lowering the activation energy required to initiate the reaction. However, enzymes do not cause chemical reactions to occur that are thermodynamically impossible, nor do they determine the total amount of usable energy (ATP or kilocalories) produced by the reaction. The net free energy of the reaction remains unchanged.",
+        "criteria": [
+          "Explain that enzymes lower activation energy to speed up reactions.",
+          "State that enzymes do NOT cause reactions to occur.",
+          "Clarify that enzymes do NOT determine the total usable energy (ATP/calories) produced."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Define the mass action effect and explain how dietary substrate availability influences fuel selection in resting versus exercising muscle.",
+        "model": "The mass action effect refers to the biological influence of substrate availability on metabolic rate, where the abundance of a specific fuel source increases pathway flux and causes cells to rely more heavily on that fuel than on alternatives. For example, when high amounts of carbohydrate are ingested, elevated glucose and glycogen availability drive higher rates of carbohydrate catabolism, whereas an abundance of free fatty acids biases muscle cells toward increased lipid oxidation.",
+        "criteria": [
+          "Define the mass action effect (substrate abundance drives pathway activity).",
+          "Explain cellular fuel reliance (cells prioritize the most abundant substrate).",
+          "Provide a practical exercise or nutritional example (carbohydrate vs. fat availability)."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why are biochemical pathways for product formation and ATP resynthesis organized into multiple sequential steps?",
+        "opts": [
+          "Each individual step is catalyzed by a specific enzyme, allowing precise control and incremental energy release",
+          "Single-step reactions are physically forbidden by cell membrane permeability",
+          "Cells can only survive if ATP is resynthesized exclusively in the nucleus",
+          "Multi-step pathways eliminate the need for catalytic protein molecules"
+        ],
+        "correct": 0,
+        "rationale": "Biochemical pathways that convert substrates into products involve multiple sequential steps, each catalyzed by a specific dedicated enzyme, enabling fine metabolic regulation."
+      },
+      {
+        "id": 2,
+        "q": "What is the primary role of a 'rate-limiting enzyme' in a multi-step metabolic pathway?",
+        "opts": [
+          "It controls the overall speed and throughput of the pathway through negative feedback",
+          "It destroys excess ATP molecules when cellular energy is depleted",
+          "It converts all dietary carbohydrates into structural bone mineral",
+          "It catalyzes every single reaction in the pathway simultaneously"
+        ],
+        "correct": 0,
+        "rationale": "Typical metabolic pathways have one key enzyme of particular importance in controlling throughput\u2014the rate-limiting enzyme\u2014which regulates the overall pathway rate (Figure 2.3)."
+      },
+      {
+        "id": 3,
+        "q": "Where in a metabolic pathway is the rate-limiting enzyme typically located?",
+        "opts": [
+          "At an early step in the pathway",
+          "At the very final step of the pathway exclusively",
+          "Outside of the cell membrane in extracellular fluid",
+          "Randomly shifting locations every minute"
+        ],
+        "correct": 0,
+        "rationale": "As illustrated in Figure 2.3, the rate-limiting enzyme is usually located at an early step in the metabolic pathway to act as an effective regulatory gatekeeper."
+      },
+      {
+        "id": 4,
+        "q": "How does negative feedback regulate the catalytic throughput of a rate-limiting enzyme?",
+        "opts": [
+          "Downstream accumulation of products or ATP binds to the enzyme to decrease its activity",
+          "End products permanently destroy the rate-limiting enzyme via proteolysis",
+          "End products stimulate the rate-limiting enzyme to accelerate exponentially",
+          "Negative feedback prevents enzymes from ever contacting reactant substrates"
+        ],
+        "correct": 0,
+        "rationale": "Negative feedback operates when downstream substances (such as pathway end products or ATP) accumulate and decrease the upstream rate-limiting enzyme's activity."
+      },
+      {
+        "id": 5,
+        "q": "Which substances commonly act as negative feedback signals to slow down a metabolic energy pathway?",
+        "opts": [
+          "An abundance of the pathway's end product or ATP",
+          "High concentrations of ADP and inorganic phosphate (Pi)",
+          "Elevated intramuscular body temperature and calcium ions",
+          "Depleted glycogen reserves and hypoglycemia"
+        ],
+        "correct": 0,
+        "rationale": "If the goals of a pathway are to form a chemical product and generate ATP, an abundance of either the end product or ATP feeds back to slow further production and release."
+      },
+      {
+        "id": 6,
+        "q": "What effect do high cellular concentrations of ADP and inorganic phosphate (Pi) exert on rate-limiting catabolic enzymes?",
+        "opts": [
+          "They signal energetic depletion and stimulate enzyme activity to accelerate ATP resynthesis",
+          "They bind to the enzyme to shut down all catabolic pathways permanently",
+          "They convert the enzyme into a structural phospholipid bilayer",
+          "They freeze cellular metabolism until body temperature drops below 30\u00b0C"
+        ],
+        "correct": 0,
+        "rationale": "When ATP is cleaved into ADP and Pi, the accumulation of these breakdown products signals energy depletion, stimulating rate-limiting enzymes to accelerate ATP production."
+      },
+      {
+        "id": 7,
+        "q": "What are 'cofactors', and why are they necessary for cellular metabolism?",
+        "opts": [
+          "Non-protein helper molecules required by many enzymes to function and catalyze reactions",
+          "Waste products that must be immediately excreted by the kidneys",
+          "Structural filaments that form the sarcolemma of skeletal muscle",
+          "Inhibitory drugs that permanently denature rate-limiting enzymes"
+        ],
+        "correct": 0,
+        "rationale": "Many enzymes require other molecules called cofactors to function, so cofactor availability directly affects enzyme function and reaction rates."
+      },
+      {
+        "id": 8,
+        "q": "How do environmental shifts such as changes in cellular temperature or pH influence the rate of product formation in a metabolic pathway?",
+        "opts": [
+          "They alter the catalytic activity of metabolic enzymes, thereby increasing or decreasing pathway flux",
+          "They change the number of protons inside the carbon nucleus",
+          "They convert protein enzymes into carbohydrate monosaccharides",
+          "They have zero physical or chemical impact on biological enzymes"
+        ],
+        "correct": 0,
+        "rationale": "Altering environmental factors such as temperature or pH changes the catalytic activity of enzymes, directly altering the rate of product formation through that pathway."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are distinct characteristics of rate-limiting enzymes? (Select all that apply)",
+        "opts": [
+          "They are of particular importance in controlling the overall pathway rate",
+          "They are usually located at an early step in the metabolic pathway",
+          "Their activity is regulated by downstream substances through negative feedback",
+          "They determine the total caloric yield of the substrate combusted"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Rate-limiting enzymes control pathway rate, are located at early steps, and are regulated via negative feedback. They do not alter total caloric yield."
+      },
+      {
+        "id": 2,
+        "q": "Which cellular molecules act as regulatory feedback signals on catabolic energy pathways? (Select all that apply)",
+        "opts": [
+          "ATP (inhibits rate-limiting enzymes when abundant)",
+          "Pathway end products (decrease upstream enzyme activity via negative feedback)",
+          "ADP and inorganic phosphate (stimulate enzyme activity when elevated)",
+          "Inert nitrogen gas"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "ATP and pathway end products inhibit rate-limiting enzymes (negative feedback), while ADP and Pi stimulate them. Nitrogen gas is physiologically inert."
+      },
+      {
+        "id": 3,
+        "q": "Which factors directly influence the functional activity and reaction velocity of metabolic enzymes? (Select all that apply)",
+        "opts": [
+          "Cellular temperature",
+          "Intracellular pH",
+          "Availability of enzyme cofactors",
+          "Substrate availability",
+          "Barometric pressure on the moon"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Enzyme activity and metabolic velocity are modulated by temperature, pH, cofactor availability, and substrate availability (mass action effect)."
+      },
+      {
+        "id": 4,
+        "q": "Why is negative feedback biologically logical in pathways designed to generate ATP? (Select all that apply)",
+        "opts": [
+          "An abundance of ATP indicates that immediate cellular energy requirements are satisfied",
+          "Slowing catabolism when ATP is high prevents wasteful breakdown of stored fuels",
+          "Accumulation of end products signals that further synthesis is unnecessary",
+          "Negative feedback allows cells to explode from excess energy storage"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Negative feedback prevents wasteful substrate breakdown when ATP or end products are already abundant, conserving energy for when it is needed."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In a multi-step biochemical pathway, each individual reaction step is typically catalyzed by a specific dedicated enzyme.",
+        "ans": true,
+        "feedback": "True. Biochemical pathways involve multiple steps, each catalyzed by its own specific enzyme."
+      },
+      {
+        "id": 2,
+        "q": "The rate-limiting enzyme is typically located at the very end of a metabolic pathway after all products are synthesized.",
+        "ans": false,
+        "feedback": "False. As illustrated in Figure 2.3, the rate-limiting enzyme is usually located at an early step in the pathway to control entry and prevent intermediate buildup."
+      },
+      {
+        "id": 3,
+        "q": "High concentrations of cellular ATP feed back to inhibit rate-limiting enzymes and slow down catabolic pathways.",
+        "ans": true,
+        "feedback": "True. High ATP signals energy abundance, binding allosterically to down-regulate rate-limiting enzymes through negative feedback."
+      },
+      {
+        "id": 4,
+        "q": "Cofactor availability has no influence on enzyme function or the rate of metabolic reactions.",
+        "ans": false,
+        "feedback": "False. Many enzymes require cofactors to function; therefore, cofactor availability directly affects enzyme function and reaction rates."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The primary enzyme controlling a pathway's speed is the **rate-limiting enzyme**, which is usually located at an **early step** in the pathway.",
+        "targets": [
+          "rate-limiting enzyme",
+          "early step"
+        ],
+        "optionsBank": [
+          "rate-limiting enzyme",
+          "early step",
+          "terminal oxidase",
+          "final step",
+          "satellite cell"
+        ],
+        "hint": "Identify the master checkpoint enzyme and its characteristic anatomical location in the pathway."
+      },
+      {
+        "id": 2,
+        "statement": "Downstream accumulation of substances decreases enzyme activity through **negative feedback**, whereas elevated **ADP** signals energy depletion and accelerates the pathway.",
+        "targets": [
+          "negative feedback",
+          "ADP"
+        ],
+        "optionsBank": [
+          "negative feedback",
+          "ADP",
+          "positive feedback",
+          "glycogen",
+          "carbon dioxide"
+        ],
+        "hint": "Identify the inhibitory regulatory mechanism and the breakdown nucleotide that stimulates catabolism."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe the location and biological role of a rate-limiting enzyme in a multi-step metabolic pathway, explaining how negative feedback controls its activity.",
+        "model": "A rate-limiting enzyme is the key regulatory enzyme of a multi-step metabolic pathway, controlling the overall speed and throughput of the pathway. It is strategically located at an early step in the pathway to act as an initial gatekeeper. Its catalytic activity is regulated via negative feedback: when downstream substances\u2014such as pathway end products or ATP\u2014accumulate, they bind allosterically to the rate-limiting enzyme to decrease its activity, slowing the pathway to prevent excessive production and conserve cellular fuel.",
+        "criteria": [
+          "Identify the location of rate-limiting enzymes (early step in the pathway).",
+          "Explain their function (controlling overall pathway throughput/velocity).",
+          "Describe negative feedback regulation (accumulation of downstream products or ATP slows enzyme activity)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the regulatory effects of high cellular ATP versus high cellular ADP and inorganic phosphate (Pi) on energy-producing metabolic pathways during rest versus exercise.",
+        "model": "Under resting conditions, ATP concentrations are high, which signals that cellular energy demands are met. Excess ATP feeds back allosterically onto rate-limiting enzymes through negative feedback, down-regulating their activity and slowing catabolic pathways to conserve energy stores. At the onset of exercise, rapid muscle contraction cleaves ATP into ADP and Pi. The accumulation of ADP and Pi signals immediate energetic depletion, stimulating the rate-limiting enzyme to accelerate pathway flux and rapidly regenerate ATP.",
+        "criteria": [
+          "Explain the inhibitory effect of high ATP at rest (negative feedback, energy conservation).",
+          "Explain the stimulatory effect of elevated ADP and Pi during exercise (signals energy depletion).",
+          "Describe the physiological outcome (rapid acceleration of ATP resynthesis to match contractile demand)."
+        ]
+      }
+    ]
+  }
+}

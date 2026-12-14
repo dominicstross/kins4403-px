@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "course": "PX - KINS 4403 Physiology of Exercise",
+    "chapter": "2",
+    "section": "2.3",
+    "moduleTitle": "2.3 Storing Energy: High-Energy Phosphates"
+  },
+  "flashcards": [
+    {
+      "id": "2.3-fc-1",
+      "front": "What role does <strong>adenosine triphosphate (ATP)</strong> play in cellular bioenergetics and muscular contraction?",
+      "back": "ATP serves as the <strong>immediately available source of chemical energy</strong> for almost all cellular metabolism in human physiology.<br><br>Dietary fuels (carbohydrates, fats, proteins) cannot power actin-myosin cross-bridge cycling directly; their molecular bond energy must first be converted into ATP."
+    },
+    {
+      "id": "2.3-fc-2",
+      "front": "What are the three distinct structural components that compose an <strong>ATP molecule</strong>?",
+      "back": "An ATP molecule is constructed from:<ul><li><strong>Adenine:</strong> A nitrogen-containing heterocyclic purine base.</li><li><strong>Ribose:</strong> A five-carbon pentose sugar ring (together with adenine forming the nucleoside <strong>adenosine</strong>).</li><li><strong>Phosphate Chain:</strong> Three <strong>inorganic phosphate (P<sub>i</sub>)</strong> groups attached sequentially to the ribose sugar.</li></ul>"
+    },
+    {
+      "id": "2.3-fc-3",
+      "front": "Why are the bonds connecting the phosphate groups in ATP designated as <strong>'high-energy' phosphoanhydride bonds</strong>?",
+      "back": "At physiological pH (~7.1), each phosphate group carries <strong>negative ionic electrical charges</strong>.<br><br>Crowding three negatively charged groups adjacent to each other creates intense <strong>electrostatic repulsion and structural strain</strong>. Enzymatic cleavage of this terminal bond is energetically favorable and releases a large burst of usable free energy."
+    },
+    {
+      "id": "2.3-fc-4",
+      "front": "What chemical reaction cleaves ATP to release energy, what products are formed, and what enzyme catalyzes it?",
+      "back": "ATP breakdown is an enzymatic <strong>hydrolysis reaction</strong> catalyzed by <strong>ATPase (adenosine triphosphatase)</strong>:<br><br><strong>ATP + H<sub>2</sub>O &rarr; ADP + P<sub>i</sub> + Free Energy + H<sup>+</sup></strong><br><br>This cleavage reduces ATP to <strong>adenosine diphosphate (ADP)</strong> and free <strong>inorganic phosphate (P<sub>i</sub>)</strong>."
+    },
+    {
+      "id": "2.3-fc-5",
+      "front": "How does the free energy liberated by ATP hydrolysis under <strong>standard laboratory conditions</strong> compare to <strong>intracellular in vivo conditions</strong>?",
+      "back": "<ul><li><strong>Standard Biochemical State (&Delta;G&deg;'):</strong> Yields approximately <strong>7.3 kcal per mole of ATP</strong> (30.5 kJ/mol) at 25&deg;C, 1 atm, and 1.0 M reactant concentrations.</li><li><strong>In Vivo Cellular State (&Delta;G):</strong> Yields <strong>up to 10.0 kcal per mole or greater</strong> (&ge; 42 kJ/mol) due to elevated muscle temperature (37&deg;C-40&deg;C), Mg<sup>2+</sup> chelation, and high intracellular [ATP] relative to [ADP] and [P<sub>i</sub>].</li></ul>"
+    },
+    {
+      "id": "2.3-fc-6",
+      "front": "How much pre-formed ATP is stored in resting human skeletal muscle, and how long does it sustain all-out maximal contraction?",
+      "back": "Resting skeletal muscle stores only <strong>4 to 6 mmol of ATP per kilogram of wet muscle tissue</strong> (~80 to 100 g across the whole body).<br><br>During all-out maximal exertion (e.g., a 100 m sprint start), this unreplenished pool is completely exhausted within <strong>1 to 2 seconds</strong>, requiring instantaneous ATP resynthesis."
+    },
+    {
+      "id": "2.3-fc-7",
+      "front": "What is <strong>phosphorylation</strong>, and how is it energetically coupled to nutrient catabolism?",
+      "back": "Phosphorylation is the biochemical process of adding an inorganic phosphate group (P<sub>i</sub>) to ADP to resynthesize ATP:<br><br><strong>ADP + P<sub>i</sub> + Energy &rarr; ATP + H<sub>2</sub>O</strong><br><br>Because phosphorylation is <strong>endergonic</strong> (requires energy input), it is driven by coupling to the exergonic catabolism of carbohydrates, fats, and proteins along metabolic pathways."
+    },
+    {
+      "id": "2.3-fc-8",
+      "front": "What is <strong>substrate-level phosphorylation</strong>, where does it occur, and what are its key kinetic characteristics?",
+      "back": "<strong>Substrate-level phosphorylation</strong> is the direct enzymatic transfer of a high-energy phosphate group from a metabolic intermediate to ADP <strong>independent of molecular oxygen</strong>.<br><br>It occurs within the <strong>soluble cytoplasm (sarcoplasm)</strong> via the ATP-PCr system and anaerobic glycolysis, providing <strong>near-instantaneous ATP resynthesis</strong> with limited total capacity."
+    },
+    {
+      "id": "2.3-fc-9",
+      "front": "What is <strong>oxidative phosphorylation</strong>, where does it occur, and what are its physiological strengths and limitations?",
+      "back": "<strong>Oxidative phosphorylation</strong> is the synthesis of ATP coupled to the transfer of electrons from fuel catabolism to molecular oxygen (O<sub>2</sub>) via the mitochondrial electron transport chain.<br><br>It takes place in the <strong>inner mitochondrial membrane and matrix</strong>. It requires 1 to 2 minutes to ramp up to steady-state demand (slower kinetics) but possesses <strong>vast, virtually unlimited capacity</strong> for sustained aerobic exercise."
+    },
+    {
+      "id": "2.3-fc-10",
+      "front": "What is the <strong>ATP-ADP cycle</strong>, and what is the approximate daily mass turnover of ATP in an adult human?",
+      "back": "The <strong>ATP-ADP cycle</strong> is the continuous, dynamic energy shuttle linking catabolic fuel degradation (which drives ADP phosphorylation) to cellular work (which drives ATP hydrolysis back to ADP and P<sub>i</sub>).<br><br>An average human synthesizes and turns over approximately <strong>their total body weight in ATP each day (~40 to 70 kg/day)</strong>, accelerating by &gt;100-fold during heavy exertion."
+    }
+  ]
+}

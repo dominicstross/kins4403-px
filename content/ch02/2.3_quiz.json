@@ -1,0 +1,489 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What compound serves as the immediately available chemical energy currency for almost all cellular metabolism, including skeletal muscle contraction?",
+        "opts": [
+          "Phosphocreatine (PCr)",
+          "Adenosine triphosphate (ATP)",
+          "Glucose-6-phosphate",
+          "Glycogen"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.3 explicitly states that the immediately available source of energy for almost all metabolism, including muscle contraction, is adenosine triphosphate, or ATP."
+      },
+      {
+        "id": 2,
+        "q": "What two molecular components chemically combine to form the nucleoside designated as adenosine in an ATP molecule?",
+        "opts": [
+          "Adenine and inorganic phosphate",
+          "Adenine and a five-carbon ribose sugar",
+          "Guanine and ribose",
+          "Ribose and three phosphate groups"
+        ],
+        "correct": 1,
+        "rationale": "An ATP molecule is composed of adenosine—which consists of the nitrogenous purine base adenine joined to the five-carbon sugar ribose—combined with three inorganic phosphate groups."
+      },
+      {
+        "id": 3,
+        "q": "How many inorganic phosphate (Pi) groups are bound in series to the ribose sugar in a single molecule of ATP?",
+        "opts": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 2,
+        "rationale": "As illustrated in Textbook Figure 2.4a, ATP contains three inorganic phosphate groups attached sequentially to the adenosine molecule."
+      },
+      {
+        "id": 4,
+        "q": "What type of chemical reaction occurs when an ATP molecule combines with water and is acted upon by an enzyme to liberate free energy?",
+        "opts": [
+          "Condensation",
+          "Hydrolysis",
+          "Dehydration synthesis",
+          "Reduction"
+        ],
+        "correct": 1,
+        "rationale": "When ATP combines with water, it undergoes a hydrolysis reaction, cleaving the terminal phosphate bond to release usable free energy."
+      },
+      {
+        "id": 5,
+        "q": "Which enzyme specifically catalyzes the cleavage of the terminal phosphate group from ATP to release usable energy for muscular work?",
+        "opts": [
+          "Creatine kinase",
+          "Adenosine triphosphatase (ATPase)",
+          "Phosphofructokinase",
+          "Glycogen phosphorylase"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.3 notes that when an ATP molecule is acted on by the enzyme ATPase in the presence of water, the terminal phosphate group splits away."
+      },
+      {
+        "id": 6,
+        "q": "Approximately how much free energy is released per mole of ATP hydrolyzed under standard laboratory conditions?",
+        "opts": [
+          "3.5 kcal per mole",
+          "7.3 kcal per mole",
+          "10.0 kcal per mole",
+          "14.6 kcal per mole"
+        ],
+        "correct": 1,
+        "rationale": "Standard biochemical conditions yield approximately 7.3 kcal of free energy per mole of ATP hydrolyzed (-30.5 kJ/mol)."
+      },
+      {
+        "id": 7,
+        "q": "What estimate does the textbook provide for the actual free energy liberated by ATP hydrolysis within the living intracellular environment of an active cell?",
+        "opts": [
+          "Approximately 4.1 kcal per mole",
+          "Approximately 7.3 kcal per mole",
+          "Possibly up to 10 kcal per mole or greater",
+          "Exactly 14.6 kcal per mole"
+        ],
+        "correct": 2,
+        "rationale": "Textbook Section 2.3 states that while standard laboratory conditions yield ~7.3 kcal/mol, the actual free energy released within the living cell is possibly up to 10 kcal per mole of ATP or greater."
+      },
+      {
+        "id": 8,
+        "q": "When the terminal phosphate group is cleaved from ATP during hydrolysis, what compound does the molecule become?",
+        "opts": [
+          "Adenosine monophosphate (AMP)",
+          "Adenosine diphosphate (ADP)",
+          "Adenosine tetraphosphate",
+          "Inorganic pyrophosphate"
+        ],
+        "correct": 1,
+        "rationale": "Hydrolysis of ATP splits away the terminal phosphate group, reducing the molecule to adenosine diphosphate (ADP) and an inorganic phosphate (Pi) ion."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are distinct structural chemical components of an intact adenosine triphosphate (ATP) molecule? (Select all that apply)",
+        "opts": [
+          "A nitrogen-containing purine base called adenine",
+          "A five-carbon monosaccharide sugar called ribose",
+          "Three inorganic phosphate (Pi) groups linked in series",
+          "A six-carbon hexose ring called glucose"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "An ATP molecule is composed of adenine, ribose (together forming adenosine), and three inorganic phosphate groups. Glucose is a metabolic substrate, not a constituent of the ATP molecule itself."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following products are formed when an ATP molecule undergoes hydrolytic cleavage catalyzed by ATPase? (Select all that apply)",
+        "opts": [
+          "Adenosine diphosphate (ADP)",
+          "A free inorganic phosphate (Pi) ion",
+          "Usable free energy",
+          "A molecule of water (H2O)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "ATP hydrolysis consumes a water molecule to cleave the terminal phosphate, yielding ADP, Pi, and free energy (along with a hydrogen ion). Water is a reactant, not a product."
+      },
+      {
+        "id": 3,
+        "q": "Why do the phosphoanhydride linkages between phosphate groups in ATP possess high chemical potential energy? (Select all that apply)",
+        "opts": [
+          "The phosphate groups carry negative ionic charges at physiological pH that repel one another",
+          "The spatial crowding of adjacent negative charges creates structural and electrostatic strain",
+          "The covalent bonds contain nuclear radioactive particles",
+          "The products of hydrolysis (ADP and Pi) achieve lower free energy and greater resonance stability"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "The high chemical potential energy of ATP's phosphoanhydride bonds stems from electrostatic repulsion between negative oxygen charges on adjacent phosphates and the greater resonance stabilization of the resulting ADP and Pi products. No nuclear or radioactive forces are involved."
+      },
+      {
+        "id": 4,
+        "q": "Which physiological factors cause in vivo cellular ATP hydrolysis (up to 10 kcal/mol or greater) to liberate more free energy than standard laboratory conditions (7.3 kcal/mol)? (Select all that apply)",
+        "opts": [
+          "Intracellular ATP concentrations are maintained far higher than ADP and Pi concentrations",
+          "Elevated core body and active muscle temperatures (37°C to 40°C) alter thermodynamic entropy",
+          "Cytosolic magnesium (Mg2+) chelation and pH conditions optimize electrostatic release",
+          "The complete absence of water within active skeletal muscle sarcoplasm"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "In vivo free energy release exceeds standard state because living cells maintain high [ATP] relative to [ADP] and [Pi], operate at physiological temperatures (37°C-40°C), and utilize Mg2+ chelation. Muscle sarcoplasm is an aqueous medium; water is required for hydrolysis."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Food substrates such as glucose and free fatty acids are used directly to power actin-myosin cross-bridge cycling in skeletal muscle fibers.",
+        "ans": false,
+        "feedback": "False. Dietary food substrates cannot be utilized directly by contractile proteins; their molecular bond energy must first be converted into ATP."
+      },
+      {
+        "id": 2,
+        "q": "Adenosine is formed by the chemical combination of the nitrogenous base adenine and the five-carbon sugar ribose.",
+        "ans": true,
+        "feedback": "True. As detailed in Textbook Section 2.3, adenosine is composed of adenine joined to a molecule of ribose."
+      },
+      {
+        "id": 3,
+        "q": "The enzyme ATPase synthesizes ATP by condensing ADP and inorganic phosphate together.",
+        "ans": false,
+        "feedback": "False. ATPase catalyzes the hydrolysis (cleavage) of ATP into ADP and Pi. ATP synthesis is catalyzed by ATP synthase or kinases."
+      },
+      {
+        "id": 4,
+        "q": "Under standard biochemical conditions, ATP hydrolysis liberates approximately 7.3 kcal per mole of ATP.",
+        "ans": true,
+        "feedback": "True. Section 2.3 explicitly cites approximately 7.3 kcal per mole under standard laboratory conditions."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "When an ATP molecule combines with water in a reaction catalyzed by the enzyme ATPase, the terminal phosphate group splits away, reducing ATP to **adenosine diphosphate** (ADP) and inorganic phosphate.",
+        "targets": [
+          "adenosine diphosphate"
+        ],
+        "optionsBank": [
+          "adenosine diphosphate",
+          "adenosine monophosphate",
+          "cyclic AMP",
+          "adenine dinucleotide"
+        ],
+        "hint": "The two-phosphate intermediate formed following the loss of one terminal phosphate group."
+      },
+      {
+        "id": 2,
+        "statement": "Under standard laboratory conditions, the cleavage of the terminal phosphate bond from ATP releases approximately **7.3 kcal per mole** of free energy.",
+        "targets": [
+          "7.3 kcal per mole"
+        ],
+        "optionsBank": [
+          "7.3 kcal per mole",
+          "4.1 kcal per mole",
+          "9.4 kcal per mole",
+          "14.6 kcal per mole"
+        ],
+        "hint": "The standard biochemical free energy reference value cited in Section 2.3."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Identify the three primary structural components of an ATP molecule and explain why the terminal phosphate bonds are designated as 'high-energy' bonds.",
+        "model": "An ATP molecule is constructed from three distinct components: (1) adenine, a nitrogen-containing purine base; (2) ribose, a five-carbon pentose sugar ring (which together with adenine forms the nucleoside adenosine); and (3) a chain of three inorganic phosphate (Pi) groups attached sequentially to the ribose. The linkages connecting the outer phosphate groups are phosphoanhydride bonds. They are termed 'high-energy' bonds because the phosphate groups carry negative ionic charges at physiological pH that strongly repel one another, creating structural and electrostatic strain. When the terminal bond is cleaved by hydrolysis, this strain is relieved, and the resulting ADP and Pi achieve greater resonance stability, rapidly releasing a large amount of free energy (~7.3 kcal/mol standard, >=10 kcal/mol in vivo).",
+        "criteria": [
+          "Correctly names all three structural components: adenine (nitrogenous base), ribose (5-carbon sugar), and three inorganic phosphate groups.",
+          "Identifies the nucleoside adenosine as adenine linked to ribose.",
+          "Explains the high-energy mechanism in terms of electrostatic repulsion between adjacent negatively charged phosphate groups and resonance stabilization upon cleavage."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Write the chemical reaction for ATP hydrolysis, name the catalytic enzyme, and contrast the standard free energy yield with the actual in vivo yield inside living human muscle cells.",
+        "model": "The chemical equation for ATP hydrolysis is: ATP + H2O -> ADP + Pi + Free Energy + H+, catalyzed by the enzyme adenosine triphosphatase (ATPase). Under standard laboratory biochemical conditions (25°C, neutral pH, 1.0 M reactant concentrations), this cleavage liberates approximately 7.3 kcal per mole of ATP (-30.5 kJ/mol). However, within the intracellular physiological environment of living human muscle cells, the actual in vivo free energy released is significantly higher, reaching 10.0 kcal per mole of ATP or greater (-42 to -50 kJ/mol). This occurs because cells maintain a high intracellular ATP-to-ADP ratio far above equilibrium, operate at elevated physiological temperatures (37°C-40°C), and maintain optimal cytosolic Mg2+ and pH conditions.",
+        "criteria": [
+          "Accurately writes the chemical equation showing ATP and water yielding ADP, Pi, and free energy.",
+          "Identifies ATPase (adenosine triphosphatase) as the specific catalytic enzyme.",
+          "Contrasts the standard biochemical yield (~7.3 kcal/mol) with the cellular in vivo yield (up to 10 kcal/mol or greater) and explains the physiological rationale."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the biochemical term for the process of adding an inorganic phosphate group to ADP to resynthesize ATP?",
+        "opts": [
+          "Hydrolysis",
+          "Phosphorylation",
+          "Deamination",
+          "Decarboxylation"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.3 states that to generate ATP, a phosphate group is added to the relatively low-energy compound, ADP, in a process called phosphorylation."
+      },
+      {
+        "id": 2,
+        "q": "How does the energetic nature of phosphorylation contrast with the process of ATP hydrolysis?",
+        "opts": [
+          "Phosphorylation is exergonic (releases energy), while hydrolysis is endergonic (requires energy)",
+          "Phosphorylation is endergonic (requires energy), while hydrolysis is exergonic (releases energy)",
+          "Both processes are strictly exergonic",
+          "Both processes are spontaneous and require zero net energy exchange"
+        ],
+        "correct": 1,
+        "rationale": "ATP hydrolysis is exergonic, rapidly liberating free energy. In contrast, phosphorylation requires a considerable input of free energy (endergonic), which is supplied by the catabolism of fuel substrates."
+      },
+      {
+        "id": 3,
+        "q": "What is the term for ATP-generating metabolism that synthesizes ATP independently of molecular oxygen availability?",
+        "opts": [
+          "Oxidative phosphorylation",
+          "Substrate-level phosphorylation",
+          "Beta-oxidation",
+          "Aerobic respiration"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Section 2.3 explicitly notes that some ATP is generated independent of oxygen availability, and such metabolism is called substrate-level phosphorylation."
+      },
+      {
+        "id": 4,
+        "q": "What is the term for ATP-producing metabolic reactions that occur with the aid of molecular oxygen within the mitochondria?",
+        "opts": [
+          "Substrate-level phosphorylation",
+          "Oxidative phosphorylation",
+          "Lactate fermentation",
+          "Anaerobic glycolysis"
+        ],
+        "correct": 1,
+        "rationale": "Reactions that synthesize ATP with the aid of molecular oxygen in the mitochondria are termed oxidative phosphorylation."
+      },
+      {
+        "id": 5,
+        "q": "Where does substrate-level phosphorylation occur within skeletal muscle cells?",
+        "opts": [
+          "Within the mitochondrial matrix",
+          "Along the mitochondrial inner membrane cristae",
+          "In the soluble cytoplasm (sarcoplasm)",
+          "Inside the cell nucleus"
+        ],
+        "correct": 2,
+        "rationale": "Substrate-level phosphorylation occurs within the soluble cytoplasm (sarcoplasm) of the muscle cell, as seen in the ATP-PCr system and cytoplasmic glycolysis."
+      },
+      {
+        "id": 6,
+        "q": "According to Textbook Figure 2.3, how is ATP formed as fuels are degraded along metabolic pathways?",
+        "opts": [
+          "Fuels directly bind to muscle actin filaments to power contraction without intermediate ATP",
+          "ATP is formed from ADP and Pi via phosphorylation as fuels are broken down into by-products",
+          "Fuels are converted into water, which directly replaces ATP",
+          "ATP is produced exclusively at the very end of digestion in the stomach"
+        ],
+        "correct": 1,
+        "rationale": "Textbook Figure 2.3 and text explain that ATP is formed from ADP and Pi via phosphorylation as fuel substrates are systematically degraded into fuel by-products at various steps along metabolic cascades."
+      },
+      {
+        "id": 7,
+        "q": "Approximately how long can resting intramuscular ATP stores sustain all-out maximal muscular contraction if resynthesis is completely halted?",
+        "opts": [
+          "1 to 2 seconds",
+          "15 to 30 seconds",
+          "2 to 3 minutes",
+          "Over 10 minutes"
+        ],
+        "correct": 0,
+        "rationale": "Resting muscle contains only ~4 to 6 mmol of ATP per kg of tissue, which is completely exhausted within 1 to 2 seconds of maximal exertion if not rapidly re-phosphorylated."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following best describes the physiological function of the continuous ATP-ADP cycle?",
+        "opts": [
+          "A permanent storage reservoir where thousands of calories are stockpiled for weeks",
+          "A dynamic energy shuttle linking catabolic fuel breakdown to cellular mechanical work",
+          "A waste-removal system designed to eliminate excess phosphate from the bloodstream",
+          "A hormone transport pathway connecting skeletal muscle to adipose tissue"
+        ],
+        "correct": 1,
+        "rationale": "The ATP-ADP cycle functions as a continuous, high-flux energy shuttle: catabolic reactions release energy to phosphorylate ADP into ATP, and ATP is subsequently broken down to release usable energy for cellular work."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following bioenergetic pathways resynthesize ATP through substrate-level phosphorylation? (Select all that apply)",
+        "opts": [
+          "The ATP-PCr system via creatine kinase",
+          "Anaerobic glycolysis in the sarcoplasm",
+          "The mitochondrial electron transport chain via ATP synthase",
+          "Beta-oxidation of fatty acids in the mitochondrial matrix"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "The ATP-PCr system and anaerobic glycolysis synthesize ATP via substrate-level phosphorylation in the sarcoplasm without oxygen. The electron transport chain generates ATP via oxidative phosphorylation."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately compare substrate-level phosphorylation and oxidative phosphorylation? (Select all that apply)",
+        "opts": [
+          "Substrate-level phosphorylation operates independently of oxygen, whereas oxidative phosphorylation requires oxygen",
+          "Substrate-level phosphorylation occurs in the cytoplasm, whereas oxidative phosphorylation occurs in the mitochondria",
+          "Substrate-level phosphorylation has a much faster rate of ATP generation than oxidative phosphorylation",
+          "Substrate-level phosphorylation has an infinite capacity to support exercise lasting several hours"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Substrate-level phosphorylation is anaerobic, cytoplasmic, and very rapid, but has a strictly limited capacity. Oxidative phosphorylation is aerobic, mitochondrial, slower in kinetic onset, but possesses immense capacity."
+      },
+      {
+        "id": 3,
+        "q": "Which cellular processes in contracting skeletal muscle directly consume ATP liberated from the ATP-ADP cycle? (Select all that apply)",
+        "opts": [
+          "Myosin cross-bridge power strokes and detachment via actomyosin ATPase",
+          "Pumping calcium (Ca2+) back into the sarcoplasmic reticulum via SERCA pumps",
+          "Maintaining sodium and potassium gradients across the sarcolemma via Na+/K+-ATPase",
+          "Passive diffusion of oxygen across the alveolar-capillary membrane"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Myosin cross-bridge cycling, sarcoplasmic reticulum calcium pumping, and sarcolemmal sodium-potassium pumping all directly hydrolyze ATP. Alveolar gas diffusion is a passive physical process driven by partial pressure gradients, requiring zero ATP."
+      },
+      {
+        "id": 4,
+        "q": "Why is it biologically advantageous for human muscle cells to maintain a small, rapidly cycling ATP pool rather than storing huge quantities of pre-formed ATP? (Select all that apply)",
+        "opts": [
+          "ATP has a high molecular weight relative to its caloric yield, meaning bulk storage would add prohibitive physical mass",
+          "High concentrations of free ATP would exert severe osmotic pressure, causing cells to swell and lyse",
+          "Excessive ATP would allosterically inhibit key regulatory enzymes, shutting down catabolism",
+          "ATP spontaneously combusts when exposed to normal body temperatures"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Storing bulk ATP would add dozens of kilograms of dead weight, generate catastrophic osmotic swelling, and allosterically shut down metabolic enzymes. ATP does not combust; it is stable until enzymatically hydrolyzed."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Substrate-level phosphorylation requires molecular oxygen to transfer high-energy phosphate groups to ADP.",
+        "ans": false,
+        "feedback": "False. Substrate-level phosphorylation is defined as generating ATP independent of oxygen availability."
+      },
+      {
+        "id": 2,
+        "q": "Oxidative phosphorylation occurs within cellular mitochondria and produces ATP with the aid of molecular oxygen.",
+        "ans": true,
+        "feedback": "True. As stated in Section 2.3, ATP-producing reactions that occur with the aid of oxygen are termed oxidative phosphorylation."
+      },
+      {
+        "id": 3,
+        "q": "Phosphorylation is an exergonic reaction that spontaneously liberates large quantities of heat energy into the surrounding cytoplasm.",
+        "ans": false,
+        "feedback": "False. Phosphorylation is endergonic; it requires an input of free energy derived from the catabolism of fuels."
+      },
+      {
+        "id": 4,
+        "q": "During a 24-hour day, an average human synthesizes and hydrolyzes a cumulative mass of ATP that roughly equals their total body weight.",
+        "ans": true,
+        "feedback": "True. Because the standing pool is small (~100 g) and turnover is continuous, a person recycles approximately 40 to 70 kg of ATP daily."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The bioenergetic process of generating ATP by adding an inorganic phosphate group to the lower-energy precursor molecule ADP is called **phosphorylation**.",
+        "targets": [
+          "phosphorylation"
+        ],
+        "optionsBank": [
+          "phosphorylation",
+          "hydrolysis",
+          "gluconeogenesis",
+          "deamination"
+        ],
+        "hint": "The chemical process of attaching a phosphate group to an organic compound."
+      },
+      {
+        "id": 2,
+        "statement": "ATP-generating reactions that occur independent of oxygen availability in the cell cytoplasm are termed **substrate-level** phosphorylation.",
+        "targets": [
+          "substrate-level"
+        ],
+        "optionsBank": [
+          "substrate-level",
+          "oxidative",
+          "mitochondrial",
+          "aerobic"
+        ],
+        "hint": "The anaerobic mechanism of direct phosphate transfer from a metabolic intermediate."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Define phosphorylation, differentiate substrate-level from oxidative phosphorylation, and state the cellular location for each.",
+        "model": "Phosphorylation is the endergonic biochemical process of adding an inorganic phosphate group (Pi) to a precursor molecule, specifically converting adenosine diphosphate (ADP) into adenosine triphosphate (ATP). Substrate-level phosphorylation is oxygen-independent (anaerobic) and occurs in the soluble cytoplasm (sarcoplasm); it involves the direct enzymatic transfer of a high-energy phosphate group from a phosphorylated metabolic intermediate (such as phosphocreatine or 1,3-bisphosphoglycerate) directly to ADP. In contrast, oxidative phosphorylation is strictly oxygen-dependent (aerobic) and occurs within the mitochondria; it couples ATP synthesis to the transfer of electrons from fuel catabolism through the electron transport chain to molecular oxygen, using the resulting proton gradient to power ATP synthase.",
+        "criteria": [
+          "Accurately defines phosphorylation as adding a phosphate group to ADP to synthesize ATP.",
+          "Clearly contrasts substrate-level (oxygen-independent, direct transfer) with oxidative phosphorylation (oxygen-dependent, electron transport chain coupled).",
+          "States the precise cellular localization for each: cytoplasm/sarcoplasm for substrate-level and mitochondria for oxidative."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how the continuous ATP-ADP cycle operates as an energy shuttle in human muscle fibers, linking catabolic fuel degradation to muscular contraction.",
+        "model": "The ATP-ADP cycle functions as a continuous bidirectional energy shuttle that couples energy-releasing (exergonic) catabolic pathways to energy-consuming (endergonic) cellular processes. When dietary carbohydrates, fats, and proteins are broken down along metabolic pathways, the liberated chemical energy is captured via phosphorylation to combine ADP and Pi into ATP. This newly formed ATP is then deployed to cellular sites of biological work—such as actomyosin cross-bridges during muscle contraction, sarcoplasmic reticulum calcium pumps (SERCA), and sarcolemmal Na+/K+-ATPase pumps. Hydrolysis of ATP by ATPase cleaves the terminal phosphate bond, releasing free energy to drive the physical work while regenerating ADP and Pi. This dynamic cycle repeats continuously: under resting conditions, an individual recycles roughly their body weight in ATP daily, with turnover accelerating more than 100-fold to 1,000-fold during maximal athletic exertion.",
+        "criteria": [
+          "Describes the cycle as a bidirectional coupling shuttle linking catabolism to mechanical/cellular work.",
+          "Identifies phosphorylation (ADP + Pi -> ATP using fuel energy) and hydrolysis (ATP -> ADP + Pi releasing energy for work) as the two complementary arms.",
+          "Provides specific examples of ATP-consuming muscular work (cross-bridge cycling, SERCA pumps, Na+/K+ pumps) and notes the rapid turnover rate."
+        ]
+      }
+    ]
+  }
+}
